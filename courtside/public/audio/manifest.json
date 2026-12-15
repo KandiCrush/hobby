@@ -1,0 +1,4798 @@
+{
+ "_doc": "Clé = sceneId/stepId, valeur = chemin relatif à /audio. Voir README.",
+ "files": {
+  "move-crossover/sell": {
+   "src": "move-crossover/sell.m4a",
+   "duration": 9.26,
+   "text": "Grand pas du pied droit, ballon poussé vers la droite, épaules dans le même sens : tout le corps dit je pars à droite. Le défenseur glisse pour fermer ce côté.",
+   "sent": [
+    [
+     0.11,
+     5.83
+    ],
+    [
+     7.28,
+     9.02
+    ]
+   ]
+  },
+  "pick-and-roll/roll": {
+   "src": "pick-and-roll/roll.m4a",
+   "duration": 14.5,
+   "text": "Dès que le défenseur du meneur est passé, le pivot se retourne et plonge vers le cercle : c'est le rôl. Le défenseur du pivot se retrouve seul face à deux attaquants, un 2 contre 1. S'il recule sur le pivot, le meneur va au panier. S'il monte sur le meneur, le pivot est libre derrière lui.",
+   "sent": [
+    [
+     0.03,
+     4.35
+    ],
+    [
+     4.65,
+     8.67
+    ],
+    [
+     9.43,
+     11.36
+    ],
+    [
+     11.56,
+     14.26
+    ]
+   ]
+  },
+  "quiz-lvl2/q2-question": {
+   "src": "quiz-lvl2/q2-question.m4a",
+   "duration": 2.28,
+   "text": "Pourquoi le meneur attend-il avant de faire sa passe ?",
+   "sent": [
+    [
+     0.04,
+     2.06
+    ]
+   ]
+  },
+  "court-map/overview": {
+   "src": "court-map/overview.m4a",
+   "duration": 15.84,
+   "text": "Un terrain ènnbié mesure 28 mètres 65 de long sur 15 mètres 24 de large. Tout se joue sur une moitié à la fois, longue de 14 mètres 33 : celle où l'équipe attaque. Ici, le panier est en haut et la ligne médiane en bas. Les jetons pleins sont les attaquants, le ballon est orange.",
+   "sent": [
+    [
+     0.02,
+     4.53
+    ],
+    [
+     5.11,
+     9.27
+    ],
+    [
+     10.28,
+     12.54
+    ],
+    [
+     12.78,
+     15.52
+    ]
+   ]
+  },
+  "court-map/backcourt": {
+   "src": "court-map/backcourt.m4a",
+   "duration": 9.64,
+   "text": "Les joueurs partent du terrain arrière et franchissent la ligne médiane. Une fois dans le terrain avant, l'attaque ne peut plus ramener le ballon derrière cette ligne : c'est le retour en zone.",
+   "sent": [
+    [
+     0.04,
+     3.28
+    ],
+    [
+     4.21,
+     9.43
+    ]
+   ]
+  },
+  "court-map/paint": {
+   "src": "court-map/paint.m4a",
+   "duration": 13.0,
+   "text": "Le rectangle coloré sous le panier, c'est la raquette : là où l'on marque le plus facilement. Un attaquant ne peut pas y rester plus de 3 secondes, règle des 3 secondes. Le demi-cercle sous le panier est la zone restrictive.",
+   "sent": [
+    [
+     0.02,
+     4.18
+    ],
+    [
+     5.84,
+     9.43
+    ],
+    [
+     10.29,
+     12.77
+    ]
+   ]
+  },
+  "court-map/midrange": {
+   "src": "court-map/midrange.m4a",
+   "duration": 12.34,
+   "text": "Entre la raquette et la ligne à 3 points, c'est la mi-distance. Un tir réussi y vaut 2 points, comme sous le panier, mais il est bien plus difficile. Le coude, l'angle de la ligne de lancer franc, est un point de passage clé.",
+   "sent": [
+    [
+     0.02,
+     2.96
+    ],
+    [
+     4.35,
+     8.16
+    ],
+    [
+     8.85,
+     12.11
+    ]
+   ]
+  },
+  "court-map/arc3": {
+   "src": "court-map/arc3.m4a",
+   "duration": 15.98,
+   "text": "Tout tir réussi derrière la ligne à 3 points vaut 3 points. En ènnbié, elle est à 7 mètres 24 du panier dans l'axe. En FIBA, compétitions internationales et championnats européens, à 6 mètres 75. Le haut du terrain et les ailes sont les postes des joueurs extérieurs.",
+   "sent": [
+    [
+     0.1,
+     3.39
+    ],
+    [
+     4.91,
+     7.81
+    ],
+    [
+     7.99,
+     12.05
+    ],
+    [
+     13.16,
+     15.75
+    ]
+   ]
+  },
+  "court-map/corner": {
+   "src": "court-map/corner.m4a",
+   "duration": 13.86,
+   "text": "Dans le corner, la ligne à 3 points est droite et plus proche : 6 mètres 70 en ènnbié, 6 mètres 60 en FIBA. C'est le tir à 3 points le plus court, donc le plus rentable. Les équipes y placent leurs meilleurs tireurs.",
+   "sent": [
+    [
+     0.03,
+     6.95
+    ],
+    [
+     7.68,
+     10.47
+    ],
+    [
+     11.95,
+     13.62
+    ]
+   ]
+  },
+  "court-map/ft": {
+   "src": "court-map/ft.m4a",
+   "duration": 9.64,
+   "text": "La ligne en haut de la raquette est la ligne de lancer franc, à 4 mètres 57 du panneau. Après certaines fautes, un joueur y tire sans opposition : chaque réussite vaut 1 point.",
+   "sent": [
+    [
+     0.1,
+     4.58
+    ],
+    [
+     5.41,
+     9.41
+    ]
+   ]
+  },
+  "court-map/spots": {
+   "src": "court-map/spots.m4a",
+   "duration": 11.66,
+   "text": "Voici un placement de base : trois joueurs extérieurs derrière la ligne, deux grands plus près du panier. Chaque poste a son territoire, mais les joueurs en changent sans cesse pendant l'action. Cliquez sur un joueur pour voir son rôle.",
+   "sent": [
+    [
+     0.02,
+     4.51
+    ],
+    [
+     5.75,
+     9.05
+    ],
+    [
+     9.97,
+     11.38
+    ]
+   ]
+  },
+  "pos-pg/bring": {
+   "src": "pos-pg/bring.m4a",
+   "duration": 10.54,
+   "text": "Après chaque panier encaissé ou chaque rebond défensif, le meneur récupère le ballon et le remonte en dribble depuis le terrain arrière. Son défenseur, le défenseur du meneur, le presse pour lui faire perdre du temps.",
+   "sent": [
+    [
+     0.02,
+     6.03
+    ],
+    [
+     6.51,
+     10.34
+    ]
+   ]
+  },
+  "pos-pg/read": {
+   "src": "pos-pg/read.m4a",
+   "duration": 10.28,
+   "text": "En haut du terrain, le meneur marque un temps. Il regarde où sont les défenseurs, qui est bien placé, qui est fatigué. Il annonce souvent l'action à jouer, d'un geste ou d'un mot.",
+   "sent": [
+    [
+     0.02,
+     2.13
+    ],
+    [
+     3.78,
+     6.93
+    ],
+    [
+     7.66,
+     10.06
+    ]
+   ]
+  },
+  "pos-pg/drive": {
+   "src": "pos-pg/drive.m4a",
+   "duration": 11.62,
+   "text": "Le meneur fonce dans l'espace. Il ne cherche pas forcément à marquer : il veut forcer un autre défenseur à venir l'aider. Ici, le défenseur de l'arrière quitte l'arrière pour lui barrer la route.",
+   "sent": [
+    [
+     0.02,
+     1.63
+    ],
+    [
+     2.39,
+     6.67
+    ],
+    [
+     8.26,
+     11.4
+    ]
+   ]
+  },
+  "pos-pg/kick": {
+   "src": "pos-pg/kick.m4a",
+   "duration": 11.02,
+   "text": "Dès que le défenseur de l'arrière s'engage, le meneur ressort le ballon vers l'arrière, laissé seul. Attaquer pour attirer un défenseur, puis passer au joueur qu'il a quitté : c'est le geste de base de tout meneur.",
+   "sent": [
+    [
+     0.03,
+     5.07
+    ],
+    [
+     5.79,
+     10.77
+    ]
+   ]
+  },
+  "pos-pg/shot": {
+   "src": "pos-pg/shot.m4a",
+   "duration": 9.88,
+   "text": "L'arrière marque à 3 points. Le meneur n'a pas tiré, mais il est crédité d'une passe décisive. Les grands meneurs ènnbié en distribuent souvent 8 à 10 par match.",
+   "sent": [
+    [
+     0.04,
+     1.27
+    ],
+    [
+     2.66,
+     5.52
+    ],
+    [
+     6.78,
+     9.67
+    ]
+   ]
+  },
+  "pos-sg/corner": {
+   "src": "pos-sg/corner.m4a",
+   "duration": 9.7,
+   "text": "L'arrière est le spécialiste du tir. Ici, il est dans le corner et son défenseur, le défenseur de l'arrière, reste collé à lui : lui laisser un mètre, c'est lui laisser un tir.",
+   "sent": [
+    [
+     0.02,
+     1.88
+    ],
+    [
+     2.6,
+     9.45
+    ]
+   ]
+  },
+  "pos-sg/screen": {
+   "src": "pos-sg/screen.m4a",
+   "duration": 8.94,
+   "text": "Le pivot quitte la raquette et vient poser un écran sur le défenseur de l'arrière, dos à la ligne de fond. On appelle cet écran vers le bas un pine-daoun : il épingle le défenseur près du panier.",
+   "sent": [
+    [
+     0.02,
+     4.06
+    ],
+    [
+     4.86,
+     8.73
+    ]
+   ]
+  },
+  "pos-sg/curl": {
+   "src": "pos-sg/curl.m4a",
+   "duration": 8.4,
+   "text": "L'arrière sprinte en frôlant l'écran. Le défenseur de l'arrière percute le pivot et doit le contourner : il perd un pas, et un pas suffit à un tireur ènnbié.",
+   "sent": [
+    [
+     0.02,
+     1.51
+    ],
+    [
+     2.89,
+     8.19
+    ]
+   ]
+  },
+  "pos-sg/catch": {
+   "src": "pos-sg/catch.m4a",
+   "duration": 9.16,
+   "text": "Le meneur lui passe le ballon pendant sa course. L'arrière place ses pieds face au panier avant même de recevoir : il n'aura plus qu'à monter le ballon et tirer. C'est le katch ène chout.",
+   "sent": [
+    [
+     0.03,
+     1.88
+    ],
+    [
+     2.62,
+     7.24
+    ],
+    [
+     8.08,
+     8.78
+    ]
+   ]
+  },
+  "pos-sg/shot": {
+   "src": "pos-sg/shot.m4a",
+   "duration": 7.84,
+   "text": "Tir à 3 points réussi. L'arrière n'a pas dribblé une seule fois : tout le travail s'est fait sans ballon. C'est pour ça qu'il faut le suivre des yeux quand il ne l'a pas.",
+   "sent": [
+    [
+     0.03,
+     1.3
+    ],
+    [
+     1.94,
+     5.09
+    ],
+    [
+     5.57,
+     7.59
+    ]
+   ]
+  },
+  "pos-sf/vcut": {
+   "src": "pos-sf/vcut.m4a",
+   "duration": 9.82,
+   "text": "L'ailier part vers le panier, puis remonte brusquement vers le ballon : c'est l'appel en V. Son défenseur recule pour couvrir le panier, l'ailier en profite pour recevoir sur l'aile.",
+   "sent": [
+    [
+     0.03,
+     4.49
+    ],
+    [
+     5.1,
+     9.58
+    ]
+   ]
+  },
+  "pos-sf/triple": {
+   "src": "pos-sf/triple.m4a",
+   "duration": 10.98,
+   "text": "L'ailier reçoit sans dribbler, ballon à la hanche : c'est la triple menace. Il peut tirer, passer ou partir en dribble. Il fait un petit pas brusque vers le défenseur de l'ailier, le djab, pour tester sa réaction.",
+   "sent": [
+    [
+     0.03,
+     3.47
+    ],
+    [
+     4.0,
+     6.01
+    ],
+    [
+     7.02,
+     10.77
+    ]
+   ]
+  },
+  "pos-sf/drive": {
+   "src": "pos-sf/drive.m4a",
+   "duration": 10.12,
+   "text": "Le défenseur de l'ailier a reculé du mauvais côté. L'ailier part en dribble le long de la ligne de fond, entre son défenseur et la ligne de touche. Le côté droit est vide : personne ne peut aider vite.",
+   "sent": [
+    [
+     0.02,
+     2.12
+    ],
+    [
+     3.11,
+     6.96
+    ],
+    [
+     7.57,
+     9.42
+    ]
+   ]
+  },
+  "pos-sf/finish": {
+   "src": "pos-sf/finish.m4a",
+   "duration": 9.44,
+   "text": "L'ailier termine en lèï-eup avant que le défenseur du pivot arrive. En défense, c'est souvent lui qui marque le meilleur attaquant adverse : les meilleurs ailiers sont décisifs des deux côtés du terrain.",
+   "sent": [
+    [
+     0.02,
+     2.82
+    ],
+    [
+     3.96,
+     9.18
+    ]
+   ]
+  },
+  "pos-pf/setup": {
+   "src": "pos-pf/setup.m4a",
+   "duration": 10.8,
+   "text": "L'ailier fort est grand et costaud. Il pose des écrans, défend sur les grands adverses et va au rebond. Ici, le ballon est à droite : lui se place à gauche, entre la raquette et la ligne à 3 points.",
+   "sent": [
+    [
+     0.03,
+     1.62
+    ],
+    [
+     2.14,
+     5.2
+    ],
+    [
+     6.26,
+     10.58
+    ]
+   ]
+  },
+  "pos-pf/boxout": {
+   "src": "pos-pf/boxout.m4a",
+   "duration": 12.8,
+   "text": "Dès que le tir part, chaque défenseur doit boxer : se retourner, trouver son adversaire et le bloquer dos à lui. Le défenseur de l'ailier fort se retourne… mais l'ailier fort feinte vers l'extérieur et passe par l'intérieur.",
+   "sent": [
+    [
+     0.03,
+     5.63
+    ],
+    [
+     7.41,
+     9.3
+    ],
+    [
+     9.64,
+     12.59
+    ]
+   ]
+  },
+  "pos-pf/rebound": {
+   "src": "pos-pf/rebound.m4a",
+   "duration": 9.5,
+   "text": "Le tir est raté. Le ballon rebondit sur le cercle et retombe côté gauche, là où l'ailier fort a gagné sa position. Il le capte : c'est un rebond offensif.",
+   "sent": [
+    [
+     0.04,
+     0.95
+    ],
+    [
+     2.55,
+     6.96
+    ],
+    [
+     7.61,
+     9.2
+    ]
+   ]
+  },
+  "pos-pf/putback": {
+   "src": "pos-pf/putback.m4a",
+   "duration": 8.9,
+   "text": "Il remonte aussitôt au panier et marque. Ces paniers après rebond offensif s'appellent des points de deuxième chance : ils punissent une défense qui a pourtant bien défendu le premier tir.",
+   "sent": [
+    [
+     0.02,
+     1.69
+    ],
+    [
+     2.34,
+     8.69
+    ]
+   ]
+  },
+  "pos-c/seal": {
+   "src": "pos-c/seal.m4a",
+   "duration": 8.4,
+   "text": "Le pivot descend vers le poste bas, juste à côté de la raquette. Il bloque le défenseur du pivot dans son dos avec le corps et tend la main vers le ballon : il le scelle.",
+   "sent": [
+    [
+     0.07,
+     2.59
+    ],
+    [
+     3.62,
+     8.12
+    ]
+   ]
+  },
+  "pos-c/entry": {
+   "src": "pos-c/entry.m4a",
+   "duration": 6.44,
+   "text": "L'ailier passe le ballon au pivot, du côté opposé au défenseur. Le pivot reçoit dos au panier, à deux mètres du cercle.",
+   "sent": [
+    [
+     0.03,
+     2.99
+    ],
+    [
+     3.89,
+     6.13
+    ]
+   ]
+  },
+  "pos-c/move": {
+   "src": "pos-c/move.m4a",
+   "duration": 10.44,
+   "text": "Le pivot sent où est le défenseur du pivot, côté ligne de fond, et part de l'autre côté : un dribble et un pas vers le milieu de la raquette. Son épaule reste entre le défenseur et le ballon.",
+   "sent": [
+    [
+     0.03,
+     6.89
+    ],
+    [
+     8.21,
+     10.22
+    ]
+   ]
+  },
+  "pos-c/hook": {
+   "src": "pos-c/hook.m4a",
+   "duration": 11.52,
+   "text": "Le pivot tire en bras roulé : de profil, bras tendu au-dessus de la tête, le corps entre le défenseur du pivot et le ballon. Impossible à contrer sans faute. En défense, les rôles s'inversent : c'est lui qui protège le cercle.",
+   "sent": [
+    [
+     0.03,
+     5.61
+    ],
+    [
+     6.38,
+     7.6
+    ],
+    [
+     8.47,
+     11.32
+    ]
+   ]
+  },
+  "move-crossover/base": {
+   "src": "move-crossover/base.m4a",
+   "duration": 9.36,
+   "text": "L'attaquant dribble de la main droite, genoux fléchis, l'autre bras devant pour protéger le ballon. Le défenseur est en face, à deux mètres, prêt à glisser d'un côté ou de l'autre.",
+   "sent": [
+    [
+     0.03,
+     4.92
+    ],
+    [
+     5.11,
+     8.67
+    ]
+   ]
+  },
+  "move-crossover/cross": {
+   "src": "move-crossover/cross.m4a",
+   "duration": 10.04,
+   "text": "Le pied droit pousse dans le sol, et le ballon traverse devant le corps d'un rebond très bas, de la main droite à la main gauche. Il passe sous les genoux : le défenseur n'a ni le temps ni l'angle pour le toucher.",
+   "sent": [
+    [
+     0.09,
+     5.69
+    ],
+    [
+     6.53,
+     9.84
+    ]
+   ]
+  },
+  "move-crossover/go": {
+   "src": "move-crossover/go.m4a",
+   "duration": 18.06,
+   "text": "Premier pas long du pied gauche, épaule basse, près de la hanche du défenseur. Le bras droit protège le ballon. Le défenseur doit se retourner pour courir après lui : l'attaquant est passé. Difficulté : le geste est simple, mais il doit être rapide et bas pour marcher en ènnbié.",
+   "sent": [
+    [
+     0.1,
+     3.91
+    ],
+    [
+     5.73,
+     6.99
+    ],
+    [
+     8.17,
+     12.66
+    ],
+    [
+     13.45,
+     17.82
+    ]
+   ]
+  },
+  "move-btl/stance": {
+   "src": "move-btl/stance.m4a",
+   "duration": 9.4,
+   "text": "L'attaquant écarte ses pieds d'avant en arrière, le gauche devant. Cette position ouvre un passage sous son corps, et met sa jambe avant entre le ballon et le défenseur.",
+   "sent": [
+    [
+     0.02,
+     3.03
+    ],
+    [
+     4.45,
+     9.17
+    ]
+   ]
+  },
+  "move-btl/through": {
+   "src": "move-btl/through.m4a",
+   "duration": 9.82,
+   "text": "La main droite pousse le ballon vers le sol, entre les deux pieds. Il rebondit sous le corps et remonte dans la main gauche. Le défenseur tend le bras… et tombe sur la jambe avant.",
+   "sent": [
+    [
+     0.04,
+     3.07
+    ],
+    [
+     3.81,
+     6.14
+    ],
+    [
+     7.05,
+     8.18
+    ],
+    [
+     8.63,
+     9.59
+    ]
+   ]
+  },
+  "move-btl/go": {
+   "src": "move-btl/go.m4a",
+   "duration": 10.58,
+   "text": "Ballon main gauche, l'attaquant pousse sur sa jambe arrière et part à gauche. Le bi-touine ze lègz n'élimine pas seul : il change la main et le rythme, et c'est l'accélération qui suit qui fait la différence.",
+   "sent": [
+    [
+     0.02,
+     3.62
+    ],
+    [
+     4.27,
+     10.36
+    ]
+   ]
+  },
+  "move-btb/run": {
+   "src": "move-btb/run.m4a",
+   "duration": 5.64,
+   "text": "L'attaquant arrive vite, en dribble main droite. Le défenseur glisse pour lui fermer la route de ce côté.",
+   "sent": [
+    [
+     0.03,
+     2.39
+    ],
+    [
+     3.27,
+     5.42
+    ]
+   ]
+  },
+  "move-btb/wrap": {
+   "src": "move-btb/wrap.m4a",
+   "duration": 9.58,
+   "text": "La main droite enroule le ballon autour de la hanche, dans le dos, et le pousse vers le sol côté gauche, un peu en avant. Le corps reste entre le défenseur et le ballon pendant tout le trajet.",
+   "sent": [
+    [
+     0.08,
+     5.77
+    ],
+    [
+     6.68,
+     9.36
+    ]
+   ]
+  },
+  "move-btb/go": {
+   "src": "move-btb/go.m4a",
+   "duration": 10.62,
+   "text": "Ballon main gauche, l'attaquant continue sa course de l'autre côté. Avec un kross-ôveur, il aurait dû ralentir et faire passer le ballon devant le défenseur ; ici, il garde toute sa vitesse.",
+   "sent": [
+    [
+     0.09,
+     3.43
+    ],
+    [
+     4.58,
+     10.41
+    ]
+   ]
+  },
+  "move-spin/cut": {
+   "src": "move-spin/cut.m4a",
+   "duration": 8.42,
+   "text": "L'attaquant attaque main droite. Le défenseur est rapide : il se place devant lui et lui ferme le passage. Un kross-ôveur serait risqué, il est trop près.",
+   "sent": [
+    [
+     0.02,
+     1.4
+    ],
+    [
+     1.61,
+     5.15
+    ],
+    [
+     5.77,
+     8.2
+    ]
+   ]
+  },
+  "move-spin/pivot": {
+   "src": "move-spin/pivot.m4a",
+   "duration": 8.36,
+   "text": "Le pied gauche se plante juste devant le défenseur : c'est le pied pivot, il ne bougera plus. L'attaquant tourne sur lui, dos au défenseur, en ramenant le ballon contre sa hanche droite.",
+   "sent": [
+    [
+     0.02,
+     3.75
+    ],
+    [
+     4.47,
+     8.01
+    ]
+   ]
+  },
+  "move-spin/out": {
+   "src": "move-spin/out.m4a",
+   "duration": 13.36,
+   "text": "La jambe droite revient devant, le corps finit son tour et ressort à gauche du défenseur. Le ballon change de main à la sortie. Le geste demande équilibre et timing : trop loin du défenseur, il a le temps de suivre ; trop près, c'est une faute offensive.",
+   "sent": [
+    [
+     0.03,
+     4.17
+    ],
+    [
+     5.18,
+     6.54
+    ],
+    [
+     6.73,
+     13.1
+    ]
+   ]
+  },
+  "move-spin/go": {
+   "src": "move-spin/go.m4a",
+   "duration": 9.06,
+   "text": "L'attaquant file vers le panier. Le défenseur, qui s'appuyait sur lui, doit se retourner complètement. Le spine mouv est la réponse quand le défenseur est collé et engagé vers l'avant.",
+   "sent": [
+    [
+     0.02,
+     1.27
+    ],
+    [
+     1.53,
+     5.07
+    ],
+    [
+     5.26,
+     8.82
+    ]
+   ]
+  },
+  "move-eurostep/drive": {
+   "src": "move-eurostep/drive.m4a",
+   "duration": 6.98,
+   "text": "L'attaquant fonce vers le panier en dribble. Un défenseur venu en aide l'attend dans la raquette, prêt à le contrer.",
+   "sent": [
+    [
+     0.02,
+     1.71
+    ],
+    [
+     3.67,
+     6.74
+    ]
+   ]
+  },
+  "move-eurostep/gather": {
+   "src": "move-eurostep/gather.m4a",
+   "duration": 6.36,
+   "text": "Il ramasse le ballon à deux mains. À partir de ce moment, il n'a plus le droit de dribbler, et il a droit à deux pas pour tirer ou passer.",
+   "sent": [
+    [
+     0.07,
+     1.17
+    ],
+    [
+     2.09,
+     6.11
+    ]
+   ]
+  },
+  "move-eurostep/step1": {
+   "src": "move-eurostep/step1.m4a",
+   "duration": 7.4,
+   "text": "Premier pas large vers la droite, épaules et ballon dans la même direction. Le défenseur croit qu'il va tirer de ce côté et glisse pour le bloquer.",
+   "sent": [
+    [
+     0.04,
+     3.8
+    ],
+    [
+     4.01,
+     7.16
+    ]
+   ]
+  },
+  "move-eurostep/step2": {
+   "src": "move-eurostep/step2.m4a",
+   "duration": 7.16,
+   "text": "Second pas vers la gauche, en croisant devant le défenseur déjà engagé. Le ballon passe du côté gauche du corps pour rester hors de portée.",
+   "sent": [
+    [
+     0.02,
+     3.33
+    ],
+    [
+     4.26,
+     6.92
+    ]
+   ]
+  },
+  "move-eurostep/finish": {
+   "src": "move-eurostep/finish.m4a",
+   "duration": 12.46,
+   "text": "Il saute sur son pied gauche et dépose le ballon dans le cercle. Le défenseur saute trop tard et du mauvais côté. Difficulté : il faut changer de direction sans dribbler, à pleine vitesse, en respectant les deux pas.",
+   "sent": [
+    [
+     0.03,
+     3.2
+    ],
+    [
+     3.94,
+     6.37
+    ],
+    [
+     7.39,
+     12.24
+    ]
+   ]
+  },
+  "move-stepback/attack": {
+   "src": "move-stepback/attack.m4a",
+   "duration": 6.46,
+   "text": "L'attaquant fonce vers le défenseur comme s'il voulait aller au panier. Le défenseur recule pour ne pas se faire dépasser.",
+   "sent": [
+    [
+     0.03,
+     2.83
+    ],
+    [
+     4.18,
+     6.2
+    ]
+   ]
+  },
+  "move-stepback/plant": {
+   "src": "move-stepback/plant.m4a",
+   "duration": 6.5,
+   "text": "Le pied droit se plante devant, violemment, et repousse tout le corps vers l'arrière. Le ballon est ramassé pendant ce saut.",
+   "sent": [
+    [
+     0.03,
+     3.93
+    ],
+    [
+     4.88,
+     6.29
+    ]
+   ]
+  },
+  "move-stepback/space": {
+   "src": "move-stepback/space.m4a",
+   "duration": 7.94,
+   "text": "Il retombe deux pas plus loin, équilibré. Le défenseur, qui reculait, se retrouve à plus d'un mètre et demi. Il doit repartir vers l'avant.",
+   "sent": [
+    [
+     0.04,
+     2.07
+    ],
+    [
+     3.01,
+     5.88
+    ],
+    [
+     6.58,
+     7.72
+    ]
+   ]
+  },
+  "move-stepback/shot": {
+   "src": "move-stepback/shot.m4a",
+   "duration": 12.84,
+   "text": "Il monte et tire avant que la main du défenseur arrive. Le stèp-bak est devenu l'arme favorite des meilleurs tireurs ènnbié, surtout pour les tirs à 3 points. Difficulté : freiner, sauter en arrière et rester assez équilibré pour un tir précis.",
+   "sent": [
+    [
+     0.02,
+     2.58
+    ],
+    [
+     3.36,
+     8.69
+    ],
+    [
+     8.98,
+     12.6
+    ]
+   ]
+  },
+  "move-fadeaway/tight": {
+   "src": "move-fadeaway/tight.m4a",
+   "duration": 9.9,
+   "text": "L'attaquant a le ballon, sans dribble, face au panier. Le défenseur est à moins d'un mètre, bras actifs. Un petit pas d'appel, le djab, ne l'a pas fait reculer.",
+   "sent": [
+    [
+     0.08,
+     2.57
+    ],
+    [
+     3.96,
+     6.19
+    ],
+    [
+     7.36,
+     9.69
+    ]
+   ]
+  },
+  "move-fadeaway/rise": {
+   "src": "move-fadeaway/rise.m4a",
+   "duration": 8.54,
+   "text": "Il fléchit puis saute vers l'arrière. Ses hanches reculent pendant que le ballon monte au-dessus de sa tête. À chaque centimètre, la main du défenseur est plus loin.",
+   "sent": [
+    [
+     0.03,
+     1.73
+    ],
+    [
+     2.37,
+     5.14
+    ],
+    [
+     5.66,
+     8.31
+    ]
+   ]
+  },
+  "move-fadeaway/release": {
+   "src": "move-fadeaway/release.m4a",
+   "duration": 13.5,
+   "text": "Il lâche le ballon au point le plus haut, avec un poignet souple. C'est l'un des tirs les plus difficiles : on tire en reculant, il faut compenser avec plus de force et une trajectoire plus haute. Les grands scoreurs en font leur signature.",
+   "sent": [
+    [
+     0.03,
+     2.59
+    ],
+    [
+     4.42,
+     10.25
+    ],
+    [
+     11.66,
+     13.3
+    ]
+   ]
+  },
+  "move-layup/approach": {
+   "src": "move-layup/approach.m4a",
+   "duration": 6.06,
+   "text": "Le joueur arrive en dribble vers le panier, puis ramasse le ballon à deux mains. À partir de là, il a droit à deux pas.",
+   "sent": [
+    [
+     0.09,
+     3.54
+    ],
+    [
+     4.29,
+     5.82
+    ]
+   ]
+  },
+  "move-layup/steps": {
+   "src": "move-layup/steps.m4a",
+   "duration": 6.84,
+   "text": "Premier pas pied droit, second pas pied gauche. Ce rythme est la base : le dernier appui est sur le pied opposé à la main qui va tirer.",
+   "sent": [
+    [
+     0.03,
+     2.15
+    ],
+    [
+     3.22,
+     6.61
+    ]
+   ]
+  },
+  "move-layup/jump": {
+   "src": "move-layup/jump.m4a",
+   "duration": 8.86,
+   "text": "Il saute sur le pied gauche, genou droit levé, ballon monté à une main. Le genou levé l'aide à monter et protège le ballon d'un défenseur qui arriverait de face.",
+   "sent": [
+    [
+     0.05,
+     3.7
+    ],
+    [
+     4.76,
+     8.63
+    ]
+   ]
+  },
+  "move-layup/board": {
+   "src": "move-layup/board.m4a",
+   "duration": 13.7,
+   "text": "Il dépose le ballon en douceur contre la planche, dans le carré, et le ballon tombe dans le cercle. C'est le lèï-eup : le tir le plus sûr du basket, celui que les joueurs ènnbié réussissent la grande majorité du temps sans opposition.",
+   "sent": [
+    [
+     0.02,
+     4.77
+    ],
+    [
+     6.28,
+     13.49
+    ]
+   ]
+  },
+  "move-dunk/approach": {
+   "src": "move-dunk/approach.m4a",
+   "duration": 6.18,
+   "text": "Le joueur arrive lancé. La vitesse de la course est ce qui va se transformer en hauteur au moment du saut.",
+   "sent": [
+    [
+     0.09,
+     1.16
+    ],
+    [
+     2.6,
+     5.97
+    ]
+   ]
+  },
+  "move-dunk/load": {
+   "src": "move-dunk/load.m4a",
+   "duration": 8.48,
+   "text": "Le dernier pas est court et le genou plie fortement : c'est un ressort qu'on comprime. Le ballon descend un instant, avant de remonter avec tout le corps.",
+   "sent": [
+    [
+     0.02,
+     4.04
+    ],
+    [
+     5.5,
+     8.27
+    ]
+   ]
+  },
+  "move-dunk/flight": {
+   "src": "move-dunk/flight.m4a",
+   "duration": 14.24,
+   "text": "Le cercle est à 3 mètres 05. Pour dunker, la main doit monter plus haut, autour de 3 mètres 20. Un joueur de 2 mètres qui lève le bras touche environ 2 mètres 65 : il doit sauter plus de 50 centimètres.",
+   "sent": [
+    [
+     0.02,
+     1.95
+    ],
+    [
+     3.16,
+     6.44
+    ],
+    [
+     7.79,
+     13.51
+    ]
+   ]
+  },
+  "move-dunk/slam": {
+   "src": "move-dunk/slam.m4a",
+   "duration": 10.88,
+   "text": "Il pousse le ballon vers le bas, à travers le cercle. Une fois la main au-dessus du cercle, aucun défenseur ne peut le contrer sans faute. Le deunk vaut 2 points, comme un lèï-eup, mais il est le plus sûr de tous les tirs.",
+   "sent": [
+    [
+     0.09,
+     2.31
+    ],
+    [
+     2.67,
+     6.15
+    ],
+    [
+     6.49,
+     10.65
+    ]
+   ]
+  },
+  "move-alleyoop/read": {
+   "src": "move-alleyoop/read.m4a",
+   "duration": 8.24,
+   "text": "Le finisseur voit que son défenseur le regarde mal, tourné vers le ballon. Il part en sprint vers le panier, dans son dos. Le passeur a vu le même espace.",
+   "sent": [
+    [
+     0.02,
+     3.31
+    ],
+    [
+     3.97,
+     5.93
+    ],
+    [
+     6.61,
+     8.01
+    ]
+   ]
+  },
+  "move-alleyoop/lob": {
+   "src": "move-alleyoop/lob.m4a",
+   "duration": 10.1,
+   "text": "Le passeur lance un ballon haut et doux vers un point au-dessus du cercle, là où le finisseur sera au sommet de son saut. Trop court, la défense l'intercepte ; trop long, il passe au-dessus.",
+   "sent": [
+    [
+     0.02,
+     5.61
+    ],
+    [
+     6.17,
+     9.88
+    ]
+   ]
+  },
+  "move-alleyoop/catch": {
+   "src": "move-alleyoop/catch.m4a",
+   "duration": 6.84,
+   "text": "Le finisseur saute et attrape le ballon au-dessus du cercle, avant de retomber. Passe et saut se rejoignent à un dixième de seconde près.",
+   "sent": [
+    [
+     0.03,
+     3.72
+    ],
+    [
+     4.58,
+     6.61
+    ]
+   ]
+  },
+  "move-alleyoop/slam": {
+   "src": "move-alleyoop/slam.m4a",
+   "duration": 9.96,
+   "text": "Il enfonce le ballon dans le même mouvement. L'a-li-oupe est l'action la plus spectaculaire du basket, et l'une des plus difficiles : elle exige une confiance totale entre passeur et finisseur.",
+   "sent": [
+    [
+     0.03,
+     1.7
+    ],
+    [
+     3.36,
+     9.71
+    ]
+   ]
+  },
+  "move-hook/post": {
+   "src": "move-hook/post.m4a",
+   "duration": 7.26,
+   "text": "Le pivot a reçu au poste bas, dos au panier. Son défenseur est collé derrière lui, entre lui et le cercle. Il sent sa position par le contact.",
+   "sent": [
+    [
+     0.03,
+     2.19
+    ],
+    [
+     2.69,
+     5.1
+    ],
+    [
+     5.59,
+     6.9
+    ]
+   ]
+  },
+  "move-hook/turn": {
+   "src": "move-hook/turn.m4a",
+   "duration": 7.7,
+   "text": "Il fait un pas vers le panier avec le pied gauche et se tourne de profil : son épaule gauche pointe vers le défenseur, le ballon passe du côté droit, le plus loin possible de lui.",
+   "sent": [
+    [
+     0.02,
+     7.47
+    ]
+   ]
+  },
+  "move-hook/sweep": {
+   "src": "move-hook/sweep.m4a",
+   "duration": 9.08,
+   "text": "Il saute sur le pied gauche et son bras droit monte sur le côté, tendu, jusqu'au-dessus de la tête. Le ballon passe au point le plus haut, hors de portée.",
+   "sent": [
+    [
+     0.04,
+     4.85
+    ],
+    [
+     6.77,
+     8.85
+    ]
+   ]
+  },
+  "move-hook/release": {
+   "src": "move-hook/release.m4a",
+   "duration": 9.68,
+   "text": "Le poignet lâche le ballon en douceur, qui tombe dans le cercle. Le bras roulé demande peu de force et beaucoup de toucher. C'était l'arme de plusieurs des plus grands pivots de l'histoire.",
+   "sent": [
+    [
+     0.08,
+     3.1
+    ],
+    [
+     4.11,
+     6.51
+    ],
+    [
+     7.22,
+     9.45
+    ]
+   ]
+  },
+  "pick-and-roll/setup": {
+   "src": "pick-and-roll/setup.m4a",
+   "duration": 10.62,
+   "text": "Le meneur a le ballon en haut. Trois coéquipiers se placent loin de lui, derrière la ligne à 3 points : c'est le spèï-cinng. Le pivot attend près du panier. Chaque attaquant a son défenseur.",
+   "sent": [
+    [
+     0.08,
+     1.28
+    ],
+    [
+     1.7,
+     5.47
+    ],
+    [
+     7.19,
+     8.3
+    ],
+    [
+     9.07,
+     10.33
+    ]
+   ]
+  },
+  "pick-and-roll/screen": {
+   "src": "pick-and-roll/screen.m4a",
+   "duration": 12.64,
+   "text": "Le pivot monte et s'arrête, immobile, collé au flanc du défenseur du meneur. Cet obstacle légal s'appelle un écran, en anglais : scrine ou pik. Le meneur attend qu'il soit bien posé : un écran en mouvement est une faute offensive.",
+   "sent": [
+    [
+     0.02,
+     3.84
+    ],
+    [
+     5.0,
+     8.23
+    ],
+    [
+     8.94,
+     12.42
+    ]
+   ]
+  },
+  "pick-and-roll/use": {
+   "src": "pick-and-roll/use.m4a",
+   "duration": 13.38,
+   "text": "Le meneur passe épaule contre épaule avec son pivot, sans laisser d'espace. Le défenseur du meneur percute l'écran et doit le contourner : pendant une seconde, le meneur a un pas d'avance. Le défenseur du pivot recule pour protéger le panier.",
+   "sent": [
+    [
+     0.07,
+     3.72
+    ],
+    [
+     4.62,
+     9.67
+    ],
+    [
+     10.57,
+     12.73
+    ]
+   ]
+  },
+  "pick-and-roll/pass": {
+   "src": "pick-and-roll/pass.m4a",
+   "duration": 15.64,
+   "text": "Le défenseur du pivot s'est engagé sur le meneur : le pivot est libre dans son dos. Le meneur lâche la passe à l'instant précis où le défenseur du pivot se décide. Trop tôt, le défenseur du pivot aurait pu reculer. Trop tard, l'aide serait arrivée.",
+   "sent": [
+    [
+     0.02,
+     4.0
+    ],
+    [
+     4.94,
+     8.62
+    ],
+    [
+     10.45,
+     12.87
+    ],
+    [
+     13.5,
+     15.41
+    ]
+   ]
+  },
+  "pick-and-roll/finish": {
+   "src": "pick-and-roll/finish.m4a",
+   "duration": 18.56,
+   "text": "Le pivot conclut près du cercle, en lèï-eup ou en deunk. Regardez le défenseur de l'arrière : en venant aider, il a laissé SG seul dans le corner. Si l'aide était arrivée à temps, la passe suivante partait dans le corner pour un tir à 3 points ouvert. Chaque réponse de la défense ouvre une autre porte : c'est ce qui rend le pik ène rôl si efficace.",
+   "sent": [
+    [
+     0.08,
+     2.78
+    ],
+    [
+     4.2,
+     7.85
+    ],
+    [
+     8.47,
+     12.67
+    ],
+    [
+     14.12,
+     18.33
+    ]
+   ]
+  },
+  "pick-and-pop/setup": {
+   "src": "pick-and-pop/setup.m4a",
+   "duration": 11.92,
+   "text": "Même placement que pour le pik ène rôl. Une différence, invisible pour l'instant : ce pivot sait tirer à 3 points. On l'appelle un strètch big, un grand qui étire la défense.",
+   "sent": [
+    [
+     0.04,
+     1.88
+    ],
+    [
+     3.57,
+     7.71
+    ],
+    [
+     8.46,
+     11.7
+    ]
+   ]
+  },
+  "pick-and-pop/screen": {
+   "src": "pick-and-pop/screen.m4a",
+   "duration": 9.64,
+   "text": "Le pivot monte poser un écran sur le défenseur du meneur. Pour la défense, rien ne distingue encore un pik ène pop d'un pik ène rôl : c'est ce qui la piège.",
+   "sent": [
+    [
+     0.08,
+     2.62
+    ],
+    [
+     3.39,
+     9.42
+    ]
+   ]
+  },
+  "pick-and-pop/use": {
+   "src": "pick-and-pop/use.m4a",
+   "duration": 10.76,
+   "text": "Le meneur frôle l'écran et attaque. Le défenseur du pivot recule pour l'attendre dans la raquette. Contre un pik ène rôl, c'est la bonne réponse. Ici, c'est justement ce que l'attaque espérait.",
+   "sent": [
+    [
+     0.02,
+     1.75
+    ],
+    [
+     2.67,
+     5.14
+    ],
+    [
+     5.83,
+     7.87
+    ],
+    [
+     8.35,
+     10.1
+    ]
+   ]
+  },
+  "pick-and-pop/pop": {
+   "src": "pick-and-pop/pop.m4a",
+   "duration": 8.38,
+   "text": "Au lieu de plonger, le pivot recule derrière la ligne à 3 points : c'est le pop. Le défenseur du pivot est collé au meneur dans la raquette, à plus de 5 mètres de lui.",
+   "sent": [
+    [
+     0.03,
+     3.99
+    ],
+    [
+     4.29,
+     8.17
+    ]
+   ]
+  },
+  "pick-and-pop/pass": {
+   "src": "pick-and-pop/pass.m4a",
+   "duration": 7.0,
+   "text": "Le meneur ressort le ballon vers le pivot. Le défenseur du pivot doit sprinter vers lui pour gêner le tir : c'est le klôz-aout. Il part de trop loin.",
+   "sent": [
+    [
+     0.03,
+     1.81
+    ],
+    [
+     2.01,
+     5.59
+    ],
+    [
+     5.98,
+     6.76
+    ]
+   ]
+  },
+  "pick-and-pop/shot": {
+   "src": "pick-and-pop/shot.m4a",
+   "duration": 9.72,
+   "text": "Le pivot tire sans être gêné. Retenez le contraste : le pik ène rôl punit une défense qui sort trop sur le meneur, le pik ène pop punit celle qui recule. Les meilleures équipes alternent les deux.",
+   "sent": [
+    [
+     0.05,
+     1.57
+    ],
+    [
+     3.08,
+     7.27
+    ],
+    [
+     7.83,
+     9.68
+    ]
+   ]
+  },
+  "give-and-go/setup": {
+   "src": "give-and-go/setup.m4a",
+   "duration": 9.18,
+   "text": "Le meneur a le ballon, l'ailier est sur l'aile gauche. Le pivot et les autres sont à droite : tout le côté gauche, entre le meneur et le panier, est vide.",
+   "sent": [
+    [
+     0.02,
+     3.05
+    ],
+    [
+     4.19,
+     8.96
+    ]
+   ]
+  },
+  "give-and-go/give": {
+   "src": "give-and-go/give.m4a",
+   "duration": 10.1,
+   "text": "Le meneur passe à l'ailier. Son défenseur, le défenseur du meneur, fait ce que font presque tous les défenseurs : il tourne la tête pour suivre le ballon.",
+   "sent": [
+    [
+     0.04,
+     1.3
+    ],
+    [
+     2.96,
+     9.87
+    ]
+   ]
+  },
+  "give-and-go/go": {
+   "src": "give-and-go/go.m4a",
+   "duration": 6.86,
+   "text": "Le meneur coupe d'un coup vers le panier, devant le défenseur du meneur qui regardait ailleurs. Il gagne un pas, et un pas suffit.",
+   "sent": [
+    [
+     0.03,
+     4.24
+    ],
+    [
+     5.06,
+     6.64
+    ]
+   ]
+  },
+  "give-and-go/return": {
+   "src": "give-and-go/return.m4a",
+   "duration": 5.72,
+   "text": "L'ailier lui rend le ballon dans la course. La passe arrive devant le meneur, là où il va, pas là où il est.",
+   "sent": [
+    [
+     0.04,
+     1.78
+    ],
+    [
+     2.4,
+     5.11
+    ]
+   ]
+  },
+  "give-and-go/finish": {
+   "src": "give-and-go/finish.m4a",
+   "duration": 12.46,
+   "text": "Le meneur termine en lèï-eup. Deux passes, une course : le guiv ène go punit le défenseur qui regarde le ballon au lieu de son joueur. C'est la première combinaison qu'on apprend, et elle marche encore en ènnbié.",
+   "sent": [
+    [
+     0.08,
+     1.39
+    ],
+    [
+     2.21,
+     7.36
+    ],
+    [
+     9.23,
+     12.23
+    ]
+   ]
+  },
+  "fast-break/rebound": {
+   "src": "fast-break/rebound.m4a",
+   "duration": 13.48,
+   "text": "Vue du terrain entier : l'équipe blanche défendait le panier du bas. L'adversaire rate son tir, le pivot prend le rebond. À cet instant, les cinq défenseurs adverses sont encore en position d'attaque, loin de leur panier.",
+   "sent": [
+    [
+     0.08,
+     3.54
+    ],
+    [
+     5.07,
+     7.54
+    ],
+    [
+     8.81,
+     13.26
+    ]
+   ]
+  },
+  "fast-break/outlet": {
+   "src": "fast-break/outlet.m4a",
+   "duration": 7.66,
+   "text": "Le pivot passe aussitôt au meneur sur le côté. Cette première passe, rapide, vaut plus qu'un dribble : le ballon va toujours plus vite que les joueurs.",
+   "sent": [
+    [
+     0.03,
+     2.01
+    ],
+    [
+     2.75,
+     7.43
+    ]
+   ]
+  },
+  "fast-break/lanes": {
+   "src": "fast-break/lanes.m4a",
+   "duration": 10.12,
+   "text": "Le meneur remonte au centre. Les deux ailiers sprintent le long des lignes de touche : ils occupent les couloirs. Ainsi écartés, ils obligent les deux défenseurs replacés à couvrir toute la largeur.",
+   "sent": [
+    [
+     0.04,
+     1.16
+    ],
+    [
+     1.44,
+     6.01
+    ],
+    [
+     6.61,
+     9.84
+    ]
+   ]
+  },
+  "fast-break/numbers": {
+   "src": "fast-break/numbers.m4a",
+   "duration": 10.44,
+   "text": "Trois attaquants arrivent face à deux défenseurs : c'est un surnombre. Le meneur attaque le défenseur du meneur, qui doit sortir pour l'arrêter. Le défenseur de l'arrière reste seul pour défendre deux ailiers.",
+   "sent": [
+    [
+     0.08,
+     2.76
+    ],
+    [
+     3.38,
+     6.52
+    ],
+    [
+     7.58,
+     10.22
+    ]
+   ]
+  },
+  "fast-break/finish": {
+   "src": "fast-break/finish.m4a",
+   "duration": 13.68,
+   "text": "Le défenseur de l'arrière doit choisir : il reste au centre, l'ailier droit est libre. Le meneur lui passe, lèï-eup. En transition, marquer coûte deux passes et quelques secondes. Face à une défense replacée, il en faut souvent bien plus.",
+   "sent": [
+    [
+     0.02,
+     3.96
+    ],
+    [
+     4.59,
+     6.09
+    ],
+    [
+     7.35,
+     10.07
+    ],
+    [
+     10.81,
+     13.47
+    ]
+   ]
+  },
+  "isolation/clear": {
+   "src": "isolation/clear.m4a",
+   "duration": 10.04,
+   "text": "Le meneur passe à l'ailier, le meilleur attaquant de l'équipe, et s'en va de l'autre côté. Les quatre autres attaquants sont maintenant à gauche : le côté droit est vide. C'est une isolation.",
+   "sent": [
+    [
+     0.02,
+     4.24
+    ],
+    [
+     5.72,
+     8.7
+    ],
+    [
+     9.04,
+     9.79
+    ]
+   ]
+  },
+  "isolation/duel": {
+   "src": "isolation/duel.m4a",
+   "duration": 8.36,
+   "text": "L'ailier fait face à le défenseur de l'ailier en triple menace. Aucun défenseur ne peut aider vite : ils sont tous à plusieurs mètres, occupés avec leurs joueurs.",
+   "sent": [
+    [
+     0.04,
+     2.87
+    ],
+    [
+     3.85,
+     8.13
+    ]
+   ]
+  },
+  "isolation/attack": {
+   "src": "isolation/attack.m4a",
+   "duration": 8.46,
+   "text": "L'ailier part en dribble vers le milieu et s'arrête net avant la raquette, à mi-distance. Le défenseur de l'ailier le suit mais doit freiner, avec un temps de retard.",
+   "sent": [
+    [
+     0.03,
+     4.25
+    ],
+    [
+     5.22,
+     8.22
+    ]
+   ]
+  },
+  "isolation/shot": {
+   "src": "isolation/shot.m4a",
+   "duration": 12.3,
+   "text": "Tir à mi-distance réussi. L'isolation est critiquée car elle laisse quatre joueurs immobiles, mais elle reste précieuse : en fin de match, face à une bonne défense, ou quand l'attaque a trouvé un mis-match.",
+   "sent": [
+    [
+     0.09,
+     1.69
+    ],
+    [
+     3.21,
+     12.08
+    ]
+   ]
+  },
+  "off-ball/still": {
+   "src": "off-ball/still.m4a",
+   "duration": 10.38,
+   "text": "À chaque instant, quatre attaquants n'ont pas le ballon. Ce qu'ils font de ces secondes décide souvent de l'action. Ici, l'ailier est dans le corner droit, le pivot au coude gauche.",
+   "sent": [
+    [
+     0.03,
+     2.17
+    ],
+    [
+     3.77,
+     5.9
+    ],
+    [
+     6.66,
+     10.14
+    ]
+   ]
+  },
+  "off-ball/drive": {
+   "src": "off-ball/drive.m4a",
+   "duration": 6.4,
+   "text": "Le meneur pénètre vers la droite. Les défenseurs proches doivent choisir : rester avec leur joueur, ou aider.",
+   "sent": [
+    [
+     0.02,
+     1.66
+    ],
+    [
+     2.8,
+     6.17
+    ]
+   ]
+  },
+  "off-ball/move": {
+   "src": "off-ball/move.m4a",
+   "duration": 15.22,
+   "text": "Le défenseur de l'ailier vient aider : l'ailier remonte le long de la ligne, du corner vers l'aile, pour sortir de son champ de vision et ouvrir une ligne de passe. Le pivot, lui, plonge le long de la ligne de fond, juste à côté du panier : si son défenseur aide, il est seul pour une passe courte.",
+   "sent": [
+    [
+     0.03,
+     6.8
+    ],
+    [
+     7.19,
+     14.85
+    ]
+   ]
+  },
+  "off-ball/pass": {
+   "src": "off-ball/pass.m4a",
+   "duration": 8.1,
+   "text": "Le meneur ressort le ballon vers l'ailier, à l'endroit exact où il s'est déplacé. Le défenseur de l'ailier doit faire demi-tour et courir vers lui.",
+   "sent": [
+    [
+     0.03,
+     4.04
+    ],
+    [
+     5.31,
+     7.89
+    ]
+   ]
+  },
+  "off-ball/shot": {
+   "src": "off-ball/shot.m4a",
+   "duration": 12.26,
+   "text": "Tir à 3 points ouvert. Si l'ailier était resté dans le corner, le défenseur de l'ailier aurait pu aider puis revenir. En bougeant au moment où son défenseur regardait ailleurs, il s'est rendu introuvable.",
+   "sent": [
+    [
+     0.1,
+     1.22
+    ],
+    [
+     2.18,
+     6.63
+    ],
+    [
+     8.15,
+     12.04
+    ]
+   ]
+  },
+  "spacing/bad": {
+   "src": "spacing/bad.m4a",
+   "duration": 5.76,
+   "text": "Quatre attaquants sont serrés autour de la raquette. Leurs défenseurs aussi : chacun est à deux pas de la route du meneur.",
+   "sent": [
+    [
+     0.1,
+     2.01
+    ],
+    [
+     2.96,
+     5.54
+    ]
+   ]
+  },
+  "spacing/wall": {
+   "src": "spacing/wall.m4a",
+   "duration": 7.72,
+   "text": "Le meneur pénètre. En un pas, trois défenseurs viennent fermer la raquette : c'est un mur. Il doit ressortir sans avoir rien créé.",
+   "sent": [
+    [
+     0.09,
+     0.88
+    ],
+    [
+     2.04,
+     5.09
+    ],
+    [
+     5.73,
+     7.49
+    ]
+   ]
+  },
+  "spacing/reset": {
+   "src": "spacing/reset.m4a",
+   "duration": 8.82,
+   "text": "Les attaquants s'écartent : deux dans les corners, un sur l'aile, le pivot au poste bas. Leurs défenseurs doivent les suivre. Le centre du terrain se vide. C'est le spèï-cinng.",
+   "sent": [
+    [
+     0.03,
+     3.11
+    ],
+    [
+     3.28,
+     4.24
+    ],
+    [
+     5.37,
+     6.66
+    ],
+    [
+     7.52,
+     8.79
+    ]
+   ]
+  },
+  "spacing/lane": {
+   "src": "spacing/lane.m4a",
+   "duration": 8.96,
+   "text": "Même attaque du meneur. Cette fois, pour aider, un défenseur doit faire trois ou quatre pas et laisser un tireur seul. Ils hésitent, et la route du panier reste ouverte.",
+   "sent": [
+    [
+     0.02,
+     0.9
+    ],
+    [
+     1.92,
+     5.77
+    ],
+    [
+     6.78,
+     8.55
+    ]
+   ]
+  },
+  "spacing/finish": {
+   "src": "spacing/finish.m4a",
+   "duration": 9.92,
+   "text": "lèï-eup. Personne n'a passé le ballon, personne n'a posé d'écran : le simple placement a créé le panier. C'est pour ça que les équipes ènnbié recherchent des joueurs capables de tirer à 3 points à tous les postes.",
+   "sent": [
+    [
+     0.02,
+     0.43
+    ],
+    [
+     1.24,
+     5.15
+    ],
+    [
+     5.59,
+     9.71
+    ]
+   ]
+  },
+  "double-team/entry": {
+   "src": "double-team/entry.m4a",
+   "duration": 7.04,
+   "text": "L'ailier passe au pivot, dos au panier au poste bas. Seul contre son défenseur, ce pivot est dangereux : la défense décide de doubler.",
+   "sent": [
+    [
+     0.09,
+     2.63
+    ],
+    [
+     3.29,
+     6.82
+    ]
+   ]
+  },
+  "double-team/double": {
+   "src": "double-team/double.m4a",
+   "duration": 10.72,
+   "text": "Le défenseur de l'ailier quitte l'ailier et fond sur le pivot. Avec le défenseur du pivot dans son dos, le pivot est pris en prise à deux. Il ne peut plus tirer ni dribbler facilement. Mais l'ailier est maintenant seul.",
+   "sent": [
+    [
+     0.02,
+     2.71
+    ],
+    [
+     3.21,
+     6.48
+    ],
+    [
+     7.19,
+     8.86
+    ],
+    [
+     9.26,
+     10.51
+    ]
+   ]
+  },
+  "double-team/kick": {
+   "src": "double-team/kick.m4a",
+   "duration": 9.88,
+   "text": "Le pivot ressort le ballon vers l'ailier libre. La défense doit tourner : le défenseur du meneur quitte le meneur pour fermer l'ailier, le défenseur de l'ailier essaie de revenir.",
+   "sent": [
+    [
+     0.03,
+     2.02
+    ],
+    [
+     3.07,
+     9.64
+    ]
+   ]
+  },
+  "double-team/extra": {
+   "src": "double-team/extra.m4a",
+   "duration": 9.22,
+   "text": "Le défenseur du meneur arrive sur l'ailier. Plutôt que de tirer avec un défenseur dans les bras, l'ailier fait une passe de plus vers le meneur, que le défenseur du meneur vient de quitter. Le meneur est complètement seul.",
+   "sent": [
+    [
+     0.07,
+     2.05
+    ],
+    [
+     2.57,
+     7.31
+    ],
+    [
+     7.62,
+     9.2
+    ]
+   ]
+  },
+  "double-team/shot": {
+   "src": "double-team/shot.m4a",
+   "duration": 9.82,
+   "text": "Tir à 3 points ouvert. Une prise à deux laisse forcément quatre attaquants contre trois défenseurs. Si le ballon circule plus vite que la défense ne tourne, le tir ouvert arrive toujours.",
+   "sent": [
+    [
+     0.07,
+     1.12
+    ],
+    [
+     1.75,
+     4.56
+    ],
+    [
+     5.73,
+     9.57
+    ]
+   ]
+  },
+  "backdoor/deny": {
+   "src": "backdoor/deny.m4a",
+   "duration": 10.44,
+   "text": "Le défenseur de l'arrière défend de façon agressive : il se place entre l'arrière et le ballon, bras tendu, pour empêcher la passe. Il est sur la ligne de passe. Mais il tourne à moitié le dos au panier.",
+   "sent": [
+    [
+     0.06,
+     6.3
+    ],
+    [
+     6.73,
+     7.77
+    ],
+    [
+     8.75,
+     10.23
+    ]
+   ]
+  },
+  "backdoor/fake": {
+   "src": "backdoor/fake.m4a",
+   "duration": 8.56,
+   "text": "L'arrière fait deux pas vers le ballon, comme pour venir le chercher. Le défenseur de l'arrière le suit pour continuer à couper la passe… et s'éloigne encore plus du panier.",
+   "sent": [
+    [
+     0.03,
+     2.65
+    ],
+    [
+     4.18,
+     6.75
+    ],
+    [
+     7.08,
+     8.33
+    ]
+   ]
+  },
+  "backdoor/cut": {
+   "src": "backdoor/cut.m4a",
+   "duration": 10.4,
+   "text": "D'un coup, l'arrière plante son pied et repart vers le panier, derrière le défenseur de l'arrière. C'est le bak-dor : la porte de derrière. Le défenseur de l'arrière est tourné du mauvais côté.",
+   "sent": [
+    [
+     0.1,
+     5.04
+    ],
+    [
+     5.58,
+     7.97
+    ],
+    [
+     8.23,
+     10.16
+    ]
+   ]
+  },
+  "backdoor/pass": {
+   "src": "backdoor/pass.m4a",
+   "duration": 8.18,
+   "text": "Le meneur passe à terre, sous le bras du défenseur de l'arrière. Le timing compte : la passe part au moment où l'arrière démarre, pas quand il arrive.",
+   "sent": [
+    [
+     0.03,
+     2.74
+    ],
+    [
+     4.51,
+     7.98
+    ]
+   ]
+  },
+  "backdoor/finish": {
+   "src": "backdoor/finish.m4a",
+   "duration": 9.88,
+   "text": "lèï-eup facile. Le bak-dor est la réponse naturelle à un défenseur qui coupe les lignes de passe : plus il est agressif, plus l'espace dans son dos est grand.",
+   "sent": [
+    [
+     0.02,
+     0.97
+    ],
+    [
+     2.82,
+     9.28
+    ]
+   ]
+  },
+  "mismatch/screen": {
+   "src": "mismatch/screen.m4a",
+   "duration": 10.06,
+   "text": "Le pivot monte poser un écran sur le défenseur du meneur, le défenseur du meneur. Le défenseur du meneur est petit et rapide ; le défenseur du pivot, qui défend le pivot, est grand et costaud.",
+   "sent": [
+    [
+     0.03,
+     3.58
+    ],
+    [
+     4.81,
+     9.85
+    ]
+   ]
+  },
+  "mismatch/switch": {
+   "src": "mismatch/switch.m4a",
+   "duration": 12.7,
+   "text": "Plutôt que de contourner l'écran, les deux défenseurs échangent leurs joueurs : le défenseur du pivot sort sur le meneur, le défenseur du meneur prend le pivot. C'est un souitch. Le meneur n'a gagné aucun espace… mais regardez les nouveaux duels.",
+   "sent": [
+    [
+     0.09,
+     4.37
+    ],
+    [
+     5.15,
+     6.96
+    ],
+    [
+     7.7,
+     10.97
+    ],
+    [
+     11.32,
+     12.43
+    ]
+   ]
+  },
+  "mismatch/mismatch": {
+   "src": "mismatch/mismatch.m4a",
+   "duration": 10.88,
+   "text": "Le défenseur du meneur mesure environ 1 mètre 85, le pivot 2 mètres 10 et 25 kilos de plus. C'est un mis-match. Le pivot file au poste bas et place le petit défenseur dans son dos.",
+   "sent": [
+    [
+     0.02,
+     5.94
+    ],
+    [
+     6.55,
+     7.23
+    ],
+    [
+     7.85,
+     10.65
+    ]
+   ]
+  },
+  "mismatch/exploit": {
+   "src": "mismatch/exploit.m4a",
+   "duration": 6.74,
+   "text": "Le meneur lobe le ballon au-dessus du défenseur du meneur. Le pivot reçoit, se retourne et marque au-dessus du petit défenseur.",
+   "sent": [
+    [
+     0.03,
+     2.66
+    ],
+    [
+     3.4,
+     6.5
+    ]
+   ]
+  },
+  "mismatch/recap": {
+   "src": "mismatch/recap.m4a",
+   "duration": 11.54,
+   "text": "Provoquer un mis-match, c'est fabriquer un duel gagné d'avance : un grand contre un petit près du panier, ou un joueur rapide contre un grand lent loin du panier. Les attaques ènnbié passent beaucoup de temps à le chercher, et les défenses à l'éviter.",
+   "sent": [
+    [
+     0.03,
+     7.42
+    ],
+    [
+     7.64,
+     11.33
+    ]
+   ]
+  },
+  "bad-pass/setup": {
+   "src": "bad-pass/setup.m4a",
+   "duration": 6.08,
+   "text": "Le meneur pénètre vers la droite. L'arrière est dans le corner droit : c'est là que le meneur compte le trouver.",
+   "sent": [
+    [
+     0.03,
+     1.47
+    ],
+    [
+     3.18,
+     5.85
+    ]
+   ]
+  },
+  "bad-pass/move": {
+   "src": "bad-pass/move.m4a",
+   "duration": 6.42,
+   "text": "L'arrière remonte vers l'aile pour s'ouvrir un autre angle de passe. Le meneur, tête baissée sur son dribble, ne l'a pas vu partir.",
+   "sent": [
+    [
+     0.03,
+     2.76
+    ],
+    [
+     3.47,
+     6.17
+    ]
+   ]
+  },
+  "bad-pass/pass": {
+   "src": "bad-pass/pass.m4a",
+   "duration": 5.76,
+   "text": "Le meneur passe là où l'arrière était, pas là où il est. Personne ne peut attraper le ballon, qui file hors du terrain.",
+   "sent": [
+    [
+     0.03,
+     2.34
+    ],
+    [
+     3.32,
+     5.54
+    ]
+   ]
+  },
+  "bad-pass/call": {
+   "src": "bad-pass/call.m4a",
+   "duration": 8.1,
+   "text": "Le ballon est sorti : c'est une perte de balle pour les blancs, comptée au meneur. Les bleus récupèrent le ballon par une remise en jeu. L'attaque a perdu sa possession sans même tirer.",
+   "sent": [
+    [
+     0.07,
+     3.33
+    ],
+    [
+     3.64,
+     5.66
+    ],
+    [
+     5.94,
+     7.87
+    ]
+   ]
+  },
+  "steal/read": {
+   "src": "steal/read.m4a",
+   "duration": 10.6,
+   "text": "Le meneur fixe l'ailier depuis plusieurs secondes : tout le monde sait où va partir le ballon. Le défenseur de l'ailier fait semblant de laisser son joueur libre, en restant un peu en retrait.",
+   "sent": [
+    [
+     0.03,
+     4.76
+    ],
+    [
+     6.45,
+     10.39
+    ]
+   ]
+  },
+  "steal/jump": {
+   "src": "steal/jump.m4a",
+   "duration": 8.06,
+   "text": "Dès que le ballon part, le défenseur de l'ailier bondit sur la ligne de passe. Il est plus près du ballon que le receveur : il l'attrape avant lui.",
+   "sent": [
+    [
+     0.07,
+     3.91
+    ],
+    [
+     4.99,
+     7.85
+    ]
+   ]
+  },
+  "steal/steal": {
+   "src": "steal/steal.m4a",
+   "duration": 9.98,
+   "text": "Pas de coup de sifflet : le ballon change simplement de camp. C'est une interception pour le défenseur de l'ailier et une perte de balle pour le meneur. Et le défenseur de l'ailier est déjà lancé vers l'autre panier.",
+   "sent": [
+    [
+     0.08,
+     2.52
+    ],
+    [
+     3.14,
+     6.66
+    ],
+    [
+     7.43,
+     9.78
+    ]
+   ]
+  },
+  "steal/break": {
+   "src": "steal/break.m4a",
+   "duration": 9.24,
+   "text": "Les blancs étaient tous placés pour attaquer : personne n'est entre le défenseur de l'ailier et le panier. Une interception enlève une possession à l'attaque et en donne souvent une facile à l'adversaire.",
+   "sent": [
+    [
+     0.08,
+     4.29
+    ],
+    [
+     5.21,
+     8.96
+    ]
+   ]
+  },
+  "travel/hold": {
+   "src": "travel/hold.m4a",
+   "duration": 8.08,
+   "text": "L'attaquant tient le ballon sans dribbler. Le premier pied qui reste au sol devient son pied pivot : ici, le gauche. Il ne doit plus le déplacer.",
+   "sent": [
+    [
+     0.03,
+     1.77
+    ],
+    [
+     2.49,
+     6.01
+    ],
+    [
+     6.82,
+     7.84
+    ]
+   ]
+  },
+  "travel/pivot": {
+   "src": "travel/pivot.m4a",
+   "duration": 10.38,
+   "text": "Il fait tourner son pied droit autour du gauche, vers l'avant puis vers l'arrière, pour protéger le ballon ou trouver un angle de passe. Tant que le pied gauche reste planté, c'est parfaitement légal.",
+   "sent": [
+    [
+     0.03,
+     6.5
+    ],
+    [
+     7.71,
+     10.17
+    ]
+   ]
+  },
+  "travel/lift": {
+   "src": "travel/lift.m4a",
+   "duration": 7.52,
+   "text": "Il avance le pied gauche, puis le droit, sans avoir lâché le ballon pour dribbler. Le pied pivot a bougé : c'est un marcher.",
+   "sent": [
+    [
+     0.04,
+     3.77
+    ],
+    [
+     5.58,
+     7.32
+    ]
+   ]
+  },
+  "travel/call": {
+   "src": "travel/call.m4a",
+   "duration": 9.22,
+   "text": "Coup de sifflet : ballon à l'adversaire. Pour partir en dribble légalement, le ballon doit quitter la main avant que le pied pivot ne se soulève. C'est un réflexe à travailler.",
+   "sent": [
+    [
+     0.09,
+     1.76
+    ],
+    [
+     3.21,
+     7.12
+    ],
+    [
+     7.93,
+     8.96
+    ]
+   ]
+  },
+  "double-dribble/dribble": {
+   "src": "double-dribble/dribble.m4a",
+   "duration": 8.94,
+   "text": "L'attaquant dribble main droite. Tant qu'il dribble, il peut se déplacer où il veut. Mais un joueur n'a droit qu'à une seule séquence de dribble par possession du ballon.",
+   "sent": [
+    [
+     0.02,
+     1.46
+    ],
+    [
+     2.21,
+     4.59
+    ],
+    [
+     5.34,
+     8.73
+    ]
+   ]
+  },
+  "double-dribble/stop": {
+   "src": "double-dribble/stop.m4a",
+   "duration": 7.78,
+   "text": "Il attrape le ballon à deux mains. Son dribble est terminé : il peut encore pivoter, passer ou tirer, mais plus dribbler. Le défenseur le sait, et vient le coller.",
+   "sent": [
+    [
+     0.07,
+     1.27
+    ],
+    [
+     1.62,
+     5.26
+    ],
+    [
+     6.0,
+     7.55
+    ]
+   ]
+  },
+  "double-dribble/again": {
+   "src": "double-dribble/again.m4a",
+   "duration": 5.16,
+   "text": "Sous la pression, il remet le ballon au sol pour repartir. C'est une reprise de dribble.",
+   "sent": [
+    [
+     0.03,
+     2.93
+    ],
+    [
+     3.86,
+     4.9
+    ]
+   ]
+  },
+  "double-dribble/call": {
+   "src": "double-dribble/call.m4a",
+   "duration": 8.22,
+   "text": "Coup de sifflet : ballon à l'adversaire. Toucher le ballon après un tir ou une perte de contrôle ne compte pas comme un arrêt : on peut alors redribbler.",
+   "sent": [
+    [
+     0.09,
+     1.69
+    ],
+    [
+     3.15,
+     8.0
+    ]
+   ]
+  },
+  "off-foul/drive": {
+   "src": "off-foul/drive.m4a",
+   "duration": 6.62,
+   "text": "L'attaquant attaque le panier en ligne droite, tête baissée. Un défenseur arrive en glissant pour se mettre sur sa route.",
+   "sent": [
+    [
+     0.02,
+     2.82
+    ],
+    [
+     3.89,
+     6.41
+    ]
+   ]
+  },
+  "off-foul/set": {
+   "src": "off-foul/set.m4a",
+   "duration": 10.08,
+   "text": "Le défenseur de l'arrière s'arrête net : deux pieds au sol, buste face à l'attaquant, bras devant lui. Il a pris une position de défense légale avant le contact. À partir de là, c'est à l'attaquant de l'éviter.",
+   "sent": [
+    [
+     0.02,
+     4.6
+    ],
+    [
+     5.3,
+     7.23
+    ],
+    [
+     7.89,
+     9.87
+    ]
+   ]
+  },
+  "off-foul/contact": {
+   "src": "off-foul/contact.m4a",
+   "duration": 3.28,
+   "text": "L'attaquant percute le défenseur de plein fouet, buste en avant.",
+   "sent": [
+    [
+     0.1,
+     3.06
+    ]
+   ]
+  },
+  "off-foul/call": {
+   "src": "off-foul/call.m4a",
+   "duration": 13.98,
+   "text": "C'est un passage en force : faute offensive, et l'attaque perd le ballon. Si le défenseur de l'arrière avait encore été en mouvement au contact, la faute aurait été pour lui. Cette différence se joue souvent à un dixième de seconde, c'est l'une des décisions les plus discutées du basket.",
+   "sent": [
+    [
+     0.04,
+     3.99
+    ],
+    [
+     5.81,
+     11.31
+    ],
+    [
+     11.61,
+     13.64
+    ]
+   ]
+  },
+  "shot-clock/pressure": {
+   "src": "shot-clock/pressure.m4a",
+   "duration": 8.68,
+   "text": "Le chrono en haut indique le temps restant pour tirer : il en reste 10. Chaque défenseur colle son joueur. Rien ne s'ouvre. C'est la règle des 24 secondes.",
+   "sent": [
+    [
+     0.08,
+     0.86
+    ],
+    [
+     1.33,
+     3.09
+    ],
+    [
+     3.27,
+     4.23
+    ],
+    [
+     5.25,
+     8.43
+    ]
+   ]
+  },
+  "shot-clock/swing": {
+   "src": "shot-clock/swing.m4a",
+   "duration": 7.58,
+   "text": "Le ballon revient au meneur, puis part à l'ailier. Chaque passe prend presque une seconde, et la défense se replace à chaque fois.",
+   "sent": [
+    [
+     0.07,
+     2.38
+    ],
+    [
+     3.83,
+     7.37
+    ]
+   ]
+  },
+  "shot-clock/late": {
+   "src": "shot-clock/late.m4a",
+   "duration": 7.72,
+   "text": "L'ailier tente de déborder. Le défenseur de l'ailier et le défenseur du pivot ferment la route. Le chrono passe sous 5 secondes et s'affiche en rouge.",
+   "sent": [
+    [
+     0.02,
+     1.22
+    ],
+    [
+     1.92,
+     4.54
+    ],
+    [
+     5.21,
+     7.42
+    ]
+   ]
+  },
+  "shot-clock/airball": {
+   "src": "shot-clock/airball.m4a",
+   "duration": 6.92,
+   "text": "L'ailier tire en déséquilibre juste avant la fin du chrono. Le ballon passe au-dessus du cercle sans le toucher : c'est un èr-bôl.",
+   "sent": [
+    [
+     0.02,
+     2.52
+    ],
+    [
+     3.98,
+     6.7
+    ]
+   ]
+  },
+  "shot-clock/call": {
+   "src": "shot-clock/call.m4a",
+   "duration": 15.54,
+   "text": "Le tir est parti à temps, mais il n'a pas touché le cercle : violation des 24 secondes. Les bleus récupèrent le ballon. S'il avait touché le cercle, le jeu aurait continué. Il existe aussi une règle des 8 secondes pour franchir la ligne médiane, vue au module 6.",
+   "sent": [
+    [
+     0.02,
+     4.48
+    ],
+    [
+     6.14,
+     7.26
+    ],
+    [
+     8.3,
+     10.91
+    ],
+    [
+     11.17,
+     15.33
+    ]
+   ]
+  },
+  "oob/catch": {
+   "src": "oob/catch.m4a",
+   "duration": 7.88,
+   "text": "L'arrière reçoit sur l'aile droite. Son défenseur, le défenseur de l'arrière, se place pour l'empêcher d'aller vers le milieu.",
+   "sent": [
+    [
+     0.02,
+     1.51
+    ],
+    [
+     2.6,
+     7.28
+    ]
+   ]
+  },
+  "oob/drive": {
+   "src": "oob/drive.m4a",
+   "duration": 8.22,
+   "text": "L'arrière attaque le long de la ligne, là où le défenseur de l'arrière l'a laissé aller. Mais le défenseur de l'arrière l'accompagne et le serre de plus en plus contre la ligne de fond.",
+   "sent": [
+    [
+     0.02,
+     3.59
+    ],
+    [
+     4.39,
+     7.99
+    ]
+   ]
+  },
+  "oob/line": {
+   "src": "oob/line.m4a",
+   "duration": 3.2,
+   "text": "En tournant vers le panier, l'arrière pose le pied sur la ligne de fond.",
+   "sent": [
+    [
+     0.02,
+     2.8
+    ]
+   ]
+  },
+  "oob/call": {
+   "src": "oob/call.m4a",
+   "duration": 11.68,
+   "text": "Le ballon est déclaré sorti. Deux règles à retenir : un joueur qui touche la ligne avec le ballon est dehors ; et quand le ballon sort, il revient à l'équipe qui ne l'a pas touché en dernier. Ici, remise en jeu pour les bleus.",
+   "sent": [
+    [
+     0.08,
+     1.3
+    ],
+    [
+     2.73,
+     9.41
+    ],
+    [
+     10.05,
+     11.45
+    ]
+   ]
+  },
+  "fouls/closeout": {
+   "src": "fouls/closeout.m4a",
+   "duration": 7.5,
+   "text": "Le tireur reçoit seul. Son défenseur sprinte vers lui pour gêner le tir : c'est un klôz-aout. Il arrive trop vite pour freiner proprement.",
+   "sent": [
+    [
+     0.09,
+     1.16
+    ],
+    [
+     2.31,
+     5.0
+    ],
+    [
+     5.93,
+     7.29
+    ]
+   ]
+  },
+  "fouls/contact": {
+   "src": "fouls/contact.m4a",
+   "duration": 6.06,
+   "text": "Le tireur monte, le défenseur saute vers lui et rabat la main : il frappe l'avant-bras du tireur au lieu du ballon.",
+   "sent": [
+    [
+     0.03,
+     5.82
+    ]
+   ]
+  },
+  "fouls/call": {
+   "src": "fouls/call.m4a",
+   "duration": 11.1,
+   "text": "Le tir est raté, mais il y a faute sur tireur : 2 lancers francs. Si le tir était derrière la ligne à 3 points : 3 lancers francs. Si le ballon était quand même rentré : panier accordé et 1 lancer franc, le fameux ènde-ouane.",
+   "sent": [
+    [
+     0.04,
+     2.89
+    ],
+    [
+     3.8,
+     6.41
+    ],
+    [
+     6.97,
+     10.83
+    ]
+   ]
+  },
+  "fouls/system": {
+   "src": "fouls/system.m4a",
+   "duration": 23.7,
+   "text": "Chaque faute compte deux fois. Pour le joueur : 6 fautes en ènnbié, 5 en FIBA, et il est exclu du match. Pour l'équipe : à partir de la cinquième faute d'équipe dans un quart-temps, toute faute défensive donne 2 lancers francs. Les fautes les plus graves, antisportives, FIBA, ou flèï-greunt, ènnbié, donnent 2 lancers francs et le ballon. Une faute technique, contestation, comportement, donne 1 lancer franc.",
+   "sent": [
+    [
+     0.02,
+     1.28
+    ],
+    [
+     2.58,
+     6.91
+    ],
+    [
+     7.67,
+     12.18
+    ],
+    [
+     12.59,
+     18.7
+    ],
+    [
+     19.81,
+     23.26
+    ]
+   ]
+  },
+  "stats-box/shot": {
+   "src": "stats-box/shot.m4a",
+   "duration": 10.38,
+   "text": "L'arrière tire à 3 points et rate. Sur la feuille de match, il est noté 0 sur 1 : un tir tenté, aucun réussi. Les statistiques gardent la trace de tout, pas seulement des réussites.",
+   "sent": [
+    [
+     0.08,
+     1.75
+    ],
+    [
+     2.57,
+     6.48
+    ],
+    [
+     7.53,
+     10.14
+    ]
+   ]
+  },
+  "stats-box/oreb": {
+   "src": "stats-box/oreb.m4a",
+   "duration": 8.52,
+   "text": "Le pivot récupère le ballon sous le panier. C'est un rebond offensif : son équipe attaquait déjà, elle garde le ballon. S'il avait été pris par un défenseur, ce serait un rebond défensif.",
+   "sent": [
+    [
+     0.02,
+     1.61
+    ],
+    [
+     1.88,
+     4.86
+    ],
+    [
+     5.59,
+     8.24
+    ]
+   ]
+  },
+  "stats-box/move": {
+   "src": "stats-box/move.m4a",
+   "duration": 5.76,
+   "text": "Le pivot ressort vers le meneur. L'ailier coupe vers le panier, le meneur le sert dans la course.",
+   "sent": [
+    [
+     0.03,
+     1.42
+    ],
+    [
+     2.71,
+     5.54
+    ]
+   ]
+  },
+  "stats-box/score": {
+   "src": "stats-box/score.m4a",
+   "duration": 11.36,
+   "text": "L'ailier marque 2 points. Le meneur reçoit une passe décisive, car sa passe a directement mené au panier. Le pivot, lui, n'a ni point ni passe décisive, mais son rebond a rendu l'action possible.",
+   "sent": [
+    [
+     0.03,
+     1.33
+    ],
+    [
+     3.19,
+     6.61
+    ],
+    [
+     7.39,
+     11.08
+    ]
+   ]
+  },
+  "stats-box/recap": {
+   "src": "stats-box/recap.m4a",
+   "duration": 13.92,
+   "text": "Points : 1 par lancer franc, 2 par panier, 3 derrière la ligne. Rebonds : rebonds offensifs et défensifs additionnés. Passes décisives : passes décisives. Tirs : réussis sur tentés, lancers francs exclus. Une ligne de stats raconte un match entier en quelques chiffres.",
+   "sent": [
+    [
+     0.05,
+     3.26
+    ],
+    [
+     3.75,
+     6.01
+    ],
+    [
+     6.48,
+     8.2
+    ],
+    [
+     8.37,
+     10.6
+    ],
+    [
+     10.76,
+     13.52
+    ]
+   ]
+  },
+  "stats-def/block": {
+   "src": "stats-def/block.m4a",
+   "duration": 9.76,
+   "text": "L'ailier attaque le panier. Le défenseur du pivot quitte le pivot, saute et touche le ballon pendant le tir : c'est un contre. Pour l'ailier, ça reste un tir tenté.",
+   "sent": [
+    [
+     0.02,
+     1.19
+    ],
+    [
+     2.71,
+     7.11
+    ],
+    [
+     7.7,
+     9.15
+    ]
+   ]
+  },
+  "stats-def/dreb": {
+   "src": "stats-def/dreb.m4a",
+   "duration": 10.46,
+   "text": "Le ballon contré est récupéré par le défenseur de l'ailier, un défenseur : c'est un rebond défensif. La possession change de camp. Les bleus vont maintenant attaquer vers le bas de l'écran.",
+   "sent": [
+    [
+     0.03,
+     4.72
+    ],
+    [
+     5.99,
+     7.15
+    ],
+    [
+     8.06,
+     9.86
+    ]
+   ]
+  },
+  "stats-def/steal": {
+   "src": "stats-def/steal.m4a",
+   "duration": 12.94,
+   "text": "Le défenseur du meneur remonte le ballon et tente une passe longue vers le défenseur de l'arrière. Le meneur des blancs l'a anticipée et la coupe. Deux statistiques naissent en même temps : une interception pour lui, une balle perdue pour le défenseur du meneur.",
+   "sent": [
+    [
+     0.03,
+     4.17
+    ],
+    [
+     5.09,
+     6.99
+    ],
+    [
+     7.18,
+     12.71
+    ]
+   ]
+  },
+  "stats-def/punish": {
+   "src": "stats-def/punish.m4a",
+   "duration": 7.76,
+   "text": "Le meneur repart aussitôt vers le panier, avant que la défense se replace. Les points marqués après une balle perdue adverse sont parmi les plus faciles d'un match.",
+   "sent": [
+    [
+     0.02,
+     3.32
+    ],
+    [
+     4.15,
+     7.55
+    ]
+   ]
+  },
+  "stats-def/recap": {
+   "src": "stats-def/recap.m4a",
+   "duration": 14.64,
+   "text": "Interceptions : interceptions. Contres : contres. Balles perdues : balles perdues, comptées au joueur responsable. Un grand protecteur de cercle peut dépasser 2 contres par match ; un bon meneur limite ses balles perdues à 2 ou 3.",
+   "sent": [
+    [
+     0.03,
+     1.82
+    ],
+    [
+     2.24,
+     2.99
+    ],
+    [
+     3.71,
+     8.27
+    ],
+    [
+     8.82,
+     14.42
+    ]
+   ]
+  },
+  "stats-pct/twos": {
+   "src": "stats-pct/twos.m4a",
+   "duration": 9.78,
+   "text": "Trois tirs à 2 points : deux réussis, rond, un raté, croix. Le pivot ne joue ici que le rôle de passeur. Sur la feuille de match, la colonne Tirs indique 2 sur 3.",
+   "sent": [
+    [
+     0.08,
+     3.3
+    ],
+    [
+     4.15,
+     5.83
+    ],
+    [
+     7.15,
+     9.56
+    ]
+   ]
+  },
+  "stats-pct/threes": {
+   "src": "stats-pct/threes.m4a",
+   "duration": 10.32,
+   "text": "Trois tirs à 3 points : un réussi, deux ratés. Ils s'ajoutent à la colonne Tirs, 3 sur 6 en tout, et ont aussi leur propre colonne : 3 pts, 1 sur 3.",
+   "sent": [
+    [
+     0.09,
+     3.26
+    ],
+    [
+     4.32,
+     10.09
+    ]
+   ]
+  },
+  "stats-pct/ft": {
+   "src": "stats-pct/ft.m4a",
+   "duration": 9.68,
+   "text": "Deux lancers francs : un réussi, un raté. Ils n'entrent pas dans la colonne Tirs, ils ont la leur : lancers francs, 1 sur 2. Ils n'apparaissent pas non plus sur la carte des tirs.",
+   "sent": [
+    [
+     0.03,
+     2.41
+    ],
+    [
+     3.05,
+     6.71
+    ],
+    [
+     7.69,
+     9.45
+    ]
+   ]
+  },
+  "stats-pct/read": {
+   "src": "stats-pct/read.m4a",
+   "duration": 20.8,
+   "text": "Tirs : 3 sur 6, soit 50 pour cent. À 3 points : 1 sur 3, soit 33 pour cent. Lancers francs : 1 sur 2. Total : 8 points. Remarquez qu'un tir à 3 points réussi une fois sur trois rapporte en moyenne 1 point par tir, autant qu'un tir à 2 points réussi une fois sur deux. C'est ce calcul qui pousse les équipes ènnbié à tirer de loin.",
+   "sent": [
+    [
+     0.09,
+     2.86
+    ],
+    [
+     3.42,
+     5.83
+    ],
+    [
+     6.48,
+     7.79
+    ],
+    [
+     8.07,
+     9.05
+    ],
+    [
+     9.26,
+     16.86
+    ],
+    [
+     17.97,
+     20.55
+    ]
+   ]
+  },
+  "stats-doubles/double": {
+   "src": "stats-doubles/double.m4a",
+   "duration": 13.32,
+   "text": "Le seuil est 10, dans cinq catégories : points, rebonds, passes décisives, interceptions, contres. Atteindre 10 dans deux d'entre elles, c'est un double-double. Ici : 22 points et 11 rebonds. C'est fréquent chez les bons intérieurs.",
+   "sent": [
+    [
+     0.03,
+     5.11
+    ],
+    [
+     5.68,
+     7.93
+    ],
+    [
+     9.21,
+     10.98
+    ],
+    [
+     11.64,
+     12.81
+    ]
+   ]
+  },
+  "stats-doubles/triple": {
+   "src": "stats-doubles/triple.m4a",
+   "duration": 11.88,
+   "text": "Avec 10 passes décisives en plus, c'est un triple-double. Longtemps rare, il est devenu courant chez les meneurs et ailiers polyvalents. Russell Westbrook détient le record du nombre de triple-doubles en carrière.",
+   "sent": [
+    [
+     0.03,
+     2.49
+    ],
+    [
+     3.74,
+     6.97
+    ],
+    [
+     8.86,
+     11.65
+    ]
+   ]
+  },
+  "stats-doubles/quad": {
+   "src": "stats-doubles/quad.m4a",
+   "duration": 21.64,
+   "text": "Quatre catégories à 10, ici avec 10 contres. C'est arrivé seulement quatre fois en ènnbié : Nate Thurmond, 1974, Alvin Robertson, 1986, Hakeem Olajuwon, 1990, et David Robinson, 1994. Les interceptions et les contres ne sont comptés que depuis la saison 1973-1974.",
+   "sent": [
+    [
+     0.03,
+     2.42
+    ],
+    [
+     2.72,
+     14.89
+    ],
+    [
+     16.08,
+     21.44
+    ]
+   ]
+  },
+  "stats-doubles/quint": {
+   "src": "stats-doubles/quint.m4a",
+   "duration": 4.52,
+   "text": "Les cinq catégories à 10 ou plus. Personne ne l'a jamais réussi en ènnbié.",
+   "sent": [
+    [
+     0.02,
+     1.84
+    ],
+    [
+     2.69,
+     4.27
+    ]
+   ]
+  },
+  "stats-doubles/reality": {
+   "src": "stats-doubles/reality.m4a",
+   "duration": 13.7,
+   "text": "Ce joueur n'existe pas : 10 interceptions et 10 contres dans le même match, c'est irréaliste. Retenez l'ordre de rareté : le double-double est une belle soirée, le triple-double une performance qu'on remarque, le quadruple-double un moment historique.",
+   "sent": [
+    [
+     0.03,
+     6.09
+    ],
+    [
+     6.91,
+     13.47
+    ]
+   ]
+  },
+  "rules-quarters/quarters": {
+   "src": "rules-quarters/quarters.m4a",
+   "duration": 11.96,
+   "text": "Un match se joue en quatre périodes, les quarts-temps. En ènnbié, chacun dure 12 minutes, soit 48 minutes de jeu. En FIBA, compétitions internationales et championnats européens, 10 minutes, soit 40 minutes.",
+   "sent": [
+    [
+     0.03,
+     2.27
+    ],
+    [
+     3.17,
+     6.44
+    ],
+    [
+     7.09,
+     11.74
+    ]
+   ]
+  },
+  "rules-quarters/half": {
+   "src": "rules-quarters/half.m4a",
+   "duration": 9.44,
+   "text": "Après le deuxième quart-temps, une pause de 15 minutes : la mi-temps. Entre le premier et le deuxième, et entre le troisième et le quatrième, il n'y a qu'une courte pause de deux minutes environ.",
+   "sent": [
+    [
+     0.02,
+     3.21
+    ],
+    [
+     3.74,
+     9.21
+    ]
+   ]
+  },
+  "rules-quarters/ot": {
+   "src": "rules-quarters/ot.m4a",
+   "duration": 10.4,
+   "text": "En cas d'égalité à la fin du quatrième quart-temps, on joue une prolongation de 5 minutes. Encore égalité ? Une autre, et ainsi de suite jusqu'à ce qu'une équipe mène à la fin d'une prolongation.",
+   "sent": [
+    [
+     0.03,
+     4.13
+    ],
+    [
+     4.99,
+     5.72
+    ],
+    [
+     6.48,
+     10.2
+    ]
+   ]
+  },
+  "rules-quarters/real": {
+   "src": "rules-quarters/real.m4a",
+   "duration": 13.32,
+   "text": "Le chrono de match s'arrête à chaque coup de sifflet, sur les lancers francs, les temps-morts, les sorties de balle. Résultat : un match ènnbié de 48 minutes de jeu dure environ 2 heures 15. Le temps affiché est donc du temps de jeu effectif.",
+   "sent": [
+    [
+     0.02,
+     4.5
+    ],
+    [
+     5.93,
+     10.03
+    ],
+    [
+     11.05,
+     13.06
+    ]
+   ]
+  },
+  "rules-clocks/eight": {
+   "src": "rules-clocks/eight.m4a",
+   "duration": 12.46,
+   "text": "Le meneur part de son terrain arrière, pressé par le défenseur du meneur. Il a 8 secondes pour franchir la ligne médiane, en ènnbié comme en FIBA. Une fois passé, il ne pourra plus revenir en arrière avec le ballon.",
+   "sent": [
+    [
+     0.08,
+     3.75
+    ],
+    [
+     4.76,
+     7.99
+    ],
+    [
+     9.52,
+     12.23
+    ]
+   ]
+  },
+  "rules-clocks/twentyfour": {
+   "src": "rules-clocks/twentyfour.m4a",
+   "duration": 11.92,
+   "text": "Le chrono des 24 secondes, lui, tourne depuis la récupération du ballon : les 8 secondes ne s'ajoutent pas, elles sont comprises dedans. Après un rebond offensif où le ballon a touché le cercle, il repart à 14.",
+   "sent": [
+    [
+     0.02,
+     6.64
+    ],
+    [
+     7.75,
+     11.42
+    ]
+   ]
+  },
+  "rules-clocks/three": {
+   "src": "rules-clocks/three.m4a",
+   "duration": 8.6,
+   "text": "Le pivot entre dans la raquette. Un attaquant ne peut pas y rester plus de 3 secondes d'affilée : le compteur tourne. Il ressort juste à temps, et le compteur repart à zéro.",
+   "sent": [
+    [
+     0.02,
+     1.45
+    ],
+    [
+     1.99,
+     5.57
+    ],
+    [
+     6.01,
+     8.39
+    ]
+   ]
+  },
+  "rules-clocks/five": {
+   "src": "rules-clocks/five.m4a",
+   "duration": 13.38,
+   "text": "L'ailier reçoit, serré de près par le défenseur de l'ailier, et garde le ballon sans dribbler. En FIBA, il a 5 secondes pour passer, tirer ou dribbler. Et dans les deux règlements, une remise en jeu doit être faite en moins de 5 secondes.",
+   "sent": [
+    [
+     0.03,
+     4.93
+    ],
+    [
+     6.03,
+     9.16
+    ],
+    [
+     9.73,
+     13.16
+    ]
+   ]
+  },
+  "rules-clocks/recap": {
+   "src": "rules-clocks/recap.m4a",
+   "duration": 8.98,
+   "text": "Chaque violation donne le ballon à l'adversaire. Ces règles ont une même fonction : empêcher une équipe de gagner du temps ou de s'installer sous le panier, et garder un jeu rapide.",
+   "sent": [
+    [
+     0.03,
+     2.04
+    ],
+    [
+     2.69,
+     8.37
+    ]
+   ]
+  },
+  "rules-ft/setup": {
+   "src": "rules-ft/setup.m4a",
+   "duration": 9.72,
+   "text": "Le tireur se place derrière la ligne de lancer franc. Les autres s'alignent le long de la raquette, sur des emplacements marqués : les défenseurs, bleus, prennent les places les plus proches du panier, les attaquants s'intercalent.",
+   "sent": [
+    [
+     0.02,
+     1.76
+    ],
+    [
+     2.7,
+     9.5
+    ]
+   ]
+  },
+  "rules-ft/first": {
+   "src": "rules-ft/first.m4a",
+   "duration": 6.36,
+   "text": "Le ballon rentre : 1 point. Personne ne bouge pendant le premier lancer quand un second suit : le rebond ne compte que sur le dernier.",
+   "sent": [
+    [
+     0.03,
+     1.34
+    ],
+    [
+     2.06,
+     6.12
+    ]
+   ]
+  },
+  "rules-ft/second": {
+   "src": "rules-ft/second.m4a",
+   "duration": 7.72,
+   "text": "Sur le dernier lancer, les joueurs alignés peuvent entrer dans la raquette dès que le ballon quitte la main du tireur. Le tir est raté : c'est la course au rebond.",
+   "sent": [
+    [
+     0.04,
+     4.87
+    ],
+    [
+     5.61,
+     7.51
+    ]
+   ]
+  },
+  "rules-ft/rebound": {
+   "src": "rules-ft/rebound.m4a",
+   "duration": 13.84,
+   "text": "Le défenseur de l'ailier fort capte le rebond : les places proches du panier ont donné l'avantage à la défense. Rappel : 2 lancers après une faute sur tireur à 2 points, 3 après une faute sur un tir à 3 points, 1 si le panier a été marqué malgré la faute.",
+   "sent": [
+    [
+     0.02,
+     6.77
+    ],
+    [
+     7.01,
+     13.63
+    ]
+   ]
+  },
+  "rules-zones/nba": {
+   "src": "rules-zones/nba.m4a",
+   "duration": 7.2,
+   "text": "Sur ce terrain ènnbié, la ligne à 3 points est à 7 mètres 24 du panier dans l'axe. L'arrière se place juste derrière.",
+   "sent": [
+    [
+     0.04,
+     4.58
+    ],
+    [
+     5.42,
+     6.98
+    ]
+   ]
+  },
+  "rules-zones/fiba": {
+   "src": "rules-zones/fiba.m4a",
+   "duration": 11.42,
+   "text": "En pointillés rouges : la ligne FIBA, à 6 mètres 75. Elle est environ 50 centimètres plus proche dans l'axe. L'arrière peut avancer d'un pas et son tir vaudrait toujours 3 points en FIBA… mais seulement 2 en ènnbié.",
+   "sent": [
+    [
+     0.03,
+     3.49
+    ],
+    [
+     4.18,
+     6.34
+    ],
+    [
+     6.97,
+     9.83
+    ],
+    [
+     10.22,
+     11.21
+    ]
+   ]
+  },
+  "rules-zones/corner": {
+   "src": "rules-zones/corner.m4a",
+   "duration": 6.8,
+   "text": "Dans le corner, les deux lignes sont presque confondues : 6 mètres 70 en ènnbié, 6 mètres 60 en FIBA.",
+   "sent": [
+    [
+     0.07,
+     6.57
+    ]
+   ]
+  },
+  "rules-zones/paint": {
+   "src": "rules-zones/paint.m4a",
+   "duration": 13.28,
+   "text": "La raquette est rectangulaire dans les deux règlements, et quasiment de la même largeur. La zone restrictive mesure 1 mètre 22 de rayon en ènnbié, 1 mètre 25 en FIBA. Le cercle est à 3 mètres 05 de haut partout.",
+   "sent": [
+    [
+     0.1,
+     3.75
+    ],
+    [
+     5.68,
+     10.05
+    ],
+    [
+     10.99,
+     13.06
+    ]
+   ]
+  },
+  "rules-violations/shot": {
+   "src": "rules-violations/shot.m4a",
+   "duration": 5.54,
+   "text": "L'arrière tire de loin. Sous le panier, le pivot adverse attend, prêt à sauter.",
+   "sent": [
+    [
+     0.03,
+     1.1
+    ],
+    [
+     2.28,
+     5.3
+    ]
+   ]
+  },
+  "rules-violations/down": {
+   "src": "rules-violations/down.m4a",
+   "duration": 7.42,
+   "text": "Le ballon passe le sommet de sa trajectoire et redescend vers le cercle. À partir de ce moment, personne n'a le droit de le toucher tant qu'il peut encore entrer.",
+   "sent": [
+    [
+     0.03,
+     3.09
+    ],
+    [
+     3.75,
+     7.2
+    ]
+   ]
+  },
+  "rules-violations/touch": {
+   "src": "rules-violations/touch.m4a",
+   "duration": 7.7,
+   "text": "Le défenseur frappe le ballon juste au-dessus du cercle, alors qu'il descendait. Ce n'est pas un contre : c'est une interférence, gôl-tènnding.",
+   "sent": [
+    [
+     0.02,
+     3.18
+    ],
+    [
+     4.64,
+     7.44
+    ]
+   ]
+  },
+  "rules-violations/call": {
+   "src": "rules-violations/call.m4a",
+   "duration": 9.0,
+   "text": "Coup de sifflet : le panier compte comme s'il était rentré. Si c'est un attaquant qui touche le ballon en descente, le panier est annulé et le ballon va à la défense.",
+   "sent": [
+    [
+     0.1,
+     2.7
+    ],
+    [
+     3.7,
+     8.43
+    ]
+   ]
+  },
+  "rules-violations/recap": {
+   "src": "rules-violations/recap.m4a",
+   "duration": 15.1,
+   "text": "Une violation n'est pas une faute : pas de contact, pas de lancer franc, seulement le ballon à l'adversaire. Les principales : marcher, reprise de dribble, sortie, 3, 5, 8 et 24 secondes, retour en zone, ramener le ballon dans son terrain arrière, pied volontaire, et l'interférence.",
+   "sent": [
+    [
+     0.02,
+     6.69
+    ],
+    [
+     7.15,
+     14.87
+    ]
+   ]
+  },
+  "quiz-lvl1/q1-question": {
+   "src": "quiz-lvl1/q1-question.m4a",
+   "duration": 4.54,
+   "text": "Le pivot s'arrête, collé au défenseur du meneur. Quelle action se prépare ?",
+   "sent": [
+    [
+     0.03,
+     2.36
+    ],
+    [
+     3.4,
+     4.32
+    ]
+   ]
+  },
+  "quiz-lvl1/q1-retenir": {
+   "src": "quiz-lvl1/q1-retenir.m4a",
+   "duration": 9.68,
+   "text": "Un grand qui monte au contact du défenseur du porteur, loin du panier : c'est un écran sur porteur. Il annonce un pik ène rôl, le grand plonge, ou un pik ène pop, il s'écarte.",
+   "sent": [
+    [
+     0.03,
+     4.83
+    ],
+    [
+     5.46,
+     9.29
+    ]
+   ]
+  },
+  "quiz-lvl1/q2-question": {
+   "src": "quiz-lvl1/q2-question.m4a",
+   "duration": 1.98,
+   "text": "Quel geste l'attaquant vient-il de faire ?",
+   "sent": [
+    [
+     0.08,
+     1.73
+    ]
+   ]
+  },
+  "quiz-lvl1/q2-retenir": {
+   "src": "quiz-lvl1/q2-retenir.m4a",
+   "duration": 7.22,
+   "text": "Pour reconnaître un dribble, regardez où passe le ballon : devant le corps, kross-ôveur, entre les jambes, dans le dos, ou en tournant, spin.",
+   "sent": [
+    [
+     0.09,
+     6.99
+    ]
+   ]
+  },
+  "quiz-lvl1/q3-question": {
+   "src": "quiz-lvl1/q3-question.m4a",
+   "duration": 4.16,
+   "text": "L'attaquant tient le ballon et avance. L'arbitre va siffler : pourquoi ?",
+   "sent": [
+    [
+     0.11,
+     1.95
+    ],
+    [
+     2.45,
+     3.96
+    ]
+   ]
+  },
+  "quiz-lvl1/q3-retenir": {
+   "src": "quiz-lvl1/q3-retenir.m4a",
+   "duration": 7.3,
+   "text": "Ballon en main, on peut pivoter sur un pied, pas se déplacer. Pour avancer, le ballon doit quitter la main avant que le pied pivot ne se lève.",
+   "sent": [
+    [
+     0.03,
+     2.94
+    ],
+    [
+     3.66,
+     7.06
+    ]
+   ]
+  },
+  "quiz-lvl1/q4-question": {
+   "src": "quiz-lvl1/q4-question.m4a",
+   "duration": 3.44,
+   "text": "Combien d'attaquants face à combien de défenseurs dans cette action ?",
+   "sent": [
+    [
+     0.09,
+     3.2
+    ]
+   ]
+  },
+  "quiz-lvl1/q4-retenir": {
+   "src": "quiz-lvl1/q4-retenir.m4a",
+   "duration": 5.38,
+   "text": "En contre-attaque, comptez tout de suite les joueurs devant le ballon : un surnombre garantit presque toujours un tir facile.",
+   "sent": [
+    [
+     0.02,
+     5.12
+    ]
+   ]
+  },
+  "quiz-lvl1/q5-question": {
+   "src": "quiz-lvl1/q5-question.m4a",
+   "duration": 5.78,
+   "text": "Après avoir ramassé le ballon, combien d'appuis l'attaquant a-t-il le droit de faire avant de tirer ?",
+   "sent": [
+    [
+     0.09,
+     5.13
+    ]
+   ]
+  },
+  "quiz-lvl1/q5-retenir": {
+   "src": "quiz-lvl1/q5-retenir.m4a",
+   "duration": 5.36,
+   "text": "lèï-eup, iou-ro-stèp : comptez un, deux, saut. C'est la règle qui rend ces gestes légaux.",
+   "sent": [
+    [
+     0.02,
+     3.09
+    ],
+    [
+     3.63,
+     5.13
+    ]
+   ]
+  },
+  "quiz-lvl2/q1-question": {
+   "src": "quiz-lvl2/q1-question.m4a",
+   "duration": 4.26,
+   "text": "Pourquoi le défenseur le défenseur de l'arrière quitte-t-il son joueur ?",
+   "sent": [
+    [
+     0.09,
+     3.63
+    ]
+   ]
+  },
+  "quiz-lvl2/q1-retenir": {
+   "src": "quiz-lvl2/q1-retenir.m4a",
+   "duration": 7.1,
+   "text": "Toute aide laisse quelqu'un libre. Quand un défenseur vient aider, cherchez le joueur qu'il a quitté : c'est souvent là que part la passe.",
+   "sent": [
+    [
+     0.08,
+     1.6
+    ],
+    [
+     2.33,
+     6.89
+    ]
+   ]
+  },
+  "quiz-lvl2/q2-retenir": {
+   "src": "quiz-lvl2/q2-retenir.m4a",
+   "duration": 5.86,
+   "text": "Le timing d'une passe compte plus que sa force. Le bon passeur attend que le défenseur choisisse, puis punit son choix.",
+   "sent": [
+    [
+     0.02,
+     1.96
+    ],
+    [
+     2.83,
+     5.61
+    ]
+   ]
+  },
+  "quiz-lvl2/q3-question": {
+   "src": "quiz-lvl2/q3-question.m4a",
+   "duration": 1.94,
+   "text": "Pourquoi le pivot plonge-t-il vers le panier ?",
+   "sent": [
+    [
+     0.1,
+     1.72
+    ]
+   ]
+  },
+  "quiz-lvl2/q3-retenir": {
+   "src": "quiz-lvl2/q3-retenir.m4a",
+   "duration": 8.78,
+   "text": "Après un écran, le poseur devient une menace : il plonge, rôl, ou s'écarte, pop. Son défenseur doit choisir, et chaque choix ouvre une porte.",
+   "sent": [
+    [
+     0.04,
+     4.97
+    ],
+    [
+     6.01,
+     8.38
+    ]
+   ]
+  },
+  "quiz-lvl2/q4-question": {
+   "src": "quiz-lvl2/q4-question.m4a",
+   "duration": 2.72,
+   "text": "Pourquoi les attaquants filent-ils dans les corners et sur l'aile ?",
+   "sent": [
+    [
+     0.05,
+     2.5
+    ]
+   ]
+  },
+  "quiz-lvl2/q4-retenir": {
+   "src": "quiz-lvl2/q4-retenir.m4a",
+   "duration": 6.04,
+   "text": "Un joueur peut aider son équipe sans toucher le ballon : rien qu'en se plaçant loin, il emmène son défenseur avec lui.",
+   "sent": [
+    [
+     0.03,
+     5.78
+    ]
+   ]
+  },
+  "quiz-lvl2/q5-question": {
+   "src": "quiz-lvl2/q5-question.m4a",
+   "duration": 3.9,
+   "text": "Les défenseurs ont échangé leurs joueurs. Pourquoi l’attaque cherche-t-elle ce duel ?",
+   "sent": [
+    [
+     0.02,
+     1.56
+    ],
+    [
+     2.31,
+     3.68
+    ]
+   ]
+  },
+  "quiz-lvl2/q5-retenir": {
+   "src": "quiz-lvl2/q5-retenir.m4a",
+   "duration": 6.88,
+   "text": "Quand une défense échange sur un écran, regardez les nouveaux duels. L'attaque va presque toujours chercher le plus déséquilibré.",
+   "sent": [
+    [
+     0.09,
+     3.17
+    ],
+    [
+     4.52,
+     6.65
+    ]
+   ]
+  },
+  "quiz-lvl3/q1-question": {
+   "src": "quiz-lvl3/q1-question.m4a",
+   "duration": 4.88,
+   "text": "Le défenseur de l'arrière coupe la ligne de passe et monte avec l'arrière. Que va faire l'arrière ?",
+   "sent": [
+    [
+     0.07,
+     3.3
+    ],
+    [
+     3.99,
+     4.67
+    ]
+   ]
+  },
+  "quiz-lvl3/q1-retenir": {
+   "src": "quiz-lvl3/q1-retenir.m4a",
+   "duration": 9.96,
+   "text": "Défenseur trop agressif sur la ligne de passe = bak-dor. Guettez l'attaquant qui fait deux pas vers le ballon : il prépare souvent l'appel inverse.",
+   "sent": [
+    [
+     0.07,
+     4.42
+    ],
+    [
+     6.14,
+     9.73
+    ]
+   ]
+  },
+  "quiz-lvl3/q2-question": {
+   "src": "quiz-lvl3/q2-question.m4a",
+   "duration": 3.06,
+   "text": "Le pivot est pris à deux. Qui est libre ?",
+   "sent": [
+    [
+     0.03,
+     0.99
+    ],
+    [
+     1.95,
+     2.38
+    ]
+   ]
+  },
+  "quiz-lvl3/q2-retenir": {
+   "src": "quiz-lvl3/q2-retenir.m4a",
+   "duration": 8.58,
+   "text": "Face à une prise à deux, cherchez le joueur dont le défenseur est parti doubler. Si le ballon y va vite, la défense doit tourner, et un autre se libère.",
+   "sent": [
+    [
+     0.07,
+     3.71
+    ],
+    [
+     5.1,
+     8.32
+    ]
+   ]
+  },
+  "quiz-lvl3/q3-question": {
+   "src": "quiz-lvl3/q3-question.m4a",
+   "duration": 4.46,
+   "text": "Le défenseur du pivot est resté dans la raquette avec le meneur. Où doit aller le ballon ?",
+   "sent": [
+    [
+     0.04,
+     2.51
+    ],
+    [
+     3.53,
+     4.24
+    ]
+   ]
+  },
+  "quiz-lvl3/q3-retenir": {
+   "src": "quiz-lvl3/q3-retenir.m4a",
+   "duration": 11.56,
+   "text": "Défenseur du poseur qui recule = pik ène pop. Défenseur qui sort sur le porteur = pik ène rôl. Regarder le défenseur du grand suffit à prévoir la suite.",
+   "sent": [
+    [
+     0.03,
+     2.64
+    ],
+    [
+     3.88,
+     6.67
+    ],
+    [
+     8.55,
+     11.2
+    ]
+   ]
+  },
+  "quiz-lvl3/q4-question": {
+   "src": "quiz-lvl3/q4-question.m4a",
+   "duration": 5.5,
+   "text": "Le défenseur vient de poser ses deux pieds. Si l'attaquant le percute maintenant, qui sera sanctionné ?",
+   "sent": [
+    [
+     0.07,
+     1.87
+    ],
+    [
+     3.09,
+     5.3
+    ]
+   ]
+  },
+  "quiz-lvl3/q4-retenir": {
+   "src": "quiz-lvl3/q4-retenir.m4a",
+   "duration": 8.58,
+   "text": "Pieds posés, buste face à l'attaquant, avant le contact et hors de la zone restrictive : le défenseur prend la charge. S'il bouge encore, c'est lui qui est sanctionné.",
+   "sent": [
+    [
+     0.09,
+     5.73
+    ],
+    [
+     6.44,
+     8.33
+    ]
+   ]
+  },
+  "quiz-lvl3/q5-question": {
+   "src": "quiz-lvl3/q5-question.m4a",
+   "duration": 3.88,
+   "text": "Le chrono est à zéro, le ballon est en l’air et ne touchera pas le cercle. Que va-t-il se passer ?",
+   "sent": [
+    [
+     0.04,
+     2.56
+    ],
+    [
+     2.76,
+     3.81
+    ]
+   ]
+  },
+  "quiz-lvl3/q5-retenir": {
+   "src": "quiz-lvl3/q5-retenir.m4a",
+   "duration": 6.84,
+   "text": "Un tir lancé avant la fin du chrono compte s'il touche le cercle. Un èr-bôl en fin de possession, c'est une violation des 24 secondes.",
+   "sent": [
+    [
+     0.03,
+     2.51
+    ],
+    [
+     3.73,
+     6.61
+    ]
+   ]
+  },
+  "double-dribble/twohands": {
+   "src": "double-dribble/twohands.m4a",
+   "duration": 6.16,
+   "text": "Cette fois, il frappe le ballon avec les deux mains en même temps. Le dribble se fait toujours d'une seule main à la fois.",
+   "sent": [
+    [
+     0.03,
+     2.68
+    ],
+    [
+     4.04,
+     5.91
+    ]
+   ]
+  },
+  "double-dribble/call2": {
+   "src": "double-dribble/call2.m4a",
+   "duration": 8.26,
+   "text": "Coup de sifflet : dribbler des deux mains en même temps est aussi une reprise de dribble. On peut changer de main entre deux rebonds, jamais toucher le ballon des deux mains pendant le dribble.",
+   "sent": [
+    [
+     0.03,
+     3.66
+    ],
+    [
+     4.29,
+     7.9
+    ]
+   ]
+  },
+  "off-foul/inside": {
+   "src": "off-foul/inside.m4a",
+   "duration": 7.52,
+   "text": "Même attaque, mais cette fois le défenseur se place juste sous le panier, dans le demi-cercle coloré au sol : la zone restrictive.",
+   "sent": [
+    [
+     0.02,
+     7.21
+    ]
+   ]
+  },
+  "off-foul/call2": {
+   "src": "off-foul/call2.m4a",
+   "duration": 15.78,
+   "text": "Le contact est identique, mais la décision s'inverse. Dans la zone restrictive, un défenseur ne peut pas obtenir de passage en force : c'est lui qui est sanctionné. Le panier compte, et l'attaquant tire un lancer franc. Cette zone empêche les défenseurs d'attendre sous le cercle pour voler des fautes.",
+   "sent": [
+    [
+     0.08,
+     2.58
+    ],
+    [
+     3.59,
+     8.28
+    ],
+    [
+     9.68,
+     11.79
+    ],
+    [
+     12.14,
+     15.55
+    ]
+   ]
+  },
+  "oob/deflect": {
+   "src": "oob/deflect.m4a",
+   "duration": 7.72,
+   "text": "Le meneur passe vers l'ailier. Le défenseur de l'ailier tend le bras, touche le ballon du bout des doigts, et le ballon file hors du terrain.",
+   "sent": [
+    [
+     0.03,
+     1.29
+    ],
+    [
+     2.87,
+     7.48
+    ]
+   ]
+  },
+  "oob/lasttouch": {
+   "src": "oob/lasttouch.m4a",
+   "duration": 14.58,
+   "text": "Le ballon est sorti, et le dernier à l'avoir touché est le défenseur de l'ailier, un défenseur. Ce sont donc les blancs, l'attaque, qui gardent le ballon : remise en jeu pour eux. Peu importe qui a fait la passe : seule compte la dernière main.",
+   "sent": [
+    [
+     0.09,
+     5.35
+    ],
+    [
+     6.41,
+     10.13
+    ],
+    [
+     11.54,
+     13.92
+    ]
+   ]
+  },
+  "rules-clocks/fourteen": {
+   "src": "rules-clocks/fourteen.m4a",
+   "duration": 17.16,
+   "text": "Le meneur tire : le ballon touche le cercle sans entrer. Le pivot prend le rebond offensif. Regardez le chrono : il ne repart pas à 24, mais à 14. L'attaque a déjà eu sa chance, elle a un peu moins de temps pour la suivante. Règle identique en ènnbié et en FIBA.",
+   "sent": [
+    [
+     0.08,
+     3.06
+    ],
+    [
+     3.97,
+     5.46
+    ],
+    [
+     7.45,
+     10.82
+    ],
+    [
+     11.5,
+     14.41
+    ],
+    [
+     14.62,
+     16.93
+    ]
+   ]
+  },
+  "court-map/intro": {
+   "src": "court-map/intro.m4a",
+   "duration": 8.64,
+   "text": "Lire le terrain. Les zones du terrain, ce qu'elles valent, et qui les occupe. La carte qu'il faut avoir en tête pour suivre n'importe quelle action.",
+   "sent": [
+    [
+     0.04,
+     0.76
+    ],
+    [
+     2.66,
+     5.07
+    ],
+    [
+     6.02,
+     8.41
+    ]
+   ]
+  },
+  "pos-pg/intro": {
+   "src": "pos-pg/intro.m4a",
+   "duration": 7.36,
+   "text": "Meneur, poïnnt gard. Le chef d'orchestre : il remonte le ballon, lit la défense et crée des tirs pour les autres autant que pour lui.",
+   "sent": [
+    [
+     0.02,
+     1.39
+    ],
+    [
+     2.19,
+     7.15
+    ]
+   ]
+  },
+  "pos-sg/intro": {
+   "src": "pos-sg/intro.m4a",
+   "duration": 10.32,
+   "text": "Arrière, chou-tinng gard. Le tireur. Il passe l'essentiel de l'action sans ballon, à courir autour des écrans pour se libérer une demi-seconde.",
+   "sent": [
+    [
+     0.03,
+     1.57
+    ],
+    [
+     3.2,
+     3.69
+    ],
+    [
+     4.78,
+     9.71
+    ]
+   ]
+  },
+  "pos-sf/intro": {
+   "src": "pos-sf/intro.m4a",
+   "duration": 9.78,
+   "text": "Ailier, smôl for-oueurd. Le joueur à tout faire : tir, dribble, passe, défense sur le meilleur adversaire. Ici, il prend son défenseur en un contre un.",
+   "sent": [
+    [
+     0.02,
+     1.7
+    ],
+    [
+     2.54,
+     6.87
+    ],
+    [
+     7.57,
+     9.57
+    ]
+   ]
+  },
+  "pos-pf/intro": {
+   "src": "pos-pf/intro.m4a",
+   "duration": 9.36,
+   "text": "Ailier fort, pa-oueur for-oueurd. Le travailleur : écrans, rebonds, contacts. Ici, il transforme un tir raté en deuxième chance.",
+   "sent": [
+    [
+     0.02,
+     1.87
+    ],
+    [
+     3.59,
+     5.75
+    ],
+    [
+     6.48,
+     9.15
+    ]
+   ]
+  },
+  "pos-c/intro": {
+   "src": "pos-c/intro.m4a",
+   "duration": 7.76,
+   "text": "Pivot, sènn-teur. Le plus grand, au plus près du panier. En attaque, il joue dos au panier ; en défense, il protège le cercle.",
+   "sent": [
+    [
+     0.09,
+     1.16
+    ],
+    [
+     1.98,
+     3.52
+    ],
+    [
+     4.25,
+     7.36
+    ]
+   ]
+  },
+  "move-crossover/intro": {
+   "src": "move-crossover/intro.m4a",
+   "duration": 5.9,
+   "text": "kross-ôveur. Changer de main devant soi, très bas et très vite, pour envoyer le défenseur du mauvais côté.",
+   "sent": [
+    [
+     0.09,
+     0.72
+    ],
+    [
+     1.37,
+     5.67
+    ]
+   ]
+  },
+  "move-btl/intro": {
+   "src": "move-btl/intro.m4a",
+   "duration": 5.92,
+   "text": "bi-touine ze lègz. Changer de main en faisant passer le ballon entre ses jambes : la jambe avant sert de bouclier.",
+   "sent": [
+    [
+     0.02,
+     1.01
+    ],
+    [
+     1.68,
+     5.71
+    ]
+   ]
+  },
+  "move-btb/intro": {
+   "src": "move-btb/intro.m4a",
+   "duration": 7.7,
+   "text": "bi-haïnd ze bak. Le ballon passe dans le dos pour changer de main sans ralentir, quand le défenseur ferme la route en face.",
+   "sent": [
+    [
+     0.03,
+     1.01
+    ],
+    [
+     3.17,
+     7.48
+    ]
+   ]
+  },
+  "move-spin/intro": {
+   "src": "move-spin/intro.m4a",
+   "duration": 5.98,
+   "text": "spine mouv. Un tour complet sur un pied, dos au défenseur, pour le contourner quand il coupe la route.",
+   "sent": [
+    [
+     0.03,
+     0.62
+    ],
+    [
+     1.76,
+     5.77
+    ]
+   ]
+  },
+  "move-eurostep/intro": {
+   "src": "move-eurostep/intro.m4a",
+   "duration": 7.72,
+   "text": "iou-ro-stèp. Deux pas en zigzag après avoir ramassé le ballon : le premier attire le défenseur, le second l'évite.",
+   "sent": [
+    [
+     0.08,
+     0.69
+    ],
+    [
+     1.76,
+     7.33
+    ]
+   ]
+  },
+  "move-stepback/intro": {
+   "src": "move-stepback/intro.m4a",
+   "duration": 7.12,
+   "text": "stèp-bak. Attaquer vers l'avant, puis sauter en arrière pour tirer avec de l'espace : le défenseur recule… pendant que l'attaquant recule aussi.",
+   "sent": [
+    [
+     0.03,
+     0.64
+    ],
+    [
+     1.19,
+     5.16
+    ],
+    [
+     5.33,
+     6.55
+    ]
+   ]
+  },
+  "move-fadeaway/intro": {
+   "src": "move-fadeaway/intro.m4a",
+   "duration": 7.46,
+   "text": "fèïd-e-ouèï. Un tir en sautant vers l'arrière : le corps s'éloigne du défenseur, le ballon passe hors de sa portée.",
+   "sent": [
+    [
+     0.09,
+     0.73
+    ],
+    [
+     2.37,
+     7.24
+    ]
+   ]
+  },
+  "move-layup/intro": {
+   "src": "move-layup/intro.m4a",
+   "duration": 8.52,
+   "text": "lèï-eup. Le tir en course : deux pas après avoir ramassé le ballon, impulsion sur un pied, ballon déposé contre la planche.",
+   "sent": [
+    [
+     0.08,
+     0.77
+    ],
+    [
+     1.56,
+     8.26
+    ]
+   ]
+  },
+  "move-dunk/intro": {
+   "src": "move-dunk/intro.m4a",
+   "duration": 5.18,
+   "text": "deunk. Sauter assez haut pour enfoncer le ballon dans le cercle, à 3 mètres 05 du sol.",
+   "sent": [
+    [
+     0.03,
+     0.47
+    ],
+    [
+     1.13,
+     4.97
+    ]
+   ]
+  },
+  "move-alleyoop/intro": {
+   "src": "move-alleyoop/intro.m4a",
+   "duration": 6.02,
+   "text": "a-li-oupe. Une passe lobeée au-dessus du cercle, attrapée en l'air et enfoncée avant de retomber.",
+   "sent": [
+    [
+     0.02,
+     0.46
+    ],
+    [
+     1.59,
+     5.77
+    ]
+   ]
+  },
+  "move-hook/intro": {
+   "src": "move-hook/intro.m4a",
+   "duration": 7.72,
+   "text": "houk chott. Le bras roulé : de profil, épaule vers le défenseur, ballon lâché au-dessus de la tête avec le bras le plus éloigné.",
+   "sent": [
+    [
+     0.02,
+     0.43
+    ],
+    [
+     1.49,
+     7.49
+    ]
+   ]
+  },
+  "pick-and-roll/intro": {
+   "src": "pick-and-roll/intro.m4a",
+   "duration": 8.64,
+   "text": "pik ène rôl. L'action la plus jouée en ènnbié. Deux joueurs combinent pour forcer la défense à faire un choix — et chaque choix laisse quelqu'un libre.",
+   "sent": [
+    [
+     0.09,
+     0.87
+    ],
+    [
+     2.2,
+     3.56
+    ],
+    [
+     4.58,
+     8.34
+    ]
+   ]
+  },
+  "pick-and-pop/intro": {
+   "src": "pick-and-pop/intro.m4a",
+   "duration": 8.04,
+   "text": "pik ène pop. Le même écran que le pik ène rôl, mais le poseur s'écarte pour tirer de loin. C'est la réponse à une défense qui recule.",
+   "sent": [
+    [
+     0.08,
+     0.53
+    ],
+    [
+     1.43,
+     5.11
+    ],
+    [
+     6.11,
+     7.82
+    ]
+   ]
+  },
+  "give-and-go/intro": {
+   "src": "give-and-go/intro.m4a",
+   "duration": 10.18,
+   "text": "guiv ène go. Passer, puis couper vers le panier pour recevoir en retour. La combinaison la plus simple du basket, et l'une des plus efficaces.",
+   "sent": [
+    [
+     0.04,
+     0.79
+    ],
+    [
+     2.44,
+     5.22
+    ],
+    [
+     6.56,
+     9.65
+    ]
+   ]
+  },
+  "fast-break/intro": {
+   "src": "fast-break/intro.m4a",
+   "duration": 6.94,
+   "text": "fast brèk. La contre-attaque : récupérer le ballon et attaquer l'autre panier avant que la défense soit replacée.",
+   "sent": [
+    [
+     0.05,
+     0.44
+    ],
+    [
+     2.33,
+     6.72
+    ]
+   ]
+  },
+  "isolation/intro": {
+   "src": "isolation/intro.m4a",
+   "duration": 5.14,
+   "text": "Isolation. On vide un côté du terrain et on laisse la star seule face à son défenseur.",
+   "sent": [
+    [
+     0.02,
+     0.64
+    ],
+    [
+     1.58,
+     4.92
+    ]
+   ]
+  },
+  "off-ball/intro": {
+   "src": "off-ball/intro.m4a",
+   "duration": 7.78,
+   "text": "of-bôl mouv-mènt. Le jeu sans ballon : quand le porteur attaque, ses coéquipiers bougent pour se placer là où la défense ne peut plus être.",
+   "sent": [
+    [
+     0.03,
+     1.07
+    ],
+    [
+     1.95,
+     7.55
+    ]
+   ]
+  },
+  "spacing/intro": {
+   "src": "spacing/intro.m4a",
+   "duration": 7.78,
+   "text": "spèï-cinng. Pourquoi les attaquants restent loin les uns des autres : la même pénétration, avec et sans espace.",
+   "sent": [
+    [
+     0.03,
+     0.87
+    ],
+    [
+     2.78,
+     7.56
+    ]
+   ]
+  },
+  "double-team/intro": {
+   "src": "double-team/intro.m4a",
+   "duration": 8.02,
+   "text": "deubeul tim. Deux défenseurs sur le même attaquant : ça le gêne, mais quelqu'un est forcément libre. Toute la question est de le trouver.",
+   "sent": [
+    [
+     0.03,
+     0.8
+    ],
+    [
+     2.49,
+     6.11
+    ],
+    [
+     6.58,
+     7.81
+    ]
+   ]
+  },
+  "backdoor/intro": {
+   "src": "backdoor/intro.m4a",
+   "duration": 6.1,
+   "text": "bak-dor keut. Quand un défenseur coupe la ligne de passe, l'attaquant part dans son dos, vers le panier.",
+   "sent": [
+    [
+     0.09,
+     0.9
+    ],
+    [
+     1.79,
+     5.87
+    ]
+   ]
+  },
+  "mismatch/intro": {
+   "src": "mismatch/intro.m4a",
+   "duration": 7.34,
+   "text": "souitch et mis-match. Un écran pousse la défense à échanger ses joueurs. Résultat : un petit défenseur doit garder un pivot. L'attaque va droit vers ce duel.",
+   "sent": [
+    [
+     0.03,
+     1.21
+    ],
+    [
+     1.79,
+     3.91
+    ],
+    [
+     4.95,
+     5.44
+    ],
+    [
+     5.78,
+     7.31
+    ]
+   ]
+  },
+  "bad-pass/intro": {
+   "src": "bad-pass/intro.m4a",
+   "duration": 7.16,
+   "text": "Mauvaise passe. Une passe vers un endroit où il n'y a personne : le ballon sort, et l'attaque perd sa possession sans avoir tiré.",
+   "sent": [
+    [
+     0.04,
+     0.79
+    ],
+    [
+     1.73,
+     6.92
+    ]
+   ]
+  },
+  "steal/intro": {
+   "src": "steal/intro.m4a",
+   "duration": 5.3,
+   "text": "Interception. Le défenseur lit une passe annoncée, coupe sa trajectoire et part seul vers l'autre panier.",
+   "sent": [
+    [
+     0.03,
+     0.65
+    ],
+    [
+     0.85,
+     5.07
+    ]
+   ]
+  },
+  "travel/intro": {
+   "src": "travel/intro.m4a",
+   "duration": 8.38,
+   "text": "Marcher, tra-veu-linng. Ballon en main, un pied doit rester planté : c'est le pied pivot. Le lever sans dribbler, c'est marcher.",
+   "sent": [
+    [
+     0.08,
+     1.34
+    ],
+    [
+     2.74,
+     5.9
+    ],
+    [
+     6.54,
+     8.16
+    ]
+   ]
+  },
+  "double-dribble/intro": {
+   "src": "double-dribble/intro.m4a",
+   "duration": 8.24,
+   "text": "Reprise de dribble. Dribbler, attraper le ballon à deux mains, puis redribbler : interdit. Une fois le dribble arrêté, il faut passer ou tirer.",
+   "sent": [
+    [
+     0.02,
+     0.82
+    ],
+    [
+     1.9,
+     5.13
+    ],
+    [
+     5.59,
+     7.65
+    ]
+   ]
+  },
+  "off-foul/intro": {
+   "src": "off-foul/intro.m4a",
+   "duration": 8.48,
+   "text": "Faute offensive. Le passage en force : l'attaquant percute un défenseur qui avait pris sa place avant lui. C'est l'attaque qui est sanctionnée.",
+   "sent": [
+    [
+     0.06,
+     0.91
+    ],
+    [
+     2.6,
+     6.55
+    ],
+    [
+     7.06,
+     8.26
+    ]
+   ]
+  },
+  "shot-clock/intro": {
+   "src": "shot-clock/intro.m4a",
+   "duration": 9.44,
+   "text": "Violation des 24 secondes. L'attaque a 24 secondes pour que son tir touche le cercle. Face à une bonne défense, le temps file.",
+   "sent": [
+    [
+     0.04,
+     1.66
+    ],
+    [
+     2.91,
+     5.84
+    ],
+    [
+     7.01,
+     9.21
+    ]
+   ]
+  },
+  "oob/intro": {
+   "src": "oob/intro.m4a",
+   "duration": 5.72,
+   "text": "Sortie de balle. Un pied sur la ligne suffit : au basket, la ligne fait partie de l'extérieur.",
+   "sent": [
+    [
+     0.03,
+     0.71
+    ],
+    [
+     1.67,
+     5.52
+    ]
+   ]
+  },
+  "fouls/intro": {
+   "src": "fouls/intro.m4a",
+   "duration": 8.68,
+   "text": "Fautes défensives et sanctions. Le défenseur touche le bras du tireur : coup de sifflet, et des lancers francs. Puis le système complet des sanctions.",
+   "sent": [
+    [
+     0.12,
+     1.62
+    ],
+    [
+     3.25,
+     6.7
+    ],
+    [
+     7.01,
+     8.44
+    ]
+   ]
+  },
+  "stats-box/intro": {
+   "src": "stats-box/intro.m4a",
+   "duration": 9.36,
+   "text": "Points, rebonds, passes. Une seule possession, et la feuille de match se remplit sous vos yeux : chaque chiffre naît d'une action précise.",
+   "sent": [
+    [
+     0.08,
+     1.94
+    ],
+    [
+     3.2,
+     9.14
+    ]
+   ]
+  },
+  "stats-def/intro": {
+   "src": "stats-def/intro.m4a",
+   "duration": 11.48,
+   "text": "Interceptions, contres, pertes. Les statistiques de la défense, et celles qui comptent les erreurs : un contre, un rebond défensif, une interception, et la perte de balle qui va avec.",
+   "sent": [
+    [
+     0.03,
+     1.86
+    ],
+    [
+     2.91,
+     11.24
+    ]
+   ]
+  },
+  "stats-pct/intro": {
+   "src": "stats-pct/intro.m4a",
+   "duration": 8.22,
+   "text": "Pourcentages de réussite. Tous les tirs d'un joueur sur un match, rejoués un par un : la carte des tirs se dessine et les pourcentages se calculent.",
+   "sent": [
+    [
+     0.02,
+     1.15
+    ],
+    [
+     2.06,
+     7.95
+    ]
+   ]
+  },
+  "stats-doubles/intro": {
+   "src": "stats-doubles/intro.m4a",
+   "duration": 7.54,
+   "text": "Double-double… quintuple-double. Atteindre 10 dans plusieurs catégories en un match : de la performance courante à l'exploit jamais réalisé.",
+   "sent": [
+    [
+     0.06,
+     0.77
+    ],
+    [
+     1.27,
+     2.03
+    ],
+    [
+     2.68,
+     7.3
+    ]
+   ]
+  },
+  "rules-quarters/intro": {
+   "src": "rules-quarters/intro.m4a",
+   "duration": 7.44,
+   "text": "Quarts-temps et prolongations. Comment un match est découpé dans le temps, et pourquoi 48 minutes de jeu durent plus de deux heures.",
+   "sent": [
+    [
+     0.09,
+     1.37
+    ],
+    [
+     2.81,
+     7.2
+    ]
+   ]
+  },
+  "rules-clocks/intro": {
+   "src": "rules-clocks/intro.m4a",
+   "duration": 13.38,
+   "text": "24 secondes, 8 secondes, 5 secondes, 3 secondes. Les chronos qui obligent l'attaque à avancer : franchir la ligne médiane, ne pas camper sous le panier, ne pas garder le ballon.",
+   "sent": [
+    [
+     0.08,
+     4.29
+    ],
+    [
+     6.2,
+     12.72
+    ]
+   ]
+  },
+  "rules-ft/intro": {
+   "src": "rules-ft/intro.m4a",
+   "duration": 9.24,
+   "text": "Lancers francs. Après une faute, un tir sans opposition. Mais tout est réglé : la place de chacun, le moment où l'on peut bouger, le temps pour tirer.",
+   "sent": [
+    [
+     0.1,
+     0.66
+    ],
+    [
+     1.95,
+     3.93
+    ],
+    [
+     4.91,
+     9.03
+    ]
+   ]
+  },
+  "rules-zones/intro": {
+   "src": "rules-zones/intro.m4a",
+   "duration": 8.1,
+   "text": "Les zones du terrain. Le terrain ènnbié et le terrain FIBA se ressemblent, mais pas tout à fait : la ligne à 3 points n'est pas au même endroit.",
+   "sent": [
+    [
+     0.04,
+     0.85
+    ],
+    [
+     2.62,
+     7.88
+    ]
+   ]
+  },
+  "rules-violations/intro": {
+   "src": "rules-violations/intro.m4a",
+   "duration": 8.32,
+   "text": "Violations. L'interférence : toucher un tir qui redescend vers le panier est interdit. Et le récapitulatif de toutes les violations.",
+   "sent": [
+    [
+     0.03,
+     0.5
+    ],
+    [
+     2.33,
+     5.66
+    ],
+    [
+     6.15,
+     7.89
+    ]
+   ]
+  },
+  "def-man/intro": {
+   "src": "def-man/intro.m4a",
+   "duration": 8.7,
+   "text": "Défense individuelle. Chaque défenseur a son joueur. Mais il ne regarde pas que lui : sa place dépend aussi de l'endroit où se trouve le ballon.",
+   "sent": [
+    [
+     0.03,
+     1.16
+    ],
+    [
+     2.39,
+     3.69
+    ],
+    [
+     4.9,
+     8.49
+    ]
+   ]
+  },
+  "def-man/setup": {
+   "src": "def-man/setup.m4a",
+   "duration": 13.72,
+   "text": "En défense individuelle, chaque défenseur est responsable d'un attaquant : le défenseur du meneur prend le meneur, le défenseur de l'arrière l'arrière, et ainsi de suite. Première règle : se placer entre son joueur et le panier."
+  },
+  "def-man/shift": {
+   "src": "def-man/shift.m4a",
+   "duration": 16.6,
+   "text": "Passe à droite. Le défenseur de l'arrière monte sur le porteur. Les autres se décalent aussitôt vers le ballon. Le côté du ballon s'appelle le côté fort, l'autre le côté faible. Côté faible, le défenseur de l'ailier et le défenseur du pivot lâchent leurs joueurs de quelques pas pour protéger la raquette."
+  },
+  "def-man/drive": {
+   "src": "def-man/drive.m4a",
+   "duration": 12.78,
+   "text": "L'arrière attaque le panier. Le défenseur de l'arrière glisse avec lui, sans se faire dépasser, et le défenseur de l'ailier ferme l'axe. C'est l'aide : l'attaquant voit deux corps devant lui et aucun chemin vers le cercle."
+  },
+  "def-man/recover": {
+   "src": "def-man/recover.m4a",
+   "duration": 12.62,
+   "text": "Le ballon ressort vers le meneur, puis file à gauche. Le côté faible devient le côté fort : le défenseur de l'ailier doit sprinter vers l'ailier, c'est le klôz-aout. Il part pendant que le ballon est en l'air, pas après."
+  },
+  "def-man/stop": {
+   "src": "def-man/stop.m4a",
+   "duration": 12.54,
+   "text": "L'ailier tire avec une main devant les yeux : raté. Le défenseur du pivot boxe le pivot et prend le rebond. Une bonne défense ne vole pas forcément le ballon : elle oblige à prendre un tir difficile, puis elle prend le rebond."
+  },
+  "def-zone/intro": {
+   "src": "def-zone/intro.m4a",
+   "duration": 7.06,
+   "text": "Défense de zone. On ne défend plus un joueur, mais un morceau de terrain. La 2 3 ferme la raquette et invite à tirer de loin."
+  },
+  "def-zone/setup": {
+   "src": "def-zone/setup.m4a",
+   "duration": 16.18,
+   "text": "En défense de zone, chaque défenseur garde un secteur, pas un joueur. Ici une 2 3 : le défenseur du meneur et le défenseur de l'arrière en haut, le défenseur de l'ailier, le défenseur du pivot et le défenseur de l'ailier fort près du panier. Le nom se lit toujours du plus loin au plus près du cercle."
+  },
+  "def-zone/shift": {
+   "src": "def-zone/shift.m4a",
+   "duration": 12.86,
+   "text": "Le ballon va à droite : toute la zone glisse avec lui. Le défenseur de l'arrière sort sur le porteur, parce que le ballon est entré dans son secteur. Le défenseur du meneur descend devant le pivot, au milieu. Les trois du fond se décalent d'un cran."
+  },
+  "def-zone/corner": {
+   "src": "def-zone/corner.m4a",
+   "duration": 14.16,
+   "text": "Passe dans le corner : c'est le secteur du défenseur de l'ailier fort, qui sort à son tour. Le défenseur du pivot se décale pour protéger le panier. Près du cercle, il y a toujours deux défenseurs : entrer dans la raquette contre une 2 3 est très difficile."
+  },
+  "def-zone/swing": {
+   "src": "def-zone/swing.m4a",
+   "duration": 10.66,
+   "text": "Trois passes rapides, de droite à gauche. Le ballon va plus vite que les jambes : quand il arrive à l'ailier, le défenseur du meneur est encore en route. Tir à 3 points ouvert. C'est le prix de la zone : elle protège le panier et laisse des tirs de loin."
+  },
+  "def-zone/variant": {
+   "src": "def-zone/variant.m4a",
+   "duration": 12.12,
+   "text": "Contre une équipe qui tire bien de loin, on peut passer en 3 2 : trois défenseurs devant, deux derrière. Les tireurs sont mieux couverts, mais la raquette et les corners le sont moins. Choisir sa zone, c'est choisir ce qu'on accepte de laisser."
+  },
+  "def-rotation/intro": {
+   "src": "def-rotation/intro.m4a",
+   "duration": 7.66,
+   "text": "Aide et rotations. Un défenseur est battu ? Un autre prend sa place, un troisième prend celle du deuxième. Toute la défense tourne d'un cran."
+  }
+ }
+}

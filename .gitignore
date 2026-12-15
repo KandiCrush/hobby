@@ -1,0 +1,35 @@
+# Commun à toutes les applications de ce dossier.
+# Sans « / » au début, une règle s'applique à tous les sous-dossiers.
+
+# Dépendances (réinstallées avec npm install)
+node_modules/
+
+# Fichiers générés (recréés avec npm run build)
+dist/
+dist-ssr/
+build/
+coverage/
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Python (scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets et réglages locaux
+.env
+.env.*
+!.env.example
+*.local
+.claude/settings.local.json
+
+# Journaux
+*.log
+
+# macOS et éditeurs
+.DS_Store
+.idea/
+.vscode/

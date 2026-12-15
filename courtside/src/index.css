@@ -1,0 +1,259 @@
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/big-shoulders-display';
+@import '@fontsource-variable/jetbrains-mono';
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Big Shoulders Display Variable', 'Archivo Variable', sans-serif;
+  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+  /* Les couleurs suivent le thème actif (voir plus bas) */
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-bone: var(--ink);
+  --color-dim: var(--ink-dim);
+  --color-faint: var(--ink-faint);
+  --color-ball: var(--ball);
+  --color-accent: var(--accent);
+  --color-term: var(--term);
+  --color-def: var(--def);
+  --color-off: var(--off);
+}
+
+/*
+ * Palette NBA : bleu #1D428A, rouge #C8102E, blanc.
+ * L'orange est réservé au ballon. Accent d'interface : bleu NBA.
+ * Mots-clés du glossaire : rouge.
+ */
+
+/* Thème clair (par défaut) : parquet érable, raquette bleu pâle, bandeau bleu NBA */
+:root,
+[data-theme='light'] {
+  --bg: #f4f1ea;
+  --panel: #fbfaf6;
+  --raised: #ebe6da;
+  --line: rgb(14 26 43 / 0.1);
+  --line-strong: rgb(14 26 43 / 0.2);
+  --ink: #0e1a2b;
+  --ink-dim: rgb(14 26 43 / 0.72);
+  --ink-faint: rgb(14 26 43 / 0.6);
+
+  --accent: #1d428a;
+  --term: #c8102e;
+  --ball: #e8550f;
+  --off: #ffffff;
+  --off-ink: #d6295f;
+  --off-stroke: rgb(14 26 43 / 0.45);
+  --off-trail: #d6295f;
+  --def: #1d428a;
+  --def-fill: color-mix(in oklab, var(--def) 16%, #ffffff);
+  --select: #0e1a2b;
+  --ink-annot: #0e1a2b;
+  --zone: rgb(14 26 43 / 0.08);
+  --zone-strong: rgb(200 16 46 / 0.22);
+
+  --court-apron: #1d428a;
+  --court-floor: #e7d0a8;
+  --court-plank: rgb(110 70 20 / 0.1);
+  --court-paint: #bccbe6;
+  --court-line: rgb(14 26 43 / 0.75);
+  --court-board: #0e1a2b;
+  --vignette-hi: rgb(255 255 255 / 0.18);
+  --vignette-lo: rgb(60 35 10 / 0.08);
+  --shadow: rgb(14 26 43 / 0.18);
+
+  color-scheme: light;
+}
+
+/* Thème sombre : salle de vidéo, bandeau marine */
+[data-theme='dark'] {
+  --bg: #0a0b0c;
+  --panel: #101214;
+  --raised: #171a1e;
+  --line: rgb(236 229 214 / 0.09);
+  --line-strong: rgb(236 229 214 / 0.18);
+  --ink: #ece5d6;
+  --ink-dim: rgb(236 229 214 / 0.62);
+  --ink-faint: rgb(236 229 214 / 0.52);
+
+  --accent: #8fb0ff;
+  --term: #ff5a6e;
+  --ball: #ff6a1f;
+  --off: #f4f1ea;
+  --off-ink: #d6295f;
+  --off-stroke: transparent;
+  --off-trail: #f4f1ea;
+  --def: #7fa6ff;
+  --def-fill: color-mix(in oklab, var(--def) 18%, #0a0b0c);
+  --select: #ffffff;
+  --ink-annot: rgb(236 229 214 / 0.92);
+  --zone: rgb(236 229 214 / 0.07);
+  --zone-strong: rgb(255 90 110 / 0.22);
+
+  --court-apron: #0c1630;
+  --court-floor: #171511;
+  --court-plank: rgb(255 255 255 / 0.028);
+  --court-paint: #1a2238;
+  --court-line: rgb(236 229 214 / 0.46);
+  --court-board: rgb(236 229 214 / 0.8);
+  --vignette-hi: rgb(255 255 255 / 0.035);
+  --vignette-lo: rgb(0 0 0 / 0.25);
+  --shadow: rgb(0 0 0 / 0.6);
+
+  color-scheme: dark;
+}
+
+/* ---------- Tenues des équipes (voir engine/kits.ts) ---------- */
+.kit-off-white {
+  --off: #ffffff;
+  --off-ink: #d6295f;
+  --off-stroke: rgb(14 26 43 / 0.45);
+  --off-trail: #d6295f;
+}
+.kit-off-red {
+  --off: #c8102e;
+  --off-ink: #ffffff;
+  --off-stroke: transparent;
+  --off-trail: #c8102e;
+}
+.kit-off-blue {
+  --off: #1d428a;
+  --off-ink: #ffffff;
+  --off-stroke: transparent;
+  --off-trail: #1d428a;
+}
+.kit-off-white,
+.kit-off-red,
+.kit-off-blue {
+  --def-fill: color-mix(in oklab, var(--def) 16%, #ffffff);
+}
+[data-theme='dark'] :is(.kit-off-white, .kit-off-red, .kit-off-blue) {
+  --def-fill: color-mix(in oklab, var(--def) 18%, #0a0b0c);
+}
+.kit-def-blue {
+  --def: #1d428a;
+}
+.kit-def-red {
+  --def: #c8102e;
+}
+[data-theme='dark'] .kit-off-white {
+  --off: #f4f1ea;
+  --off-stroke: transparent;
+  --off-trail: #f4f1ea;
+}
+[data-theme='dark'] .kit-off-blue {
+  --off: #3463c4;
+  --off-trail: #6f95e8;
+}
+[data-theme='dark'] .kit-def-blue {
+  --def: #7fa6ff;
+}
+[data-theme='dark'] .kit-def-red {
+  --def: #ff5a6e;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  transition: background-color 0.25s;
+  background: var(--color-bg);
+  color: var(--color-bone);
+  font-family: var(--font-sans);
+  font-stretch: 92%;
+  -webkit-font-smoothing: antialiased;
+}
+
+.token-label {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.12px;
+  text-anchor: middle;
+  letter-spacing: 0.02px;
+}
+
+.annot-label {
+  font-family: var(--font-mono);
+  font-size: 0.95px;
+  text-anchor: middle;
+  letter-spacing: 0.04px;
+  text-transform: uppercase;
+}
+
+/* Termes du glossaire dans le texte */
+.term {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--term);
+  text-underline-offset: 3px;
+  cursor: help;
+}
+.term:hover,
+.term:focus-visible {
+  color: var(--term);
+  outline: none;
+}
+
+.ra {
+  opacity: 0.42;
+  transition:
+    opacity 0.3s ease,
+    color 0.3s ease;
+}
+.ra-read {
+  opacity: 1;
+  color: var(--color-bone);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--accent) 25%, transparent);
+}
+
+.zones > * {
+  transition: opacity 0.45s ease;
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(236 229 214 / 0.15) transparent;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes drain {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
