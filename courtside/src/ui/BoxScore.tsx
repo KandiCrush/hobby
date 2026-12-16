@@ -31,13 +31,13 @@ export function BoxScore({ scene, stats, time }: { scene: Scene; stats: StatsDef
   const actors = new Map(scene.actors.map((a) => [a.id, a]))
   const showPct = stats.columns.some((c) => c === 'FG' || c === '3P' || c === 'FT')
   return (
-    <div className="rounded-md border border-line bg-panel/80">
+    <div className="overflow-x-auto rounded-md border border-line bg-panel/80">
       <table className="w-full border-collapse font-mono text-[12px] tabular">
         <thead>
           <tr className="text-[11px] text-faint">
             <th className="px-3 py-1.5 text-left font-normal">Feuille de match</th>
             {stats.columns.map((c) => (
-              <th key={c} className="px-2 py-1.5 text-right font-normal" title={TITLE[c]}>
+              <th key={c} className="px-2 py-1.5 text-right font-normal max-lg:px-1" title={TITLE[c]}>
                 {LABEL[c]}
               </th>
             ))}
@@ -65,7 +65,7 @@ export function BoxScore({ scene, stats, time }: { scene: Scene; stats: StatsDef
                 {stats.columns.map((c) => {
                   const hot = f && SOURCES[c].some((k) => f.has(k))
                   return (
-                    <td key={c} className="px-2 py-1 text-right">
+                    <td key={c} className="px-2 py-1 text-right max-lg:px-1">
                       <span className={`inline-block rounded-sm px-1 transition-colors duration-500 ${hot ? 'bg-term/15 text-term' : 'text-bone'}`}>
                         {cell(l, c)}
                       </span>

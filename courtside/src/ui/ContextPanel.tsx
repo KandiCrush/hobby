@@ -1,9 +1,10 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import type { Actor, RefCall, Scene, Step } from '../engine/types'
 import { CALL_KIND, Whistle } from './RefCallCard'
 import { FoulBoard } from './RuleCounters'
 import type { ReadPos } from '../audio/narration'
 import { RichText } from './RichText'
+import { NotationLegend } from './Overlays'
 
 interface Props {
   scene: Scene
@@ -14,24 +15,33 @@ interface Props {
   call?: RefCall | null
   /** Avancement de la voix sur l'étape (suivi de lecture). */
   readProgress?: () => ReadPos | null
+  /** Contenu ajouté sous l'explication (petit écran). */
+  children?: ReactNode
 }
 
-export function ContextPanel({ scene, step, stepIndex, selected, onSelect, call, readProgress }: Props) {
+export function ContextPanel({ scene, step, stepIndex, selected, onSelect, call, readProgress, children }: Props) {
+  // Nouvelle étape : remonter à son explication (utile quand le panneau a défilé)
+  const panel = useRef<HTMLElement>(null)
+  useEffect(() => {
+    panel.current?.scrollTo({ top: 0 })
+  }, [step.id])
   const off = scene.actors.filter((a) => a.team === 'off')
   const def = scene.actors.filter((a) => a.team === 'def')
 
   return (
-    <aside className="scroll-thin flex h-full flex-col overflow-y-auto border-l border-line bg-panel">
+    <aside ref={panel} className="player-side scroll-thin">
       {/* Étape courante */}
-      <section key={step.id} className="rise border-b border-line p-6">
+      <section key={step.id} className="rise border-b border-line p-6 max-lg:px-4 max-lg:py-4">
         <div className="font-mono text-[12px] tabular text-faint">
           Étape <span className="text-bone">{String(stepIndex + 1).padStart(2, '0')}</span> / {String(scene.steps.length).padStart(2, '0')}
         </div>
-        <h2 className="mt-2 font-display text-[28px] font-semibold uppercase leading-[0.98]">{step.title}</h2>
-        <p className="mt-4 text-[14px] leading-relaxed text-dim">
+        <h2 className="mt-1 font-display text-[24px] font-semibold uppercase leading-[0.98] lg:mt-2 lg:text-[28px]">{step.title}</h2>
+        <p className="mt-2.5 text-[15px] leading-relaxed text-dim lg:mt-4 lg:text-[14px]">
           <ReadAlong text={step.body} progress={readProgress} />
         </p>
       </section>
+
+      {children}
 
       {call && (
         <section key={call.t} className="rise border-b border-line bg-raised/50 px-6 py-5">
@@ -126,7 +136,7 @@ export function ContextPanel({ scene, step, stepIndex, selected, onSelect, call,
       )}
 
       {scene.watchFor && (
-        <section className="px-6 py-5">
+        <section className="px-6 py-5 max-lg:border-b max-lg:border-line">
           <h3 className="font-mono text-[12px] text-faint">À guetter pendant un match</h3>
           <ol className="mt-3 space-y-3">
             {scene.watchFor.map((w, i) => (
@@ -138,6 +148,13 @@ export function ContextPanel({ scene, step, stepIndex, selected, onSelect, call,
           </ol>
         </section>
       )}
+
+      {/* Petit écran : résumé et légende, affichés ailleurs sur ordinateur */}
+      <section className="py-5 lg:hidden">
+        <h3 className="font-mono text-[12px] text-faint">En bref</h3>
+        <p className="mb-4 mt-2 text-[14px] leading-relaxed text-dim">{scene.summary}</p>
+        {!scene.statline && !scene.custom && <NotationLegend mode={scene.rig ? 'move' : 'court'} />}
+      </section>
     </aside>
   )
 }

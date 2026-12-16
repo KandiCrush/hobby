@@ -74,6 +74,8 @@ Attaque en blanc (lettres rouges), défense en bleu, dans toutes les scènes.
    Le texte de l'étape s'allume ainsi phrase par phrase, au rythme réel de la voix.
 4. Pendant la lecture, chaque étape est ralentie pour durer à peu près autant que sa phrase,
    puis attend la fin de la voix avant de passer à la suivante.
+5. La barre de progression est en temps d'écoute (animation, puis fin de la voix) : se déplacer dans
+   la barre ou changer d'étape recale la voix au même endroit (`onJump` et `seekVoice` dans `narration.ts`).
 
 ## Sons
 
@@ -87,6 +89,14 @@ aucun fichier. Ils sont déduits automatiquement des données de chaque scène
 Par défaut, les étapes s'enchaînent sans pause. En fin de scène, la scène jouable
 suivante se lance après 5 s (annulable avec Échap). Le thème (clair aux couleurs
 NBA/WNBA, ou sombre) et l'enchaînement sont mémorisés dans le navigateur.
+
+## Écrans
+
+- Moins de 1024 px : terrain, commandes compactes, puis explication qui défile (côte à côte sur un téléphone en paysage).
+- Moins de 1280 px : le menu des leçons est un tiroir. À partir de 1280 px : trois colonnes.
+
+La disposition du lecteur est dans `index.css` (`.player…`). Sur petit écran, les scènes en terrain
+entier suivent le ballon (`cameraTop` dans `Stage.tsx`).
 
 ## Raccourcis
 

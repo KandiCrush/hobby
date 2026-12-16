@@ -15,7 +15,7 @@ export function activeCall(scene: Scene, time: number): RefCall | null {
 export function RefCallBadge({ call }: { call: RefCall | null }) {
   if (!call) return null
   return (
-    <div className="pointer-events-none absolute left-6 top-16 z-10">
+    <div className="pointer-events-none absolute left-2 top-2 z-10 lg:left-6 lg:top-16">
       <div key={call.t} className="rise flex items-center gap-1.5 rounded border border-line-strong bg-panel px-2 py-1">
         <Whistle silent={call.silent} />
         <span className="font-mono text-[11px] text-term">{call.silent ? 'Sans sifflet' : 'Sifflet'}</span>

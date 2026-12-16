@@ -11,6 +11,19 @@ const TipCtx = createContext<(t: Tip) => void>(() => {})
 
 export function GlossaryProvider({ children }: { children: ReactNode }) {
   const [tip, setTip] = useState<Tip>(null)
+  // Au doigt, rien ne « quitte » le mot : toucher ailleurs ou faire défiler ferme l'infobulle
+  useEffect(() => {
+    if (!tip) return
+    const close = () => setTip(null)
+    window.addEventListener('pointerdown', close)
+    window.addEventListener('scroll', close, true)
+    window.addEventListener('resize', close)
+    return () => {
+      window.removeEventListener('pointerdown', close)
+      window.removeEventListener('scroll', close, true)
+      window.removeEventListener('resize', close)
+    }
+  }, [tip])
   return (
     <TipCtx.Provider value={setTip}>
       {children}
@@ -20,7 +33,7 @@ export function GlossaryProvider({ children }: { children: ReactNode }) {
 }
 
 function Tooltip({ tip }: { tip: NonNullable<Tip> }) {
-  const W = 300
+  const W = Math.min(300, window.innerWidth - 24)
   const left = Math.min(window.innerWidth - W - 12, Math.max(12, tip.rect.left + tip.rect.width / 2 - W / 2))
   const below = tip.rect.top < 260
   const style = below ? { top: tip.rect.bottom + 10 } : { bottom: window.innerHeight - tip.rect.top + 10 }
@@ -58,6 +71,7 @@ function TermRef({ text, id }: { text: string; id: string }) {
       tabIndex={0}
       onMouseEnter={show}
       onFocus={show}
+      onClick={show}
       onMouseLeave={() => setTip(null)}
       onBlur={() => setTip(null)}
     >

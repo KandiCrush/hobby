@@ -43,11 +43,11 @@ export function StandingsStage({ time, step }: Props) {
   const lead = ranked[0].won
   const tie = step.id === 'tie'
   const zones = step.id === 'zones' || step.id === 'why'
-  const cols = 'grid grid-cols-[28px_minmax(0,1fr)_40px_40px_64px_48px] items-center gap-3 px-3'
+  const cols = 'grid grid-cols-[20px_minmax(0,1fr)_26px_26px_44px_38px] items-center gap-2 px-2 lg:grid-cols-[28px_minmax(0,1fr)_40px_40px_64px_48px] lg:gap-3 lg:px-3'
   return (
-    <div className="mx-auto flex h-full max-w-[760px] flex-col py-2" aria-label={step.title}>
+    <div className="mx-auto flex h-full max-w-[760px] flex-col lg:py-2" aria-label={step.title}>
       <div className="mb-1 flex items-baseline justify-between px-3">
-        <span className="font-display text-[22px] font-semibold uppercase">Conférence fictive</span>
+        <span className="font-display text-[18px] font-semibold uppercase lg:text-[22px]">Conférence fictive</span>
         <span className="font-mono text-[12px] tabular text-dim">
           <span className="text-bone">{games}</span> / 82 matchs
         </span>
@@ -57,7 +57,7 @@ export function StandingsStage({ time, step }: Props) {
         <span>Équipe</span>
         <span className="text-right">V</span>
         <span className="text-right">D</span>
-        <span className={`text-right ${step.id === 'pct' ? 'text-term' : ''}`}>% vict.</span>
+        <span className={`text-right ${step.id === 'pct' ? 'text-term' : ''}`}>%<span className="max-lg:hidden"> vict.</span></span>
         <span className="text-right">Écart</span>
       </div>
       <div className="relative min-h-0 flex-1">
@@ -74,7 +74,7 @@ export function StandingsStage({ time, step }: Props) {
           return (
             <div
               key={r.name}
-              className={`${cols} absolute inset-x-0 border-b border-line text-[13px] transition-[top,opacity] duration-500`}
+              className={`${cols} absolute inset-x-0 border-b border-line text-[12px] leading-none transition lg:text-[13px]-[top,opacity] duration-500`}
               style={{ top: `${k * ROW}%`, height: `${ROW}%`, opacity: dim ? 0.3 : 1 }}
             >
               <span className="font-mono text-[12px] tabular text-faint">{k + 1}</span>
@@ -89,7 +89,7 @@ export function StandingsStage({ time, step }: Props) {
           )
         })}
       </div>
-      <p className="h-5 px-3 pt-1 text-[12px] text-dim">
+      <p className="h-5 truncate px-2 pt-1 text-[11px] text-dim lg:px-3 lg:text-[12px]">
         {tie ? 'Matchs entre elles : Lyon 3 victoires, Nice 1. Lyon est classé devant.' : ''}
       </p>
     </div>
@@ -99,7 +99,7 @@ export function StandingsStage({ time, step }: Props) {
 function Zone({ from, to, label, cls }: { from: number; to: number; label: string; cls: string }) {
   return (
     <div className={`rise absolute inset-x-0 ${cls}`} style={{ top: `${from * ROW}%`, height: `${(to - from) * ROW}%` }}>
-      <span className="absolute left-[46%] top-1/2 -translate-x-1/2 -translate-y-1/2 font-display text-[22px] font-semibold uppercase text-dim">{label}</span>
+      <span className="absolute left-[46%] top-1/2 -translate-x-1/2 -translate-y-1/2 font-display text-[18px] font-semibold uppercase text-dim lg:text-[22px]">{label}</span>
     </div>
   )
 }
@@ -114,9 +114,9 @@ export function PlayInStage({ time, step }: Props) {
   const m3 = time >= 16.5
   const state = (done: boolean, win: boolean): Slot['state'] => (done ? (win ? 'win' : 'lose') : undefined)
   return (
-    <div className="mx-auto grid h-full max-w-[820px] grid-cols-3 content-center gap-x-8 gap-y-8 px-2" aria-label={step.title}>
+    <div className="mx-auto grid h-full max-w-[820px] grid-cols-3 content-center gap-x-3 gap-y-4 lg:gap-x-8 lg:gap-y-8 lg:px-2" aria-label={step.title}>
       <Game title="Match 1" note="Le perdant a une 2e chance" on={step.id === 'first'} slots={[{ seed: '7e', state: state(m1, false) }, { seed: '8e', state: state(m1, true) }]} />
-      <div className="self-center text-center text-[13px] leading-snug text-dim">
+      <div className="self-center text-center text-[11px] leading-snug lg:text-[13px] text-dim">
         {m1 && (
           <div className="rise">
             Vainqueur : qualifié →<br />
@@ -145,24 +145,24 @@ function Game({ title, note, slots, on }: { title: string; note: string; slots: 
         {slots.map((s, i) => (
           <div
             key={i}
-            className={`flex h-11 items-center justify-between px-3 transition-colors ${i ? 'border-t border-line' : ''} ${s.state === 'win' ? 'bg-accent text-bg' : ''} ${s.state === 'lose' ? 'text-faint line-through' : ''}`}
+            className={`flex h-9 items-center justify-between px-2 lg:h-11 lg:px-3 transition-colors ${i ? 'border-t border-line' : ''} ${s.state === 'win' ? 'bg-accent text-bg' : ''} ${s.state === 'lose' ? 'text-faint line-through' : ''}`}
           >
-            <span className={s.seed.length > 4 ? 'text-[13px] text-dim' : 'font-display text-[22px] font-semibold'}>{s.seed}</span>
-            {i === 0 && <span className={`text-[11px] ${s.state === 'win' ? '' : 'text-faint'}`}>reçoit</span>}
+            <span className={s.seed.length > 4 ? 'text-[11px] leading-tight text-dim lg:text-[13px]' : 'font-display text-[22px] font-semibold'}>{s.seed}</span>
+            {i === 0 && <span className={`text-[11px] ${s.seed.length > 4 ? 'max-lg:hidden' : ''} ${s.state === 'win' ? '' : 'text-faint'}`}>reçoit</span>}
           </div>
         ))}
       </div>
-      <div className="mt-1.5 text-[12px] text-faint">{note}</div>
+      <div className="mt-1 text-[11px] leading-tight text-faint lg:mt-1.5 lg:text-[12px]">{note}</div>
     </div>
   )
 }
 
 function Ticket({ label, team, next }: { label: string; team: string | null; next: string }) {
   return (
-    <div className={`self-center rounded border px-4 py-3 text-center transition-colors ${team ? 'border-accent bg-accent/15' : 'border-dashed border-line-strong'}`}>
+    <div className={`self-center rounded border px-1 py-2 text-center lg:px-4 lg:py-3 transition-colors ${team ? 'border-accent bg-accent/15' : 'border-dashed border-line-strong'}`}>
       <div className="font-mono text-[12px] text-faint">{label}</div>
-      <div className="font-display text-[28px] font-semibold uppercase leading-tight text-bone">{team ? `Le ${team}` : '?'}</div>
-      <div className="text-[12px] text-dim">Puis play-offs, {next}</div>
+      <div className="font-display text-[22px] font-semibold uppercase leading-tight text-bone lg:text-[28px]">{team ? `Le ${team}` : '?'}</div>
+      <div className="text-[11px] leading-tight text-dim lg:text-[12px]">Puis play-offs, {next}</div>
     </div>
   )
 }
@@ -182,27 +182,27 @@ function SeriesView({ time, step }: Props) {
   const played = home ? RESULTS.length : Math.min(RESULTS.length, Math.floor((time - 7.6) / 0.95) + 1)
   const wins = (top: boolean) => RESULTS.slice(0, Math.max(0, played)).filter((r) => r === top).length
   return (
-    <div className="mx-auto flex h-full max-w-[820px] flex-col justify-center gap-8 px-2" aria-label={step.title}>
+    <div className="mx-auto flex h-full max-w-[820px] flex-col justify-center gap-5 lg:gap-8 lg:px-2" aria-label={step.title}>
       {[true, false].map((top) => (
         <div key={String(top)} className={`flex items-center justify-between ${top ? '' : 'order-3'}`}>
-          <span className="font-display text-[28px] font-semibold uppercase">{top ? '1er · la mieux classée' : '8e · son adversaire'}</span>
+          <span className="font-display text-[20px] font-semibold uppercase lg:text-[28px]">{top ? '1er · la mieux classée' : '8e · son adversaire'}</span>
           <span className="flex items-center gap-1.5">
             {[0, 1, 2, 3].map((i) => (
-              <span key={i} className={`h-4 w-8 rounded-sm transition-colors ${i < wins(top) ? (top ? 'bg-accent' : 'bg-term') : 'bg-line-strong'}`} />
+              <span key={i} className={`h-4 w-5 rounded-sm lg:w-8 transition-colors ${i < wins(top) ? (top ? 'bg-accent' : 'bg-term') : 'bg-line-strong'}`} />
             ))}
             <span className="ml-2 w-5 text-right font-mono text-[28px] leading-none tabular">{wins(top)}</span>
           </span>
         </div>
       ))}
-      <div className="order-2 grid grid-cols-7 gap-2">
+      <div className="order-2 grid grid-cols-7 gap-1 lg:gap-2">
         {HOME.map((h, i) => {
           const done = i < played
           const win = RESULTS[i]
           return (
             <div key={i} className="text-center">
-              <div className="mb-1 font-mono text-[12px] text-faint">Match {i + 1}</div>
+              <div className="mb-1 font-mono text-[12px] text-faint"><span className="max-lg:hidden">Match </span>{i + 1}</div>
               <div
-                className={`grid h-16 place-items-center rounded-sm border text-[13px] transition-colors ${
+                className={`grid h-16 place-items-center rounded-sm border px-1 lg:px-0 text-[11px] leading-tight transition lg:text-[13px]-colors ${
                   home
                     ? h
                       ? 'border-accent bg-accent/20 font-semibold text-bone'
@@ -247,24 +247,24 @@ function BracketView({ time, step }: Props) {
     ]
     return (
       <div className="flex min-h-0 min-w-0 flex-col">
-        <div className={`mb-2 font-display text-[22px] font-semibold uppercase ${flip ? 'text-right' : ''}`}>{name}</div>
-        <div className="grid min-h-0 flex-1 grid-cols-3 gap-2">{flip ? cols.reverse() : cols}</div>
+        <div className={`font-display text-[18px] lg:mb-2 lg:text-[22px] font-semibold uppercase ${flip ? 'text-right' : ''}`}>{name}</div>
+        <div className="grid min-h-0 flex-1 grid-cols-3 gap-1 lg:gap-2">{flip ? cols.reverse() : cols}</div>
       </div>
     )
   }
   return (
-    <div className="mx-auto grid h-full max-h-[520px] max-w-[980px] grid-cols-[minmax(0,1fr)_112px_minmax(0,1fr)] gap-3 py-4" aria-label={step.title}>
+    <div className="mx-auto grid h-full max-h-[520px] max-w-[980px] grid-cols-[minmax(0,1fr)_64px_minmax(0,1fr)] gap-1.5 lg:grid-cols-[minmax(0,1fr)_112px_minmax(0,1fr)] lg:gap-3 lg:py-4" aria-label={step.title}>
       {side(WEST, 'Ouest', false)}
       <div className="flex flex-col items-center justify-center gap-2 text-center">
         <div className="font-mono text-[12px] text-faint">Finales NBA</div>
         <div className={`w-full rounded border px-2 py-3 transition-colors ${round >= 3 ? 'border-accent bg-accent/15' : 'border-dashed border-line-strong'}`}>
-          <div className="font-display text-[18px] font-semibold uppercase leading-tight">{round >= 3 ? `Ouest ${WEST.r3}` : '?'}</div>
+          <div className="font-display text-[14px] font-semibold uppercase leading-tight lg:text-[18px]">{round >= 3 ? `Ouest ${WEST.r3}` : '?'}</div>
           <div className="my-0.5 text-[11px] text-faint">contre</div>
-          <div className="font-display text-[18px] font-semibold uppercase leading-tight">{round >= 3 ? `Est ${EAST.r3}` : '?'}</div>
+          <div className="font-display text-[14px] font-semibold uppercase leading-tight lg:text-[18px]">{round >= 3 ? `Est ${EAST.r3}` : '?'}</div>
         </div>
         <div className={`text-[12px] text-term transition-opacity ${round >= 4 ? 'opacity-100' : 'opacity-0'}`}>
           Champion
-          <div className="font-display text-[22px] font-semibold uppercase leading-tight">Ouest {WEST.r3}</div>
+          <div className="font-display text-[16px] font-semibold uppercase leading-tight lg:text-[22px]">Ouest {WEST.r3}</div>
         </div>
       </div>
       {side(EAST, 'Est', true)}
@@ -276,14 +276,14 @@ function BracketView({ time, step }: Props) {
 function Col({ title, items }: { title: string; items: number[][] }) {
   return (
     <div className="flex min-h-0 flex-col">
-      <div className="truncate text-center text-[11px] text-faint">{title}</div>
+      <div className="truncate text-center text-[11px] text-faint max-sm:hidden">{title}</div>
       <div className="flex min-h-0 flex-1 flex-col justify-around">
         {items.map(([a, b, w], i) => (
           <div key={i} className={`overflow-hidden rounded-sm border bg-panel ${a ? 'border-line-strong' : 'border-dashed border-line-strong'}`}>
             {[a, b].map((s, j) => (
               <div
                 key={j}
-                className={`grid h-7 place-items-center font-mono text-[13px] tabular transition-colors ${j ? 'border-t border-line' : ''} ${w && s === w ? 'bg-accent text-bg' : ''} ${w && s !== w ? 'text-faint line-through' : ''}`}
+                className={`grid h-6 place-items-center font-mono text-[12px] lg:h-7 lg:text-[13px] tabular transition-colors ${j ? 'border-t border-line' : ''} ${w && s === w ? 'bg-accent text-bg' : ''} ${w && s !== w ? 'text-faint line-through' : ''}`}
               >
                 {s ? `${s}${s === 1 ? 'er' : 'e'}` : '·'}
               </div>

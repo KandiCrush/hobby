@@ -19,7 +19,7 @@ export function GameClockStage({ time, step }: { time: number; step: Step }) {
   const ots = time < 9 ? 0 : time < 11 ? 1 : 2
   const real = time >= 14
   return (
-    <div className="flex h-full flex-col justify-center gap-7 px-2" aria-label={step.title}>
+    <div className="flex h-full flex-col justify-center gap-4 lg:gap-7 lg:px-2" aria-label={step.title}>
       {LEAGUES.map((l) => {
         const playMin = l.q * 4
         const cur = p * playMin
@@ -34,14 +34,14 @@ export function GameClockStage({ time, step }: { time: number; step: Step }) {
         let acc = 0
         return (
           <div key={l.name}>
-            <div className="mb-2 flex items-baseline justify-between">
+            <div className="mb-1 flex flex-wrap items-baseline justify-between gap-x-3 lg:mb-2">
               <span className="font-display text-[22px] font-semibold uppercase">{l.name}</span>
               <span className="font-mono text-[12px] text-dim">
                 4 × {l.q} min = <span className="text-bone">{playMin} min</span> de jeu
                 {ots > 0 && <span className="text-term"> + {ots} × 5 min</span>}
               </span>
             </div>
-            <div className="relative flex h-12 gap-1">
+            <div className="relative flex h-10 gap-0.5 lg:h-12 lg:gap-1">
               {segs.map((s, i) => {
                 let fill = 0
                 if (s.kind === 'q') {
@@ -56,7 +56,7 @@ export function GameClockStage({ time, step }: { time: number; step: Step }) {
                     style={{ width: `${(s.min / SCALE) * 100}%`, opacity: hidden ? 0.25 : 1 }}
                   >
                     <div className={`absolute inset-y-0 left-0 ${s.kind === 'ot' ? 'bg-term/25' : 'bg-accent/55'}`} style={{ width: `${fill * 100}%` }} />
-                    <span className="absolute inset-0 grid place-items-center font-mono text-[11px] text-bone">
+                    <span className="absolute inset-0 grid place-items-center font-mono text-[10px] text-bone lg:text-[11px]">
                       {s.kind === 'q' ? `QT ${s.label}` : s.label}
                     </span>
                   </div>

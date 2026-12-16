@@ -1,7 +1,7 @@
-import { useRef } from 'react'
+import { useEffect, useReducer, useRef, useState } from 'react'
 import type { Scene } from '../engine/types'
 import { SPEEDS, type Timeline } from '../engine/useTimeline'
-import type { NarrationStatus } from '../audio/narration'
+import type { Narration } from '../audio/narration'
 import { Icon, type IconName } from './Icon'
 
 interface Props {
@@ -9,7 +9,7 @@ interface Props {
   tl: Timeline
   showTrails: boolean
   showNotation: boolean
-  narration: NarrationStatus
+  narration: Narration
   onToggleTrails: () => void
   onToggleNotation: () => void
   onToggleNarration: () => void
@@ -26,37 +26,72 @@ export const timecode = (t: number) => {
   return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}.${String(cs).padStart(2, '0')}`
 }
 
-export function Transport({ scene, tl, showTrails, showNotation, narration, onToggleTrails, onToggleNotation, onToggleNarration, autoNext, onToggleAutoNext, sounds, onToggleSounds }: Props) {
+/** Espace entre deux segments de la barre (px). */
+const GAP = 4
+
+export function Transport({ scene, tl, showTrails, showNotation, narration: voice, onToggleTrails, onToggleNotation, onToggleNarration, autoNext, onToggleAutoNext, sounds, onToggleSounds }: Props) {
   const bar = useRef<HTMLDivElement>(null)
+
+  const narration = voice.status
+  const [, redraw] = useReducer((n: number) => n + 1, 0)
+  const resume = useRef(false)
+  const [more, setMore] = useState(false)
+
+  // La barre est en temps d'écoute : elle avance aussi quand l'image attend la fin de la voix
+  const { lengths } = voice
+  const total = lengths.reduce((a, b) => a + b, 0)
+  const before = lengths.slice(0, tl.stepIndex).reduce((a, b) => a + b, 0)
+  const elapsed = tl.ended ? lengths[tl.stepIndex] : voice.elapsed()
+  const gaps = GAP * (lengths.length - 1)
+
+  useEffect(() => {
+    if (!tl.holding) return
+    let raf = requestAnimationFrame(function loop() {
+      redraw()
+      raf = requestAnimationFrame(loop)
+    })
+    return () => cancelAnimationFrame(raf)
+  }, [tl.holding])
 
   const seekFromPointer = (clientX: number) => {
     const r = bar.current!.getBoundingClientRect()
-    tl.seek(((clientX - r.left) / r.width) * scene.duration)
+    const perSecond = (r.width - gaps) / total
+    let x = Math.max(0, clientX - r.left)
+    let i = 0
+    while (i < lengths.length - 1 && x >= lengths[i] * perSecond + GAP) x -= lengths[i++] * perSecond + GAP
+    const at = Math.min(lengths[i], x / perSecond)
+    if (i === lengths.length - 1 && at >= lengths[i]) return tl.seek(scene.duration)
+    tl.seek(voice.sceneTime(i, at))
+    voice.seekVoice(i, at)
+    redraw()
   }
 
   return (
-    <div className="border-t border-line bg-panel px-5 pb-4 pt-3">
+    <div className="relative border-t border-line bg-panel px-3 pb-1.5 pt-1 lg:px-5 lg:pb-4 lg:pt-3">
       {/* Titre de l'étape en cours, en entier ; les segments ne portent que leur numéro */}
-      <div className="mb-2 flex items-baseline gap-2 font-mono text-[12px]">
+      <div className="mb-2 hidden items-baseline gap-2 lg:flex font-mono text-[12px]">
         <span className="tabular text-bone">{String(tl.stepIndex + 1).padStart(2, '0')}</span>
         <span className="truncate text-dim">{scene.steps[tl.stepIndex]?.title}</span>
       </div>
       {/* Frise des étapes : chaque segment = une étape, cliquable et glissable */}
       <div
         ref={bar}
-        className="group relative flex h-7 cursor-pointer items-stretch gap-1 touch-none"
+        className="group relative flex h-9 cursor-pointer pb-1 lg:h-7 lg:pb-0 items-stretch gap-1 touch-none"
         onPointerDown={(e) => {
           e.currentTarget.setPointerCapture(e.pointerId)
+          resume.current = tl.playing
           tl.pause()
           seekFromPointer(e.clientX)
         }}
         onPointerMove={(e) => e.buttons === 1 && seekFromPointer(e.clientX)}
+        // On lâche la barre : la lecture reprend là, si elle était en cours
+        onPointerUp={() => resume.current && !tl.ended && tl.play()}
       >
         {scene.steps.map((s, i) => {
-          const fill = Math.min(1, Math.max(0, (tl.time - s.t0) / (s.t1 - s.t0)))
+          const fill = Math.min(1, Math.max(0, i < tl.stepIndex ? 1 : i > tl.stepIndex ? 0 : elapsed / lengths[i]))
           const active = i === tl.stepIndex
           return (
-            <div key={s.id} className="relative flex min-w-0 flex-col justify-end" title={s.title} style={{ flex: s.t1 - s.t0 }}>
+            <div key={s.id} className="relative flex min-w-0 flex-col justify-end" title={s.title} style={{ flex: `${lengths[i]} 1 0` }}>
               <span className={`mb-2 block font-mono text-[11px] tabular transition-colors ${active ? 'text-bone' : 'text-faint'}`}>
                 {String(i + 1).padStart(2, '0')}
               </span>
@@ -68,12 +103,74 @@ export function Transport({ scene, tl, showTrails, showNotation, narration, onTo
         })}
         {/* Tête de lecture */}
         <div
-          className="pointer-events-none absolute -bottom-1 h-3 w-1 -translate-x-1/2 rounded-sm bg-accent shadow-[0_0_0_2px_var(--color-panel)]"
-          style={{ left: `${(tl.time / scene.duration) * 100}%` }}
+          className="pointer-events-none absolute bottom-0 h-3 w-1 -translate-x-1/2 lg:-bottom-1 rounded-sm bg-accent shadow-[0_0_0_2px_var(--color-panel)]"
+          style={{ left: `calc((100% - ${gaps}px) * ${(before + elapsed) / total} + ${GAP * tl.stepIndex}px)` }}
         />
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center gap-1 gap-y-2">
+      {/* Petit écran : l'essentiel, le reste derrière « Réglages » */}
+      <div className="mt-1 flex items-center justify-between lg:hidden">
+        <div className="flex items-center">
+          <Btn icon="prev" label="Étape précédente" kbd="←" onClick={tl.prevStep} />
+          <button
+            onClick={tl.toggle}
+            aria-label={tl.playing ? 'Pause' : 'Lecture'}
+            className="mx-1 grid h-11 w-11 shrink-0 place-items-center rounded-full bg-bone text-bg active:scale-95"
+          >
+            <Icon name={tl.playing ? 'pause' : 'play'} size={20} />
+          </button>
+          <Btn icon="next" label="Étape suivante" kbd="→" onClick={tl.nextStep} />
+        </div>
+        <div className="flex items-center">
+          <button onClick={tl.cycleRate} aria-label={`Vitesse : ${tl.rate}×. Changer`} className="h-11 w-12 rounded font-mono text-[12px] tabular text-dim">
+            {tl.rate}×
+          </button>
+          <Btn icon={narration === 'off' ? 'mute' : 'sound'} label={narration === 'off' ? 'Activer la voix' : 'Couper la voix'} kbd="M" onClick={onToggleNarration} />
+          <button
+            onClick={() => setMore(!more)}
+            aria-label="Réglages de lecture"
+            aria-expanded={more}
+            className={`grid h-11 w-11 place-items-center rounded ${more ? 'bg-raised text-bone' : 'text-dim'}`}
+          >
+            <Icon name="options" size={20} />
+          </button>
+        </div>
+      </div>
+      {more && (
+        <div className="lg:hidden">
+          <div className="fixed inset-0 z-20" onClick={() => setMore(false)} />
+          <div className="rise absolute bottom-full right-2 z-30 mb-1 w-56 rounded-md border border-line-strong bg-panel p-2 shadow-md shadow-black/10">
+            <div className="grid [&>button]:h-11 [&>button]:text-[14px]">
+              <Toggle on={autoNext} onClick={onToggleAutoNext} kbd="A" label="Enchaîner automatiquement la scène suivante">
+                Enchaîner les leçons
+              </Toggle>
+              <Toggle on={tl.guided} onClick={() => tl.setGuided(!tl.guided)} kbd="G" label="Pause à la fin de chaque étape">
+                Pause à chaque étape
+              </Toggle>
+              <Toggle on={sounds} onClick={onToggleSounds} kbd="B" label="Bruitages : ballon, filet, sifflet">
+                Bruitages
+              </Toggle>
+              <Toggle on={showTrails} onClick={onToggleTrails} kbd="T" label="Afficher les trajectoires">
+                Trajectoires
+              </Toggle>
+              <Toggle on={showNotation} onClick={onToggleNotation} kbd="N" label="Afficher la notation tactique">
+                Notation
+              </Toggle>
+            </div>
+            <button onClick={tl.restart} className="mt-1 flex h-11 w-full items-center gap-2 border-t border-line px-2 text-[14px] text-bone">
+              <Icon name="restart" size={14} />
+              Revenir au début
+            </button>
+            <div className="flex items-center justify-between border-t border-line pt-1">
+              <Btn icon="frameBack" label="Image précédente" kbd="," onClick={() => tl.frame(-1)} />
+              <span className="font-mono text-[13px] tabular text-bone">{timecode(tl.time)}</span>
+              <Btn icon="frameFwd" label="Image suivante" kbd="." onClick={() => tl.frame(1)} />
+            </div>
+          </div>
+        </div>
+      )}
+
+      <div className="mt-3 hidden flex-wrap items-center gap-1 gap-y-2 lg:flex">
         <Btn icon="restart" label="Revenir au début" kbd="R" onClick={tl.restart} />
         <Btn icon="prev" label="Étape précédente" kbd="←" onClick={tl.prevStep} />
         <button
@@ -150,7 +247,7 @@ function Btn({ icon, label, kbd, onClick }: { icon: IconName; label: string; kbd
       onClick={onClick}
       aria-label={label}
       title={`${label}  (${kbd})`}
-      className="grid h-8 w-8 place-items-center rounded text-dim transition-[color,background-color,transform] hover:bg-raised hover:text-bone active:scale-95"
+      className="grid h-8 w-8 place-items-center rounded text-dim max-lg:h-11 max-lg:w-11 transition-[color,background-color,transform] hover:bg-raised hover:text-bone active:scale-95"
     >
       <Icon name={icon} size={16} />
     </button>

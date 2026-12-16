@@ -23,7 +23,7 @@ export function StatLineStage({ def, time, step }: { def: StatLineDef; time: num
   })
   const n = values.filter((x) => x.v >= 10).length
   return (
-    <div className="flex h-full flex-col justify-center gap-5 px-2" aria-label={step.title}>
+    <div className="flex h-full flex-col justify-center gap-3 px-2 lg:gap-5" aria-label={step.title}>
       <div className="flex items-baseline justify-between">
         <div>
           <div className="font-mono text-[11px] text-faint">Ligne de stats du match</div>
@@ -40,11 +40,11 @@ export function StatLineStage({ def, time, step }: { def: StatLineDef; time: num
         </div>
       </div>
 
-      <div className="space-y-3">
+      <div className="space-y-2 lg:space-y-3">
         {values.map(({ stat, v }) => {
           const done = v >= 10
           return (
-            <div key={stat} className="grid grid-cols-[150px_minmax(0,1fr)_48px] items-center gap-4">
+            <div key={stat} className="grid grid-cols-[112px_minmax(0,1fr)_32px] lg:grid-cols-[150px_minmax(0,1fr)_48px] items-center gap-4">
               <span className={`text-[14px] ${done ? 'text-bone' : 'text-dim'}`}>{NAMES[stat]}</span>
               <div className="relative h-6 rounded-sm bg-line">
                 <div
@@ -58,7 +58,7 @@ export function StatLineStage({ def, time, step }: { def: StatLineDef; time: num
             </div>
           )
         })}
-        <div className="grid grid-cols-[150px_minmax(0,1fr)_48px] gap-4">
+        <div className="grid grid-cols-[112px_minmax(0,1fr)_32px] lg:grid-cols-[150px_minmax(0,1fr)_48px] gap-4">
           <span />
           <div className="relative h-4">
             <span className="absolute -translate-x-1/2 font-mono text-[11px] text-faint" style={{ left: `${(10 / MAX) * 100}%` }}>

@@ -73,7 +73,7 @@ const SHORTCUTS: [string, string][] = [
 export function ShortcutsOverlay({ onClose }: { onClose: () => void }) {
   return (
     <div className="fixed inset-0 z-40 grid place-items-center bg-black/40" onClick={onClose}>
-      <div className="rise w-[440px] rounded-lg border border-line-strong bg-panel p-6 shadow-md shadow-black/10" onClick={(e) => e.stopPropagation()}>
+      <div className="rise max-h-[92dvh] w-[440px] max-w-[94vw] overflow-y-auto rounded-lg border border-line-strong bg-panel p-6 shadow-md shadow-black/10" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-baseline justify-between">
           <h2 className="font-display text-[22px] font-semibold uppercase">Raccourcis</h2>
           <button onClick={onClose} className="font-mono text-[11px] text-faint hover:text-bone">

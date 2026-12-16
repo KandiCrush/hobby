@@ -56,15 +56,52 @@ export interface ReadPos {
  * Renvoie `speaking` : vrai tant que la piste de l'étape n'est pas terminée.
  * La timeline s'en sert pour attendre la fin de la phrase avant de changer d'étape.
  */
-export function useNarration(scene: Scene, step: Step, playing: boolean, enabled: boolean) {
+export function useNarration(scene: Scene, step: Step, playing: boolean, enabled: boolean, time: number) {
   const [manifest, setManifest] = useState<Manifest | null>(null)
   const audio = useRef<HTMLAudioElement | null>(null)
   const currentKey = useRef<string | null>(null)
   const done = useRef(true)
+  const timeRef = useRef(time)
+  timeRef.current = time
+  const playingRef = useRef(playing)
+  playingRef.current = playing
+  /** Position demandée dans une étape dont la piste n'est pas encore prête. */
+  const pending = useRef<{ i: number; at: number } | null>(null)
 
   useEffect(() => {
     loadManifest().then(setManifest)
   }, [])
+
+  /**
+   * Durées d'écoute de l'étape i, à vitesse normale : `anim` pour l'animation,
+   * `voice` pour la voix. L'étape dure la plus longue des deux.
+   */
+  const timing = (i: number) => {
+    const s = scene.steps[i]
+    const len = s.t1 - s.t0
+    const voice = (enabled && durOf(manifest?.files[`${scene.id}/${s.id}`])) || 0
+    const anim = voice ? len / Math.min(1, Math.max(MIN_RATE, len / (voice * FILL))) : len
+    return { anim, voice, total: Math.max(anim, voice) }
+  }
+  /** Instant de la scène → secondes écoulées dans l'écoute de l'étape i. */
+  const listenAt = (i: number, t: number) => {
+    const s = scene.steps[i]
+    return Math.min(1, Math.max(0, (t - s.t0) / (s.t1 - s.t0))) * timing(i).anim
+  }
+  /** Place la voix à `at` secondes dans l'explication de l'étape i. */
+  const seekVoice = (i: number, at: number) => {
+    pending.current = { i, at }
+    const a = audio.current
+    if (!a || scene.steps[i].id !== step.id) return // la piste arrive avec la nouvelle étape
+    pending.current = null
+    place(a, at, timing(i).voice)
+    if (playingRef.current && !done.current) a.play().then(() => duck(true)).catch(() => {})
+  }
+  const place = (a: HTMLAudioElement, at: number, d: number) => {
+    done.current = d > 0 && at >= d - 0.05
+    if (done.current) a.pause()
+    a.currentTime = d ? Math.min(at, d) : at
+  }
 
   const key = `${scene.id}/${step.id}`
   const file = srcOf(manifest?.files[key])
@@ -79,6 +116,8 @@ export function useNarration(scene: Scene, step: Step, playing: boolean, enabled
     audio.current = null
     currentKey.current = sig
     done.current = true
+    const want = pending.current
+    pending.current = null
     if (!file || !enabled) return
     const a = new Audio(`/audio/${file}`)
     a.preservesPitch = true
@@ -88,6 +127,11 @@ export function useNarration(scene: Scene, step: Step, playing: boolean, enabled
     }
     audio.current = a
     done.current = false
+    // On arrive en cours d'étape (barre déplacée, voix réactivée) : reprendre au même endroit
+    const i = scene.steps.indexOf(step)
+    const at = want && want.i === i ? want.at : listenAt(i, timeRef.current)
+    if (at > 0.4) place(a, at, timing(i).voice)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [file, key, enabled, sig])
 
   // Lecture / pause suivent la timeline
@@ -139,6 +183,27 @@ export function useNarration(scene: Scene, step: Step, playing: boolean, enabled
       const d = a.duration || durOf(entry) || 1
       return { t: a.ended ? d + 1 : a.currentTime, d, sents: entry && typeof entry !== 'string' ? entry.sent : undefined }
     },
+    /** Durée d'écoute de chaque étape : largeur des segments de la barre de progression. */
+    lengths: scene.steps.map((_, i) => timing(i).total),
+    /** Secondes écoulées dans l'étape en cours, animation puis fin de la voix. */
+    elapsed: () => {
+      const i = scene.steps.indexOf(step)
+      const { anim, total } = timing(i)
+      if (timeRef.current < step.t1 - 1e-3) return listenAt(i, timeRef.current)
+      if (pending.current?.i === i) return Math.max(anim, pending.current.at)
+      return audio.current && !done.current ? Math.min(total, Math.max(anim, audio.current.currentTime)) : total
+    },
+    /** Recale la voix quand on se déplace à l'instant t de la scène. */
+    onJump: (t: number) => {
+      const i = scene.steps.findIndex((s) => t >= s.t0 && t < s.t1)
+      if (i !== -1) seekVoice(i, listenAt(i, t))
+    },
+    seekVoice,
+    /** Instant de la scène correspondant à `at` secondes d'écoute dans l'étape i. */
+    sceneTime: (i: number, at: number) => {
+      const s = scene.steps[i]
+      return Math.min(s.t1 - 1e-4, s.t0 + (at / timing(i).anim) * (s.t1 - s.t0))
+    },
     /** Vrai tant que la phrase de l'étape n'est pas finie. */
     speaking: () => enabled && !!audio.current && !done.current,
     /**
@@ -148,11 +213,13 @@ export function useNarration(scene: Scene, step: Step, playing: boolean, enabled
     fitRate: (i: number) => {
       if (!enabled || !manifest) return Infinity
       const s = scene.steps[i]
-      const d = durOf(manifest.files[`${scene.id}/${s.id}`])
-      return d ? Math.max(MIN_RATE, (s.t1 - s.t0) / (d * FILL)) : Infinity
+      const { anim, voice } = timing(i)
+      return voice ? (s.t1 - s.t0) / anim : Infinity
     },
   }
 }
+
+export type Narration = ReturnType<typeof useNarration>
 
 /** Lecture ponctuelle d'une piste (quiz). Renvoie une fonction d'arrêt. */
 /**

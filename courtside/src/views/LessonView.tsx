@@ -36,7 +36,7 @@ export interface PlayerOptions {
 export function LessonView({ mod, lesson, options }: { mod: Module; lesson: Lesson; options: PlayerOptions }) {
   return (
     <div className="flex h-full min-w-0 flex-col">
-      <header className="flex items-end justify-between gap-6 border-b border-line px-7 pb-4 pt-5">
+      <header className="hidden items-end justify-between gap-6 border-b border-line px-7 pb-4 pt-5 xl:flex">
         <div className="min-w-0">
           <div className="font-mono text-[11px] text-faint">
             <span className="text-accent">{mod.n}</span> · {mod.title}
@@ -75,7 +75,8 @@ function ScenePlayer({ scene, title, options }: { scene: Scene; title: string; o
   // La timeline attend la fin de la phrase avant de changer d'étape
   const holdRef = useRef<(() => boolean) | null>(null)
   const rateRef = useRef<((i: number) => number) | null>(null)
-  const tl = useTimeline(scene, holdRef, rateRef)
+  const jumpRef = useRef<((t: number) => void) | null>(null)
+  const tl = useTimeline(scene, holdRef, rateRef, jumpRef)
   const [countdown, setCountdown] = useState<number | null>(null)
 
   /*
@@ -130,9 +131,13 @@ function ScenePlayer({ scene, title, options }: { scene: Scene; title: string; o
   const [showTrails, setShowTrails] = useState(true)
   const [showNotation, setShowNotation] = useState(true)
   const step = scene.steps[tl.stepIndex]
-  const narration = useNarration(scene, step, tl.playing, voice)
+  const narration = useNarration(scene, step, tl.playing, voice, tl.time)
   holdRef.current = narration.speaking
   rateRef.current = narration.fitRate
+  jumpRef.current = (t) => {
+    if (intro) skipIntro()
+    narration.onJump(t)
+  }
   const voiceSynced = voice && narration.status !== 'missing' && narration.status !== 'off'
   useSceneSounds(scene, tl.time, tl.playing, sounds)
   // Petit son quand on sélectionne un joueur
@@ -179,11 +184,11 @@ function ScenePlayer({ scene, title, options }: { scene: Scene; title: string; o
   }, [scene, tl, overlayOpen, autoNext, setAutoNext, countdown, sounds, setSounds, voice, setVoice, intro])
 
   return (
-    <div className={`grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)_380px] ${kitClass(scene)}`}>
-      <div className="flex min-h-0 flex-col">
-        <div className="relative flex min-h-0 flex-1 flex-col px-6 pb-3 pt-4">
+    <div className={`player ${kitClass(scene)}`}>
+      <div className="player-main">
+        <div className={`player-stage ${scene.view === 'full' || scene.custom || scene.statline ? 'player-stage-tall' : ''}`}>
           {/* HUD, au-dessus du terrain */}
-          <div className="flex items-start justify-between font-mono text-[11px] text-faint">
+          <div className="hidden items-start justify-between font-mono text-[11px] text-faint lg:flex">
             <div>
               <div>{scene.kicker}</div>
             </div>
@@ -192,7 +197,7 @@ function ScenePlayer({ scene, title, options }: { scene: Scene; title: string; o
               <div className="mt-1 text-[11px]">/ {timecode(scene.duration)}</div>
             </div>
           </div>
-          <div className="min-h-[220px] flex-1 py-2">
+          <div className="min-h-0 flex-1 py-1 lg:min-h-[220px] lg:py-2">
             <Stage
               scene={scene}
               time={tl.time}
@@ -204,19 +209,19 @@ function ScenePlayer({ scene, title, options }: { scene: Scene; title: string; o
             />
           </div>
           {scene.stats && (
-            <div className="pb-2">
+            <div className="hidden pb-2 lg:block">
               <BoxScore scene={scene} stats={scene.stats} time={tl.time} />
             </div>
           )}
           {/* Légende, sous le terrain */}
           {!scene.statline && !scene.custom && (
-            <div className="flex justify-center">
+            <div className="hidden justify-center lg:flex">
               <NotationLegend mode={scene.rig ? 'move' : 'court'} />
             </div>
           )}
           {intro && <IntroCard title={title} summary={scene.summary} onSkip={tl.play} />}
           <RefCallBadge call={activeCall(scene, tl.time)} />
-          <div className="absolute right-6 top-16 z-10 font-mono text-faint">
+          <div className="absolute right-2 top-2 z-10 lg:right-6 lg:top-16 font-mono text-faint">
             <RuleCounters scene={scene} time={tl.time} />
           </div>
           {tl.ended && <EndCard next={next} countdown={countdown} onCancel={() => setCountdown(null)} onReplay={tl.play} />}
@@ -226,7 +231,7 @@ function ScenePlayer({ scene, title, options }: { scene: Scene; title: string; o
           tl={tl}
           showTrails={showTrails}
           showNotation={showNotation}
-          narration={narration.status}
+          narration={narration}
           onToggleTrails={() => setShowTrails((v) => !v)}
           onToggleNotation={() => setShowNotation((v) => !v)}
           onToggleNarration={() => setVoice(!voice)}
@@ -236,7 +241,14 @@ function ScenePlayer({ scene, title, options }: { scene: Scene; title: string; o
           onToggleSounds={() => setSounds(!sounds)}
         />
       </div>
-      <ContextPanel scene={scene} step={step} stepIndex={tl.stepIndex} selected={selected} onSelect={setSelected} call={activeCall(scene, tl.time)} readProgress={voiceSynced ? narration.progress : undefined} />
+      <ContextPanel scene={scene} step={step} stepIndex={tl.stepIndex} selected={selected} onSelect={setSelected} call={activeCall(scene, tl.time)} readProgress={voiceSynced ? narration.progress : undefined}>
+        {/* Petit écran : ce qui ne tient pas sous le terrain passe dans le panneau */}
+        {scene.stats && (
+          <div className="border-b border-line p-3 lg:hidden">
+            <BoxScore scene={scene} stats={scene.stats} time={tl.time} />
+          </div>
+        )}
+      </ContextPanel>
     </div>
   )
 }
@@ -254,7 +266,7 @@ function EndCard({
 }) {
   // Carte discrète dans le coin : la scène reste visible derrière
   return (
-    <div className="absolute bottom-18 right-6 z-10">
+    <div className="absolute bottom-2 right-2 z-10 lg:bottom-18 lg:right-6">
       <div className="rise w-44 overflow-hidden rounded border border-line-strong bg-panel shadow-md shadow-black/10">
         <div className="px-2.5 pb-2 pt-1.5">
           <div className="flex items-center justify-between font-mono text-[11px] text-faint">
@@ -268,11 +280,11 @@ function EndCard({
           {next && <div className="mt-0.5 truncate font-display text-[14px] font-semibold uppercase leading-tight">{next.title}</div>}
           <div className="mt-1.5 flex gap-1">
             {next && (
-              <button onClick={next.go} className="rounded-sm bg-bone px-2 py-0.5 text-[11px] font-semibold text-bg transition-opacity hover:opacity-90">
+              <button onClick={next.go} className="rounded-sm bg-bone px-2 py-0.5 text-[11px] font-semibold text-bg max-lg:px-3 max-lg:py-2 max-lg:text-[13px] transition-opacity hover:opacity-90">
                 Lire
               </button>
             )}
-            <button onClick={onReplay} className="rounded-sm border border-line-strong px-2 py-0.5 text-[11px] text-bone transition-colors hover:bg-raised">
+            <button onClick={onReplay} className="rounded-sm border border-line-strong px-2 py-0.5 text-[11px] text-bone max-lg:px-3 max-lg:py-2 max-lg:text-[13px] transition-colors hover:bg-raised">
               Rejouer
             </button>
           </div>
@@ -289,8 +301,8 @@ function EndCard({
 
 function ComingSoon({ mod, lesson }: { mod: Module; lesson: Lesson }) {
   return (
-    <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)_380px]">
-      <div className="relative min-h-0 px-6 py-5">
+    <div className="player">
+      <div className="player-stage">
         <svg viewBox="-3 -3 56 53" className="h-full w-full opacity-40">
           <Court />
         </svg>
@@ -304,7 +316,7 @@ function ComingSoon({ mod, lesson }: { mod: Module; lesson: Lesson }) {
           </div>
         </div>
       </div>
-      <aside className="scroll-thin overflow-y-auto border-l border-line bg-panel px-6 py-6">
+      <aside className="player-side scroll-thin px-6 py-6">
         <div className="font-mono text-[11px] text-faint">Module {mod.n}</div>
         <p className="mt-2 text-[14px] leading-relaxed text-dim">{mod.pitch}</p>
         <ol className="mt-5 divide-y divide-line border-y border-line">
@@ -323,12 +335,12 @@ function ComingSoon({ mod, lesson }: { mod: Module; lesson: Lesson }) {
 /** Carton d'annonce : titre et résumé, pendant que la voix les lit. */
 function IntroCard({ title, summary, onSkip }: { title: string; summary: string; onSkip: () => void }) {
   return (
-    <div className="pointer-events-none absolute inset-x-6 bottom-14 z-10 flex justify-center">
-      <div className="rise pointer-events-auto max-w-[560px] rounded-md border border-line-strong bg-panel px-5 py-4 shadow-sm shadow-black/10">
+    <div className="pointer-events-none absolute inset-x-2 bottom-2 z-10 lg:inset-x-6 lg:bottom-14 flex justify-center">
+      <div className="rise pointer-events-auto max-w-[560px] rounded-md border border-line-strong bg-panel px-4 py-3 shadow-sm lg:px-5 lg:py-4 shadow-black/10">
         <div className="font-mono text-[12px] text-faint">Annonce</div>
-        <h2 className="mt-1 font-display text-[28px] font-semibold uppercase leading-none">{title}</h2>
+        <h2 className="mt-1 font-display text-[22px] font-semibold uppercase leading-none lg:text-[28px]">{title}</h2>
         <p className="mt-2 text-[14px] leading-relaxed text-dim">{summary}</p>
-        <button onClick={onSkip} className="mt-3 flex items-center gap-2 text-[12px] text-faint transition-colors hover:text-bone">
+        <button onClick={onSkip} className="mt-3 flex items-center gap-2 text-[12px] max-lg:mt-1 max-lg:py-2 max-lg:text-[13px] text-faint transition-colors hover:text-bone">
           Passer l'annonce
           <kbd className="rounded-sm border border-line px-1 font-mono text-[11px] leading-4">Espace</kbd>
         </button>

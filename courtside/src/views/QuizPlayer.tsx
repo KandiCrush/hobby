@@ -131,9 +131,9 @@ export function QuizPlayer({
   const showNotation = phase === 'answered' || phase === 'reveal'
 
   return (
-    <div className={`grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)_380px] ${kitClass(item.scene)}`}>
-      <div className="flex min-h-0 flex-col">
-        <div className="relative flex min-h-0 flex-1 flex-col px-6 pb-3 pt-4">
+    <div className={`player ${kitClass(item.scene)}`}>
+      <div className="player-main">
+        <div className={`player-stage ${item.scene.view === 'full' ? 'player-stage-tall' : ''}`}>
           <div className="flex items-start justify-between font-mono text-[11px] text-faint">
             <div>
               <div>
@@ -141,23 +141,23 @@ export function QuizPlayer({
               </div>
             </div>
             <div className="text-right">
-              <div className="text-[22px] leading-none tracking-normal text-bone tabular">{timecode(tl.time)}</div>
+              <div className="hidden text-[22px] lg:block leading-none tracking-normal text-bone tabular">{timecode(tl.time)}</div>
               <div className="mt-1 text-[11px]">Score : {score} / {items.length}</div>
             </div>
           </div>
-          <div className="min-h-[220px] flex-1 py-2">
+          <div className="min-h-0 flex-1 py-1 lg:min-h-[220px] lg:py-2">
             <Stage scene={item.scene} time={tl.time} step={showNotation ? step : { ...step, focus: [], highlight: [], callouts: [] }} selected={null} onSelect={() => {}} showTrails showNotation={showNotation} />
           </div>
-          <div className="flex justify-center">
+          <div className="hidden justify-center lg:flex">
             <NotationLegend mode={item.scene.rig ? 'move' : 'court'} />
           </div>
           <RefCallBadge call={phase === 'ask' ? null : activeCall(item.scene, tl.time)} />
-          <div className="absolute right-6 top-16 z-10 font-mono text-faint">
+          <div className="absolute right-2 top-8 z-10 lg:right-6 lg:top-16 font-mono text-faint">
             <RuleCounters scene={item.scene} time={tl.time} />
           </div>
         </div>
         {/* Commandes réduites : pas de navigation par étapes, pour ne pas dévoiler la réponse */}
-        <div className="flex items-center gap-2 border-t border-line bg-panel/80 px-5 py-3">
+        <div className="flex flex-wrap items-center gap-2 border-t border-line bg-panel/80 px-3 py-2 lg:px-5 lg:py-3">
           <button
             onClick={() => (phase === 'ask' ? undefined : tl.toggle())}
             disabled={phase === 'ask'}
@@ -166,10 +166,10 @@ export function QuizPlayer({
           >
             <Icon name={tl.playing ? 'pause' : 'play'} size={18} />
           </button>
-          <button onClick={replay} className="flex items-center gap-1.5 rounded-sm border border-line px-2.5 py-1.5 text-[12px] text-dim hover:text-bone">
-            <Icon name="restart" size={14} /> Revoir la séquence <kbd className="font-mono text-[11px] text-faint">R</kbd>
+          <button onClick={replay} className="flex items-center gap-1.5 rounded-sm border border-line px-2.5 py-1.5 text-[12px] max-lg:min-h-10 text-dim hover:text-bone">
+            <Icon name="restart" size={14} /> Revoir<span className="max-lg:hidden">la séquence</span> <kbd className="font-mono text-[11px] text-faint">R</kbd>
           </button>
-          <div className="ml-2 flex rounded border border-line p-0.5">
+          <div className="ml-2 hidden rounded border lg:flex border-line p-0.5">
             {SPEEDS.map((s) => (
               <button
                 key={s}
@@ -184,7 +184,7 @@ export function QuizPlayer({
             onClick={() => setSounds(!sounds)}
             aria-pressed={sounds}
             title="Bruitages (B)"
-            className={`flex items-center gap-1.5 rounded-sm border px-2.5 py-1.5 text-[12px] ${sounds ? 'border-line-strong text-bone' : 'border-line text-faint'}`}
+            className={`flex items-center gap-1.5 rounded-sm border px-2.5 py-1.5 text-[12px] max-lg:min-h-10 ${sounds ? 'border-line-strong text-bone' : 'border-line text-faint'}`}
           >
             <Icon name={sounds ? 'sound' : 'mute'} size={14} /> Sons
           </button>
@@ -192,19 +192,19 @@ export function QuizPlayer({
             onClick={() => setVoice(!voice)}
             aria-pressed={voice}
             title="Voix (M)"
-            className={`flex items-center gap-1.5 rounded-sm border px-2.5 py-1.5 text-[12px] ${voice ? 'border-line-strong text-bone' : 'border-line text-faint'}`}
+            className={`flex items-center gap-1.5 rounded-sm border px-2.5 py-1.5 text-[12px] max-lg:min-h-10 ${voice ? 'border-line-strong text-bone' : 'border-line text-faint'}`}
           >
             <Icon name={voice ? 'sound' : 'mute'} size={14} /> Voix
           </button>
           <div className="ml-auto flex gap-1">
             {items.map((_, i) => (
-              <span key={i} className={`h-1.5 w-5 rounded-full ${i < idx || done ? 'bg-accent' : i === idx ? 'bg-bone' : 'bg-line-strong'}`} />
+              <span key={i} className={`h-1.5 w-2 rounded-full sm:w-5 ${i < idx || done ? 'bg-accent' : i === idx ? 'bg-bone' : 'bg-line-strong'}`} />
             ))}
           </div>
         </div>
       </div>
 
-      <aside className="scroll-thin flex h-full flex-col overflow-y-auto border-l border-line bg-panel">
+      <aside className="player-side scroll-thin">
         {done ? (
           <section className="rise px-6 py-6">
             <div className="font-mono text-[11px] text-faint">{level} terminé</div>
@@ -219,23 +219,23 @@ export function QuizPlayer({
                   : 'Revoyez les leçons liées aux questions manquées, puis retentez ce niveau.'}
             </p>
             <div className="mt-5 flex gap-2">
-              <button onClick={restartAll} className="rounded-sm border border-line-strong px-3 py-1.5 text-[13px] text-bone hover:bg-raised">
+              <button onClick={restartAll} className="rounded-sm border border-line-strong px-3 py-1.5 text-[13px] max-lg:min-h-11 text-bone hover:bg-raised">
                 Recommencer
               </button>
               {next && (
-                <button onClick={next.go} className="rounded-sm bg-bone px-3 py-1.5 text-[13px] font-semibold text-bg hover:opacity-90">
+                <button onClick={next.go} className="rounded-sm bg-bone px-3 py-1.5 text-[13px] max-lg:min-h-11 font-semibold text-bg hover:opacity-90">
                   {next.title}
                 </button>
               )}
             </div>
           </section>
         ) : (
-          <section key={idx} className="rise px-6 py-6">
+          <section key={idx} className="rise px-4 py-4 lg:px-6 lg:py-6">
             <div className="font-mono text-[11px] text-accent">
               Question {String(idx + 1).padStart(2, '0')}
               {showNotation && <span className="text-faint"> · {item.scene.title}</span>}
             </div>
-            <h2 className="mt-2 font-display text-[28px] font-semibold uppercase leading-[1.02]">{item.prompt}</h2>
+            <h2 className="mt-1 font-display text-[24px] font-semibold uppercase leading-[1.02] lg:mt-2 lg:text-[28px]">{item.prompt}</h2>
 
             {phase === 'watch' && <p className="mt-4 text-[14px] leading-relaxed text-faint">Regardez la séquence : elle va se figer au moment clé.</p>}
 
@@ -285,13 +285,13 @@ export function QuizPlayer({
                 </p>
                 <div className="mt-4 flex gap-2">
                   {phase === 'answered' && (
-                    <button onClick={reveal} className="rounded-sm bg-bone px-3 py-1.5 text-[13px] font-semibold text-bg hover:opacity-90">
+                    <button onClick={reveal} className="rounded-sm bg-bone px-3 py-1.5 text-[13px] max-lg:min-h-11 font-semibold text-bg hover:opacity-90">
                       Voir la suite <kbd className="ml-1 font-mono text-[11px] opacity-60">Entrée</kbd>
                     </button>
                   )}
                   <button
                     onClick={nextQuestion}
-                    className={`rounded-sm px-3 py-1.5 text-[13px] ${phase === 'reveal' ? 'bg-bone font-semibold text-bg hover:opacity-90' : 'border border-line-strong text-bone hover:bg-raised'}`}
+                    className={`rounded-sm px-3 py-1.5 text-[13px] max-lg:min-h-11 ${phase === 'reveal' ? 'bg-bone font-semibold text-bg hover:opacity-90' : 'border border-line-strong text-bone hover:bg-raised'}`}
                   >
                     {idx < items.length - 1 ? 'Question suivante' : 'Voir le score'}
                     {phase === 'reveal' && <kbd className="ml-1 font-mono text-[11px] opacity-60">Entrée</kbd>}
@@ -300,7 +300,7 @@ export function QuizPlayer({
               </div>
             )}
 
-            {phase === 'ask' && <p className="mt-4 font-mono text-[11px] text-faint">Répondez avec la souris ou les touches 1 à {item.choices.length}</p>}
+            {phase === 'ask' && <p className="keyboard-only mt-4 font-mono text-[11px] text-faint">Répondez avec la souris ou les touches 1 à {item.choices.length}</p>}
           </section>
         )}
       </aside>

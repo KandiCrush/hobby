@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { findLesson, nextPlayable } from './content/modules'
-import { Rail, type Route } from './ui/Rail'
+import { Rail, TopBar, type Route } from './ui/Rail'
+import { useMedia } from './ui/useMedia'
 import { ShortcutsOverlay } from './ui/Overlays'
 import { GlossaryProvider } from './ui/RichText'
 import { HomeView } from './views/HomeView'
@@ -27,6 +28,9 @@ function usePref<T extends string | boolean>(key: string, initial: T) {
 export default function App() {
   const [route, setRoute] = useState<Route>(parseHash)
   const [help, setHelp] = useState(false)
+  // Sous 1280 px, le menu est un tiroir
+  const drawer = useMedia('(max-width: 1279px)')
+  const [menu, setMenu] = useState(false)
   const [theme, setTheme] = usePref<Theme>('theme', 'light')
   const [autoNext, setAutoNext] = usePref<boolean>('autoNext', true)
   const [sounds, setSounds] = usePref<boolean>('sounds', true)
@@ -38,7 +42,10 @@ export default function App() {
   }, [theme])
 
   useEffect(() => {
-    const onHash = () => setRoute(parseHash())
+    const onHash = () => {
+      setRoute(parseHash())
+      setMenu(false)
+    }
     window.addEventListener('hashchange', onHash)
     return () => window.removeEventListener('hashchange', onHash)
   }, [])
@@ -46,13 +53,17 @@ export default function App() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === '?') setHelp((h) => !h)
-      if (e.key === 'Escape') setHelp(false)
+      if (e.key === 'Escape') {
+        setHelp(false)
+        setMenu(false)
+      }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   }, [])
 
   const go = (r: Route, auto = false) => {
+    setMenu(false)
     setAutoStart(auto)
     location.hash = r.view === 'home' ? '' : `/${r.moduleId}/${r.lessonId}`
   }
@@ -72,8 +83,12 @@ export default function App() {
 
   return (
     <GlossaryProvider>
-      <div className={`grid h-full overflow-hidden ${resolved ? 'grid-cols-[256px_minmax(0,1fr)]' : 'grid-cols-1'}`}>
+      <div className={`grid h-full overflow-hidden ${resolved ? 'max-xl:grid-rows-[auto_minmax(0,1fr)] xl:grid-cols-[256px_minmax(0,1fr)]' : 'grid-cols-1'}`}>
+        {resolved && drawer && <TopBar mod={resolved.mod} title={resolved.lesson.title} open={menu} onMenu={() => setMenu(true)} />}
         {resolved && <Rail
+          drawer={drawer}
+          open={menu}
+          onClose={() => setMenu(false)}
           route={current}
           go={go}
           onShortcuts={() => setHelp(true)}
@@ -86,7 +101,7 @@ export default function App() {
               key={resolved.lesson.id}
               mod={resolved.mod}
               lesson={resolved.lesson}
-              options={{ overlayOpen: help, autoNext, setAutoNext, autoStart, next, sounds, setSounds, voice, setVoice }}
+              options={{ overlayOpen: help || (drawer && menu), autoNext, setAutoNext, autoStart, next, sounds, setSounds, voice, setVoice }}
             />
           ) : (
             <HomeView

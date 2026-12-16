@@ -42,6 +42,8 @@ export function useTimeline(
   hold?: MutableRefObject<(() => boolean) | null>,
   /** Vitesse maximale par étape (calage sur la voix). */
   stepRate?: MutableRefObject<((step: number) => number) | null>,
+  /** Prévenu de chaque déplacement voulu (barre, étapes, image par image) : la voix s'y recale. */
+  onJump?: MutableRefObject<((t: number) => void) | null>,
 ): Timeline {
   const [time, setTime] = useState(0)
   const [playing, setPlaying] = useState(false)
@@ -50,6 +52,19 @@ export function useTimeline(
   const [holding, setHolding] = useState(false)
   const timeRef = useRef(0)
   timeRef.current = time
+  const jumps = useRef(0)
+
+  const jump = useCallback(
+    (t: number) => {
+      const v = Math.max(0, Math.min(scene.duration, t))
+      timeRef.current = v
+      jumps.current++
+      setTime(v)
+      setHolding(false)
+      onJump?.current?.(v)
+    },
+    [scene, onJump],
+  )
 
   const stepIndex = useMemo(() => {
     const i = scene.steps.findIndex((s) => time >= s.t0 && time < s.t1)
@@ -67,8 +82,15 @@ export function useTimeline(
     if (!playing) return
     let raf = 0
     let last = performance.now()
-    const startStep = scene.steps.findIndex((s) => timeRef.current >= s.t0 && timeRef.current < s.t1)
+    const stepNow = () => scene.steps.findIndex((s) => timeRef.current >= s.t0 && timeRef.current < s.t1)
+    let startStep = stepNow()
+    let seen = jumps.current
     const tick = (now: number) => {
+      if (seen !== jumps.current) {
+        // Déplacement pendant la lecture : le mode guidé repart de la nouvelle étape
+        seen = jumps.current
+        startStep = stepNow()
+      }
       const cur = scene.steps.findIndex((s) => timeRef.current >= s.t0 && timeRef.current < s.t1)
       // Avec la voix, l'étape ralentit pour que son animation dure autant que sa phrase
       const r = cur !== -1 && stepRate?.current ? Math.min(rate, stepRate.current(cur)) : rate
@@ -105,33 +127,31 @@ export function useTimeline(
     return () => cancelAnimationFrame(raf)
   }, [playing, rate, guided, scene])
 
-  const seek = useCallback(
-    (t: number) => setTime(Math.max(0, Math.min(scene.duration, t))),
-    [scene],
-  )
+  const seek = jump
   const goToStep = useCallback(
     (i: number) => {
       const s = scene.steps[Math.max(0, Math.min(scene.steps.length - 1, i))]
-      setTime(s.t0)
+      jump(s.t0)
     },
-    [scene],
+    [scene, jump],
   )
 
   const play = useCallback(() => {
     // En fin de pause guidée, on enchaîne sur l'étape suivante
     const t = timeRef.current
-    if (t >= scene.duration - 1e-3) setTime(0)
-    else {
+    if (t >= scene.duration - 1e-5) jump(0)
+    else if (!hold?.current?.()) {
+      // (si la voix n'a pas fini l'étape, on reprend d'abord la fin de son explication)
       const i = scene.steps.findIndex((s) => t >= s.t0 && t < s.t1)
-      if (i !== -1 && scene.steps[i].t1 - t < 1e-3 && i < scene.steps.length - 1) setTime(scene.steps[i + 1].t0)
+      if (i !== -1 && scene.steps[i].t1 - t < 1e-3 && i < scene.steps.length - 1) jump(scene.steps[i + 1].t0)
     }
     setPlaying(true)
-  }, [scene])
+  }, [scene, jump, hold])
 
   return {
     time,
     playing,
-    ended: !playing && time >= scene.duration - 1e-3,
+    ended: !playing && time >= scene.duration - 1e-5,
     holding: playing && holding,
     rate,
     guided,
@@ -140,7 +160,7 @@ export function useTimeline(
     pause: () => setPlaying(false),
     toggle: () => (playing ? setPlaying(false) : play()),
     restart: () => {
-      setTime(0)
+      jump(0)
       setPlaying(false)
     },
     seek,
@@ -148,16 +168,10 @@ export function useTimeline(
       setPlaying(false)
       seek(timeRef.current + dir * FRAME)
     },
-    goToStep: (i) => {
-      setPlaying(false)
-      goToStep(i)
-    },
-    nextStep: () => {
-      setPlaying(false)
-      goToStep(stepIndex + 1)
-    },
+    // Changer d'étape ne coupe pas la lecture : l'explication de l'étape repart aussitôt
+    goToStep,
+    nextStep: () => goToStep(stepIndex + 1),
     prevStep: () => {
-      setPlaying(false)
       // Si on est loin du début de l'étape, revenir à son début ; sinon étape précédente
       const s = scene.steps[stepIndex]
       goToStep(time - s.t0 > 0.4 ? stepIndex : stepIndex - 1)

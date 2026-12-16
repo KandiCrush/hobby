@@ -5,6 +5,7 @@ import { StatLineStage } from './StatLineStage'
 import { GameClockStage } from './GameClockStage'
 import { PlayInStage, PlayoffsStage, StandingsStage } from './SeasonStage'
 import { actorMap, ballAt, positionAt, sampleTrack, toPath } from '../engine/interpolate'
+import { useMedia } from '../ui/useMedia'
 import type { Annotation, Scene, Step, Vec } from '../engine/types'
 
 interface Props {
@@ -24,11 +25,21 @@ const DRAW_GAP = 0.3
 
 export function Stage(props: Props) {
   if (props.scene.rig) return <MoveStage {...props} rig={props.scene.rig} />
-  if (props.scene.custom === 'game-clock') return <GameClockStage time={props.time} step={props.step} />
-  if (props.scene.custom === 'standings') return <StandingsStage time={props.time} step={props.step} />
-  if (props.scene.custom === 'play-in') return <PlayInStage time={props.time} step={props.step} />
-  if (props.scene.custom === 'playoffs') return <PlayoffsStage time={props.time} step={props.step} />
-  if (props.scene.statline) return <StatLineStage def={props.scene.statline} time={props.time} step={props.step} />
+  const { scene, time, step } = props
+  const table =
+    scene.custom === 'game-clock' ? <GameClockStage time={time} step={step} />
+    : scene.custom === 'standings' ? <StandingsStage time={time} step={step} />
+    : scene.custom === 'play-in' ? <PlayInStage time={time} step={step} />
+    : scene.custom === 'playoffs' ? <PlayoffsStage time={time} step={step} />
+    : scene.statline ? <StatLineStage def={scene.statline} time={time} step={step} />
+    : null
+  // Écran très bas (téléphone en paysage) : le tableau garde sa taille et défile
+  if (table)
+    return (
+      <div className="scroll-thin h-full overflow-y-auto">
+        <div className="h-full min-h-[285px]">{table}</div>
+      </div>
+    )
   return <CourtStage {...props} />
 }
 
@@ -36,10 +47,12 @@ function CourtStage({ scene, time, step, selected, onSelect, showTrails, showNot
   const actors = useMemo(() => actorMap(scene), [scene])
   const ball = ballAt(scene, actors, time)
   const focus = step.focus ?? []
+  // Petit écran : le terrain entier serait illisible, la vue suit le ballon
+  const follow = useMedia('(max-width: 1023px)') && scene.view === 'full'
 
   return (
     <svg
-      viewBox={scene.view === 'full' ? '-2 -2 54 98' : scene.view === 'bench' ? '-2 -2 64 59' : scene.view === 'deep' ? '-2 -2 54 56' : '-2 -2 54 46'}
+      viewBox={follow ? `-2 ${cameraTop(scene, actors, time)} 54 ${CAMERA}` : scene.view === 'full' ? '-2 -2 54 98' : scene.view === 'bench' ? '-2 -2 64 59' : scene.view === 'deep' ? '-2 -2 54 56' : '-2 -2 54 46'}
       className="h-full w-full select-none"
       role="img"
       aria-label={`${scene.title} — ${step.title}`}
@@ -174,6 +187,16 @@ function CourtStage({ scene, time, step, selected, onSelect, showTrails, showNot
       )}
     </svg>
   )
+}
+
+/** Hauteur de terrain visible (pieds) quand la vue suit le ballon. */
+const CAMERA = 58
+
+/** Haut du cadre : position du ballon, lissée sur 2 s pour un mouvement sans à-coups. */
+function cameraTop(scene: Scene, actors: ReturnType<typeof actorMap>, time: number) {
+  let y = 0
+  for (let k = -10; k <= 10; k++) y += ballAt(scene, actors, Math.min(scene.duration, Math.max(0, time + k / 10)))?.p[1] ?? 47
+  return Math.min(96 - CAMERA, Math.max(-2, y / 21 - CAMERA / 2)).toFixed(2)
 }
 
 /** Table de marque et bancs, le long de la ligne de touche droite. */

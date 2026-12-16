@@ -4737,62 +4737,1225 @@
   "def-man/setup": {
    "src": "def-man/setup.m4a",
    "duration": 13.72,
-   "text": "En défense individuelle, chaque défenseur est responsable d'un attaquant : le défenseur du meneur prend le meneur, le défenseur de l'arrière l'arrière, et ainsi de suite. Première règle : se placer entre son joueur et le panier."
+   "text": "En défense individuelle, chaque défenseur est responsable d'un attaquant : le défenseur du meneur prend le meneur, le défenseur de l'arrière l'arrière, et ainsi de suite. Première règle : se placer entre son joueur et le panier.",
+   "sent": [
+    [
+     0.02,
+     8.82
+    ],
+    [
+     10.65,
+     13.08
+    ]
+   ]
   },
   "def-man/shift": {
    "src": "def-man/shift.m4a",
    "duration": 16.6,
-   "text": "Passe à droite. Le défenseur de l'arrière monte sur le porteur. Les autres se décalent aussitôt vers le ballon. Le côté du ballon s'appelle le côté fort, l'autre le côté faible. Côté faible, le défenseur de l'ailier et le défenseur du pivot lâchent leurs joueurs de quelques pas pour protéger la raquette."
+   "text": "Passe à droite. Le défenseur de l'arrière monte sur le porteur. Les autres se décalent aussitôt vers le ballon. Le côté du ballon s'appelle le côté fort, l'autre le côté faible. Côté faible, le défenseur de l'ailier et le défenseur du pivot lâchent leurs joueurs de quelques pas pour protéger la raquette.",
+   "sent": [
+    [
+     0.08,
+     0.56
+    ],
+    [
+     2.11,
+     3.97
+    ],
+    [
+     4.47,
+     6.05
+    ],
+    [
+     7.07,
+     11.21
+    ],
+    [
+     11.74,
+     16.27
+    ]
+   ]
   },
   "def-man/drive": {
    "src": "def-man/drive.m4a",
    "duration": 12.78,
-   "text": "L'arrière attaque le panier. Le défenseur de l'arrière glisse avec lui, sans se faire dépasser, et le défenseur de l'ailier ferme l'axe. C'est l'aide : l'attaquant voit deux corps devant lui et aucun chemin vers le cercle."
+   "text": "L'arrière attaque le panier. Le défenseur de l'arrière glisse avec lui, sans se faire dépasser, et le défenseur de l'ailier ferme l'axe. C'est l'aide : l'attaquant voit deux corps devant lui et aucun chemin vers le cercle.",
+   "sent": [
+    [
+     0.02,
+     1.29
+    ],
+    [
+     2.61,
+     8.91
+    ],
+    [
+     9.74,
+     12.44
+    ]
+   ]
   },
   "def-man/recover": {
    "src": "def-man/recover.m4a",
    "duration": 12.62,
-   "text": "Le ballon ressort vers le meneur, puis file à gauche. Le côté faible devient le côté fort : le défenseur de l'ailier doit sprinter vers l'ailier, c'est le klôz-aout. Il part pendant que le ballon est en l'air, pas après."
+   "text": "Le ballon ressort vers le meneur, puis file à gauche. Le côté faible devient le côté fort : le défenseur de l'ailier doit sprinter vers l'ailier, c'est le klôz-aout. Il part pendant que le ballon est en l'air, pas après.",
+   "sent": [
+    [
+     0.02,
+     2.53
+    ],
+    [
+     3.65,
+     9.26
+    ],
+    [
+     10.34,
+     12.41
+    ]
+   ]
   },
   "def-man/stop": {
    "src": "def-man/stop.m4a",
    "duration": 12.54,
-   "text": "L'ailier tire avec une main devant les yeux : raté. Le défenseur du pivot boxe le pivot et prend le rebond. Une bonne défense ne vole pas forcément le ballon : elle oblige à prendre un tir difficile, puis elle prend le rebond."
+   "text": "L'ailier tire avec une main devant les yeux : raté. Le défenseur du pivot boxe le pivot et prend le rebond. Une bonne défense ne vole pas forcément le ballon : elle oblige à prendre un tir difficile, puis elle prend le rebond.",
+   "sent": [
+    [
+     0.02,
+     2.5
+    ],
+    [
+     4.15,
+     6.55
+    ],
+    [
+     7.79,
+     12.33
+    ]
+   ]
   },
   "def-zone/intro": {
    "src": "def-zone/intro.m4a",
    "duration": 7.06,
-   "text": "Défense de zone. On ne défend plus un joueur, mais un morceau de terrain. La 2 3 ferme la raquette et invite à tirer de loin."
+   "text": "Défense de zone. On ne défend plus un joueur, mais un morceau de terrain. La 2 3 ferme la raquette et invite à tirer de loin.",
+   "sent": [
+    [
+     0.07,
+     1.09
+    ],
+    [
+     1.77,
+     3.89
+    ],
+    [
+     4.56,
+     6.82
+    ]
+   ]
   },
   "def-zone/setup": {
    "src": "def-zone/setup.m4a",
    "duration": 16.18,
-   "text": "En défense de zone, chaque défenseur garde un secteur, pas un joueur. Ici une 2 3 : le défenseur du meneur et le défenseur de l'arrière en haut, le défenseur de l'ailier, le défenseur du pivot et le défenseur de l'ailier fort près du panier. Le nom se lit toujours du plus loin au plus près du cercle."
+   "text": "En défense de zone, chaque défenseur garde un secteur, pas un joueur. Ici une 2 3 : le défenseur du meneur et le défenseur de l'arrière en haut, le défenseur de l'ailier, le défenseur du pivot et le défenseur de l'ailier fort près du panier. Le nom se lit toujours du plus loin au plus près du cercle.",
+   "sent": [
+    [
+     0.02,
+     3.75
+    ],
+    [
+     5.05,
+     13.1
+    ],
+    [
+     13.29,
+     15.83
+    ]
+   ]
   },
   "def-zone/shift": {
    "src": "def-zone/shift.m4a",
    "duration": 12.86,
-   "text": "Le ballon va à droite : toute la zone glisse avec lui. Le défenseur de l'arrière sort sur le porteur, parce que le ballon est entré dans son secteur. Le défenseur du meneur descend devant le pivot, au milieu. Les trois du fond se décalent d'un cran."
+   "text": "Le ballon va à droite : toute la zone glisse avec lui. Le défenseur de l'arrière sort sur le porteur, parce que le ballon est entré dans son secteur. Le défenseur du meneur descend devant le pivot, au milieu. Les trois du fond se décalent d'un cran.",
+   "sent": [
+    [
+     0.02,
+     2.41
+    ],
+    [
+     3.83,
+     7.49
+    ],
+    [
+     8.52,
+     10.97
+    ],
+    [
+     11.15,
+     12.63
+    ]
+   ]
   },
   "def-zone/corner": {
    "src": "def-zone/corner.m4a",
    "duration": 14.16,
-   "text": "Passe dans le corner : c'est le secteur du défenseur de l'ailier fort, qui sort à son tour. Le défenseur du pivot se décale pour protéger le panier. Près du cercle, il y a toujours deux défenseurs : entrer dans la raquette contre une 2 3 est très difficile."
+   "text": "Passe dans le corner : c'est le secteur du défenseur de l'ailier fort, qui sort à son tour. Le défenseur du pivot se décale pour protéger le panier. Près du cercle, il y a toujours deux défenseurs : entrer dans la raquette contre une 2 3 est très difficile.",
+   "sent": [
+    [
+     0.09,
+     4.52
+    ],
+    [
+     6.11,
+     8.59
+    ],
+    [
+     8.78,
+     13.94
+    ]
+   ]
   },
   "def-zone/swing": {
    "src": "def-zone/swing.m4a",
    "duration": 10.66,
-   "text": "Trois passes rapides, de droite à gauche. Le ballon va plus vite que les jambes : quand il arrive à l'ailier, le défenseur du meneur est encore en route. Tir à 3 points ouvert. C'est le prix de la zone : elle protège le panier et laisse des tirs de loin."
+   "text": "Trois passes rapides, de droite à gauche. Le ballon va plus vite que les jambes : quand il arrive à l'ailier, le défenseur du meneur est encore en route. Tir à 3 points ouvert. C'est le prix de la zone : elle protège le panier et laisse des tirs de loin.",
+   "sent": [
+    [
+     0.09,
+     1.97
+    ],
+    [
+     2.84,
+     7.0
+    ],
+    [
+     7.13,
+     8.1
+    ],
+    [
+     8.5,
+     10.42
+    ]
+   ]
   },
   "def-zone/variant": {
    "src": "def-zone/variant.m4a",
    "duration": 12.12,
-   "text": "Contre une équipe qui tire bien de loin, on peut passer en 3 2 : trois défenseurs devant, deux derrière. Les tireurs sont mieux couverts, mais la raquette et les corners le sont moins. Choisir sa zone, c'est choisir ce qu'on accepte de laisser."
+   "text": "Contre une équipe qui tire bien de loin, on peut passer en 3 2 : trois défenseurs devant, deux derrière. Les tireurs sont mieux couverts, mais la raquette et les corners le sont moins. Choisir sa zone, c'est choisir ce qu'on accepte de laisser.",
+   "sent": [
+    [
+     0.02,
+     4.88
+    ],
+    [
+     5.77,
+     8.6
+    ],
+    [
+     9.37,
+     11.88
+    ]
+   ]
   },
   "def-rotation/intro": {
    "src": "def-rotation/intro.m4a",
    "duration": 7.66,
-   "text": "Aide et rotations. Un défenseur est battu ? Un autre prend sa place, un troisième prend celle du deuxième. Toute la défense tourne d'un cran."
+   "text": "Aide et rotations. Un défenseur est battu ? Un autre prend sa place, un troisième prend celle du deuxième. Toute la défense tourne d'un cran.",
+   "sent": [
+    [
+     0.03,
+     0.81
+    ],
+    [
+     1.49,
+     2.37
+    ],
+    [
+     3.31,
+     5.91
+    ],
+    [
+     6.29,
+     7.44
+    ]
+   ]
+  },
+  "def-rotation/beaten": {
+   "src": "def-rotation/beaten.m4a",
+   "duration": 10.72,
+   "text": "Le meneur accélère et prend de vitesse le défenseur du meneur. Ça arrive sur presque chaque possession : aucun défenseur n'arrête tout seul un bon dribbleur. La vraie question est : que font les quatre autres ?",
+   "sent": [
+    [
+     0.03,
+     2.36
+    ],
+    [
+     3.4,
+     7.19
+    ],
+    [
+     8.29,
+     10.1
+    ]
+   ]
+  },
+  "def-rotation/help": {
+   "src": "def-rotation/help.m4a",
+   "duration": 8.9,
+   "text": "Le défenseur du pivot abandonne le pivot et vient barrer la route. C'est l'aide. Le panier est protégé, mais le pivot se retrouve seul, à deux mètres du cercle.",
+   "sent": [
+    [
+     0.08,
+     3.0
+    ],
+    [
+     3.6,
+     4.03
+    ],
+    [
+     4.76,
+     8.54
+    ]
+   ]
+  },
+  "def-rotation/helper": {
+   "src": "def-rotation/helper.m4a",
+   "duration": 11.04,
+   "text": "Le défenseur de l'ailier a vu partir le défenseur du pivot : il plonge aussitôt sur le pivot. On dit qu'il aide l'aideur. C'est la première rotation. Conséquence : c'est maintenant l'ailier, sur l'aile gauche, qui est seul.",
+   "sent": [
+    [
+     0.03,
+     4.25
+    ],
+    [
+     4.76,
+     5.62
+    ],
+    [
+     6.12,
+     7.1
+    ],
+    [
+     7.81,
+     10.83
+    ]
+   ]
+  },
+  "def-rotation/xout": {
+   "src": "def-rotation/xout.m4a",
+   "duration": 12.52,
+   "text": "Le ballon part vers l'ailier. Le défenseur du meneur, battu au départ, ne poursuit plus le meneur : il court vers l'ailier, le joueur libre. Trois défenseurs ont échangé leurs joueurs sans s'arrêter, et chaque attaquant dangereux est de nouveau couvert.",
+   "sent": [
+    [
+     0.02,
+     1.23
+    ],
+    [
+     2.68,
+     7.74
+    ],
+    [
+     7.93,
+     12.29
+    ]
+   ]
+  },
+  "def-rotation/result": {
+   "src": "def-rotation/result.m4a",
+   "duration": 11.28,
+   "text": "Le défenseur du meneur arrive à temps pour gêner le tir : raté, rebond pour le défenseur du pivot. Une demi-seconde de retard dans la chaîne, et c'était un tir ouvert. C'est pour ça que les défenseurs parlent sans arrêt.",
+   "sent": [
+    [
+     0.03,
+     4.58
+    ],
+    [
+     5.63,
+     8.21
+    ],
+    [
+     9.46,
+     11.04
+    ]
+   ]
+  },
+  "def-rotation/recap": {
+   "src": "def-rotation/recap.m4a",
+   "duration": 13.52,
+   "text": "Le premier défenseur ralentit, le deuxième aide, le troisième aide l'aideur, et le joueur battu prend ce qui reste. Si un seul maillon hésite, l'attaque trouve un joueur libre. C'est exactement ce qu'elle cherche avec ses passes.",
+   "sent": [
+    [
+     0.02,
+     6.31
+    ],
+    [
+     7.22,
+     9.93
+    ],
+    [
+     10.9,
+     12.91
+    ]
+   ]
+  },
+  "def-pnr/intro": {
+   "src": "def-pnr/intro.m4a",
+   "duration": 9.76,
+   "text": "Défendre le pik ène rôl. Le même écran, trois réponses différentes : reculer, sortir un instant, ou attaquer le porteur à deux. Chacune protège une chose et en laisse une autre.",
+   "sent": [
+    [
+     0.03,
+     1.48
+    ],
+    [
+     1.67,
+     6.95
+    ],
+    [
+     7.7,
+     9.56
+    ]
+   ]
+  },
+  "def-pnr/setup": {
+   "src": "def-pnr/setup.m4a",
+   "duration": 13.16,
+   "text": "Le pivot pose un écran sur le défenseur du meneur. Pendant une seconde, le défenseur du meneur est bloqué et le meneur est libre. Tout repose sur le défenseur du pivot, le défenseur du poseur d'écran : que doit-il faire ?",
+   "sent": [
+    [
+     0.02,
+     2.33
+    ],
+    [
+     3.58,
+     7.42
+    ],
+    [
+     8.39,
+     12.91
+    ]
+   ]
+  },
+  "def-pnr/drop": {
+   "src": "def-pnr/drop.m4a",
+   "duration": 11.82,
+   "text": "Le défenseur du pivot recule vers la raquette : c'est le drop. Il garde devant lui le meneur et le pivot, et le panier est protégé. En échange, le meneur a un tir ouvert à mi-distance. C'est voulu : c'est le tir le moins rentable.",
+   "sent": [
+    [
+     0.07,
+     2.61
+    ],
+    [
+     3.26,
+     6.21
+    ],
+    [
+     7.25,
+     9.93
+    ],
+    [
+     10.12,
+     11.53
+    ]
+   ]
+  },
+  "def-pnr/hedge": {
+   "src": "def-pnr/hedge.m4a",
+   "duration": 16.12,
+   "text": "On recommence. Cette fois, le défenseur du pivot sort d'un bond devant le meneur et l'oblige à reculer : c'est le hèdj. Le défenseur du meneur a le temps de revenir sur son joueur. Aussitôt, le défenseur du pivot sprinte vers le pivot. S'il traîne, le pivot est seul sous le panier.",
+   "sent": [
+    [
+     0.04,
+     0.83
+    ],
+    [
+     2.16,
+     7.02
+    ],
+    [
+     7.94,
+     10.15
+    ],
+    [
+     10.64,
+     13.22
+    ],
+    [
+     13.46,
+     15.88
+    ]
+   ]
+  },
+  "def-pnr/blitz": {
+   "src": "def-pnr/blitz.m4a",
+   "duration": 13.7,
+   "text": "Troisième possession. Le défenseur du meneur et le défenseur du pivot se jettent tous les deux sur le meneur et y restent : c'est le blits, une prise à deux sur l'écran. But : forcer le meilleur joueur adverse à lâcher le ballon.",
+   "sent": [
+    [
+     0.03,
+     1.0
+    ],
+    [
+     2.97,
+     9.96
+    ],
+    [
+     10.9,
+     13.48
+    ]
+   ]
+  },
+  "def-pnr/four": {
+   "src": "def-pnr/four.m4a",
+   "duration": 12.94,
+   "text": "Le meneur passe quand même au pivot. Deux défenseurs sont restés en haut : l'attaque joue à quatre contre trois. Le défenseur de l'ailier fort vient arrêter le pivot, qui trouve l'ailier fort seul dans le corner. Panier à 3 points.",
+   "sent": [
+    [
+     0.02,
+     1.37
+    ],
+    [
+     1.98,
+     5.5
+    ],
+    [
+     7.16,
+     11.32
+    ],
+    [
+     12.04,
+     12.71
+    ]
+   ]
+  },
+  "def-pnr/recap": {
+   "src": "def-pnr/recap.m4a",
+   "duration": 9.74,
+   "text": "Le drop laisse un tir à mi-distance, le hèdj demande des jambes, le blits laisse un homme libre. Il existe une quatrième réponse, le souitch : échanger les joueurs, au risque d'un mis-match. Vous l'avez vue dans le module précédent.",
+   "sent": [
+    [
+     0.02,
+     4.71
+    ],
+    [
+     5.58,
+     8.68
+    ],
+    [
+     8.87,
+     9.71
+    ]
+   ]
+  },
+  "def-press/intro": {
+   "src": "def-press/intro.m4a",
+   "duration": 6.96,
+   "text": "Pressing tout terrain. Défendre dès la remise en jeu, à l'autre bout du terrain. On gagne des ballons, ou on offre un panier facile.",
+   "sent": [
+    [
+     0.04,
+     0.92
+    ],
+    [
+     1.76,
+     4.29
+    ],
+    [
+     4.73,
+     6.72
+    ]
+   ]
+  },
+  "def-press/setup": {
+   "src": "def-press/setup.m4a",
+   "duration": 9.38,
+   "text": "Après un panier, les blancs remettent en jeu sous leur panier, en bas de l'écran. D'habitude, la défense recule et attend. Ici, elle reste : c'est le pressing tout terrain.",
+   "sent": [
+    [
+     0.03,
+     3.55
+    ],
+    [
+     4.31,
+     6.38
+    ],
+    [
+     7.08,
+     9.15
+    ]
+   ]
+  },
+  "def-press/trap": {
+   "src": "def-press/trap.m4a",
+   "duration": 13.58,
+   "text": "Le défenseur du meneur pousse le meneur vers la ligne de touche, le défenseur de l'arrière surgit : prise à deux. Le meneur a arrêté son dribble et il est coincé. Le chrono tourne : 8 secondes pour franchir la ligne médiane.",
+   "sent": [
+    [
+     0.08,
+     5.39
+    ],
+    [
+     6.8,
+     8.92
+    ],
+    [
+     10.4,
+     13.34
+    ]
+   ]
+  },
+  "def-press/steal": {
+   "src": "def-press/steal.m4a",
+   "duration": 11.0,
+   "text": "Passe en cloche vers l'arrière. Le défenseur de l'ailier l'attendait : interception, et panier facile à trois mètres. Le pressing ne cherche pas à prendre le ballon dans les mains : il provoque une mauvaise passe.",
+   "sent": [
+    [
+     0.09,
+     1.17
+    ],
+    [
+     2.0,
+     5.79
+    ],
+    [
+     7.04,
+     10.77
+    ]
+   ]
+  },
+  "def-press/break": {
+   "src": "def-press/break.m4a",
+   "duration": 11.68,
+   "text": "Même pressing, autre réponse. Le meneur ne dribble pas : il passe avant que le piège se ferme, à l'arrière venu au milieu. Une deuxième passe vers l'avant, et trois défenseurs sont éliminés d'un coup.",
+   "sent": [
+    [
+     0.03,
+     0.88
+    ],
+    [
+     1.64,
+     7.12
+    ],
+    [
+     7.31,
+     11.46
+    ]
+   ]
+  },
+  "def-press/price": {
+   "src": "def-press/price.m4a",
+   "duration": 14.2,
+   "text": "Devant, il ne reste presque plus personne : 2 contre 1 face à le défenseur du pivot. Il sort sur l'ailier fort, le pivot marque. Presser, c'est parier : on gagne des ballons, mais chaque pressing cassé coûte un panier facile. Et ça fatigue énormément.",
+   "sent": [
+    [
+     0.02,
+     4.4
+    ],
+    [
+     5.34,
+     7.15
+    ],
+    [
+     8.17,
+     12.51
+    ],
+    [
+     12.72,
+     13.96
+    ]
+   ]
+  },
+  "def-transition/intro": {
+   "src": "def-transition/intro.m4a",
+   "duration": 9.7,
+   "text": "Repli défensif. Le tir est raté, le ballon change de camp. Les trois secondes qui suivent décident si l'adversaire aura un panier gratuit.",
+   "sent": [
+    [
+     0.09,
+     1.0
+    ],
+    [
+     2.5,
+     4.61
+    ],
+    [
+     6.54,
+     9.49
+    ]
+   ]
+  },
+  "def-transition/lost": {
+   "src": "def-transition/lost.m4a",
+   "duration": 10.46,
+   "text": "Les bleus viennent de rater un tir, en bas de l'écran. Le pivot blanc prend le rebond. À cet instant, les bleus doivent oublier leur attaque : le repli commence avant même que l'adversaire ait passé.",
+   "sent": [
+    [
+     0.08,
+     2.23
+    ],
+    [
+     3.83,
+     4.91
+    ],
+    [
+     5.73,
+     9.84
+    ]
+   ]
+  },
+  "def-transition/sprint": {
+   "src": "def-transition/sprint.m4a",
+   "duration": 10.14,
+   "text": "Personne ne cherche son joueur : les cinq bleus courent vers la raquette, par le chemin le plus court. Pendant cette transition, l'attaque espère un surnombre. Le but est d'être au moins aussi nombreux qu'elle.",
+   "sent": [
+    [
+     0.07,
+     4.32
+    ],
+    [
+     5.08,
+     7.33
+    ],
+    [
+     8.24,
+     9.86
+    ]
+   ]
+  },
+  "def-transition/roles": {
+   "src": "def-transition/roles.m4a",
+   "duration": 14.48,
+   "text": "Les deux premiers revenus se partagent le travail. Le défenseur de l'arrière protège le cercle : pas de lèï-eup facile. Le défenseur du meneur va au-devant du meneur pour le ralentir. Peu importe qui défend sur qui d'habitude : on garde d'abord ce qui est dangereux.",
+   "sent": [
+    [
+     0.03,
+     2.2
+    ],
+    [
+     3.1,
+     6.51
+    ],
+    [
+     7.48,
+     10.23
+    ],
+    [
+     10.42,
+     14.26
+    ]
+   ]
+  },
+  "def-transition/match": {
+   "src": "def-transition/match.m4a",
+   "duration": 13.0,
+   "text": "Le défenseur de l'ailier fort et le défenseur du pivot arrivent dans la raquette : le défenseur de l'arrière peut sortir sur l'arrière. Chacun crie le nom du joueur qu'il prend, pour que personne ne soit oublié. Les tireurs sur les ailes sont les plus urgents.",
+   "sent": [
+    [
+     0.03,
+     6.5
+    ],
+    [
+     7.44,
+     10.66
+    ],
+    [
+     10.85,
+     12.77
+    ]
+   ]
+  },
+  "def-transition/recap": {
+   "src": "def-transition/recap.m4a",
+   "duration": 13.1,
+   "text": "Le meneur doit installer une attaque normale. Rien de spectaculaire, aucune statistique individuelle, et pourtant deux points viennent d'être évités. Dans l'ordre : sprinter, protéger le panier, arrêter le ballon, retrouver les joueurs.",
+   "sent": [
+    [
+     0.02,
+     1.89
+    ],
+    [
+     2.53,
+     7.17
+    ],
+    [
+     8.81,
+     12.83
+    ]
+   ]
+  },
+  "rules-subs/intro": {
+   "src": "rules-subs/intro.m4a",
+   "duration": 5.08,
+   "text": "Les changements. Autant de changements qu'on veut, et on peut revenir en jeu. Mais pas à n'importe quel moment.",
+   "sent": [
+    [
+     0.03,
+     0.5
+    ],
+    [
+     1.13,
+     3.18
+    ],
+    [
+     3.86,
+     4.86
+    ]
+   ]
+  },
+  "rules-subs/wait": {
+   "src": "rules-subs/wait.m4a",
+   "duration": 13.36,
+   "text": "Le numéro 6 va entrer. Il se présente à la table de marque et il attend : on ne change pas pendant que le jeu tourne. Il entrera au prochain arrêt, quand le ballon sera mort. Il peut attendre dix secondes, ou deux minutes.",
+   "sent": [
+    [
+     0.07,
+     1.31
+    ],
+    [
+     3.18,
+     6.95
+    ],
+    [
+     7.97,
+     10.22
+    ],
+    [
+     11.09,
+     13.13
+    ]
+   ]
+  },
+  "rules-subs/swap": {
+   "src": "rules-subs/swap.m4a",
+   "duration": 9.86,
+   "text": "Faute du défenseur de l'arrière : le jeu s'arrête, l'arbitre fait signe d'entrer. Le 6 remplace l'arrière. Une sortie de balle, une violation ou un temps-mort auraient aussi permis ce changement. On peut même changer les cinq joueurs d'un coup.",
+   "sent": [
+    [
+     0.1,
+     3.71
+    ],
+    [
+     4.42,
+     5.48
+    ],
+    [
+     6.31,
+     8.43
+    ],
+    [
+     8.73,
+     9.83
+    ]
+   ]
+  },
+  "rules-subs/basket": {
+   "src": "rules-subs/basket.m4a",
+   "duration": 14.44,
+   "text": "Le 6 marque. Un remplaçant de la défense veut entrer, mais il doit attendre : après un panier, le jeu repart tout de suite. Exception FIBA : à 2 minutes ou moins de la fin du quatrième quart-temps ou d'une prolongation, l'équipe qui vient d'encaisser peut demander un changement.",
+   "sent": [
+    [
+     0.02,
+     0.77
+    ],
+    [
+     2.31,
+     7.93
+    ],
+    [
+     8.48,
+     14.21
+    ]
+   ]
+  },
+  "rules-subs/return": {
+   "src": "rules-subs/return.m4a",
+   "duration": 13.78,
+   "text": "Temps-mort : les deux équipes peuvent changer. La défense fait entrer son remplaçant, et l'arrière, reposé, revient à la place de l'ailier. Le nombre de changements est illimité, et un joueur sorti peut toujours revenir… sauf s'il a été exclu pour ses fautes.",
+   "sent": [
+    [
+     0.1,
+     2.11
+    ],
+    [
+     3.22,
+     7.5
+    ],
+    [
+     7.7,
+     11.77
+    ],
+    [
+     11.95,
+     13.56
+    ]
+   ]
+  },
+  "rules-subs/why": {
+   "src": "rules-subs/why.m4a",
+   "duration": 13.02,
+   "text": "Pour reposer un joueur, protéger celui qui a trop de fautes, ou changer de style : plus de grands pour le rebond, plus de tireurs pour revenir au score. Une équipe ènnbié utilise en général 8 à 10 joueurs par match. On appelle ça la rotation de l'équipe.",
+   "sent": [
+    [
+     0.06,
+     7.41
+    ],
+    [
+     8.33,
+     11.24
+    ],
+    [
+     11.44,
+     12.68
+    ]
+   ]
+  },
+  "season-regular/intro": {
+   "src": "season-regular/intro.m4a",
+   "duration": 6.62,
+   "text": "Saison régulière et classement. 82 matchs, deux conférences, et un classement sans points : seul compte le pourcentage de victoires.",
+   "sent": [
+    [
+     0.02,
+     1.21
+    ],
+    [
+     1.49,
+     6.38
+    ]
+   ]
+  },
+  "season-regular/games": {
+   "src": "season-regular/games.m4a",
+   "duration": 17.3,
+   "text": "Les 30 équipes ènnbié sont réparties en deux conférences, Est et Ouest, de 15 équipes. D'octobre à avril, chacune joue 82 matchs : c'est la saison régulière. On affronte toutes les équipes de la ligue, plus souvent celles de sa conférence. Voici une conférence fictive, qui se classe au fil des matchs.",
+   "sent": [
+    [
+     0.03,
+     4.87
+    ],
+    [
+     5.85,
+     9.33
+    ],
+    [
+     10.13,
+     13.21
+    ],
+    [
+     13.79,
+     17.08
+    ]
+   ]
+  },
+  "season-regular/pct": {
+   "src": "season-regular/pct.m4a",
+   "duration": 19.26,
+   "text": "Le classement se fait au pourcentage de victoires : victoires divisées par matchs joués. 60 victoires sur 82, c'est 73 pour cent. Il n'y a ni match nul, ni bonus : gagner d'un point ou de trente, c'est pareil. Les compétitions FIBA, elles, comptent des points : 2 pour une victoire, 1 pour une défaite.",
+   "sent": [
+    [
+     0.03,
+     3.72
+    ],
+    [
+     4.87,
+     7.74
+    ],
+    [
+     8.7,
+     13.5
+    ],
+    [
+     13.92,
+     18.65
+    ]
+   ]
+  },
+  "season-regular/tie": {
+   "src": "season-regular/tie.m4a",
+   "duration": 12.64,
+   "text": "Ici, Lyon et Nice ont le même bilan : 48 34. Pour les départager, on regarde d'abord les matchs joués entre elles. Si elles en ont gagné autant l'une que l'autre, d'autres critères suivent, comme leur bilan dans la conférence.",
+   "sent": [
+    [
+     0.02,
+     3.15
+    ],
+    [
+     3.82,
+     6.88
+    ],
+    [
+     8.25,
+     12.43
+    ]
+   ]
+  },
+  "season-regular/zones": {
+   "src": "season-regular/zones.m4a",
+   "duration": 13.58,
+   "text": "Du premier au sixième : qualifiés directement pour les plèï-of. Du septième au dixième : il faut passer par le plèï-ine. Du onzième au quinzième : la saison est finie. Finir sixième plutôt que septième change tout, d'où l'intensité des derniers matchs.",
+   "sent": [
+    [
+     0.03,
+     2.91
+    ],
+    [
+     3.86,
+     6.04
+    ],
+    [
+     6.42,
+     8.2
+    ],
+    [
+     8.39,
+     13.36
+    ]
+   ]
+  },
+  "season-regular/why": {
+   "src": "season-regular/why.m4a",
+   "duration": 9.68,
+   "text": "Mieux on est classé, plus le premier adversaire est faible en théorie, et plus on joue de matchs décisifs dans sa salle : c'est l'avantage du terrain. Chaque conférence a son propre classement.",
+   "sent": [
+    [
+     0.07,
+     6.83
+    ],
+    [
+     7.74,
+     9.45
+    ]
+   ]
+  },
+  "season-playin/intro": {
+   "src": "season-playin/intro.m4a",
+   "duration": 4.82,
+   "text": "Le plèï-ine. Quatre équipes, deux places. Les mieux classées ont droit à une deuxième chance, les autres non.",
+   "sent": [
+    [
+     0.08,
+     3.19
+    ],
+    [
+     3.81,
+     4.23
+    ],
+    [
+     4.4,
+     4.58
+    ]
+   ]
+  },
+  "season-playin/who": {
+   "src": "season-playin/who.m4a",
+   "duration": 12.26,
+   "text": "Dans chaque conférence, six équipes sont déjà qualifiées. Il reste deux places, la septième et la huitième, pour quatre équipes. Le plèï-ine les départage en trois matchs, toujours chez l'équipe la mieux classée.",
+   "sent": [
+    [
+     0.09,
+     2.83
+    ],
+    [
+     4.51,
+     7.56
+    ],
+    [
+     8.8,
+     12.02
+    ]
+   ]
+  },
+  "season-playin/first": {
+   "src": "season-playin/first.m4a",
+   "duration": 10.46,
+   "text": "Le vainqueur est qualifié tout de suite : il prend la place de septième. Le perdant n'est pas éliminé. Dans notre exemple, le huitième gagne : il passe, et le septième aura une deuxième chance.",
+   "sent": [
+    [
+     0.02,
+     3.34
+    ],
+    [
+     3.61,
+     4.68
+    ],
+    [
+     4.92,
+     10.22
+    ]
+   ]
+  },
+  "season-playin/second": {
+   "src": "season-playin/second.m4a",
+   "duration": 11.94,
+   "text": "Ici, pas de filet : le perdant est éliminé. Le vainqueur n'est pas encore qualifié, il gagne seulement le droit de jouer un dernier match. Dans l'exemple, le neuvième l'emporte.",
+   "sent": [
+    [
+     0.08,
+     2.82
+    ],
+    [
+     4.76,
+     8.84
+    ],
+    [
+     9.44,
+     11.16
+    ]
+   ]
+  },
+  "season-playin/third": {
+   "src": "season-playin/third.m4a",
+   "duration": 8.26,
+   "text": "Le perdant du premier match reçoit le vainqueur du deuxième. Le gagnant prend la place de huitième, l'autre est éliminé. Ici, le septième se rattrape et se qualifie.",
+   "sent": [
+    [
+     0.07,
+     2.38
+    ],
+    [
+     2.75,
+     5.13
+    ],
+    [
+     6.05,
+     8.05
+    ]
+   ]
+  },
+  "season-playin/recap": {
+   "src": "season-playin/recap.m4a",
+   "duration": 10.86,
+   "text": "Le nouveau septième affrontera le deuxième de la conférence. Le huitième affrontera le premier. Le plèï-ine donne donc une chance à plus d'équipes, sans effacer l'avantage gagné pendant 82 matchs.",
+   "sent": [
+    [
+     0.03,
+     2.62
+    ],
+    [
+     3.28,
+     4.74
+    ],
+    [
+     6.03,
+     10.64
+    ]
+   ]
+  },
+  "season-playoffs/intro": {
+   "src": "season-playoffs/intro.m4a",
+   "duration": 7.14,
+   "text": "Les plèï-of. Seize équipes, quatre tours, et il faut battre le même adversaire quatre fois. Le hasard a peu de place.",
+   "sent": [
+    [
+     0.03,
+     0.74
+    ],
+    [
+     1.44,
+     5.26
+    ],
+    [
+     5.7,
+     6.93
+    ]
+   ]
+  },
+  "season-playoffs/bracket": {
+   "src": "season-playoffs/bracket.m4a",
+   "duration": 12.28,
+   "text": "Huit équipes par conférence. Au premier tour, le premier affronte le huitième, le deuxième le septième, le troisième le sixième, le quatrième le cinquième. Le tableau est fixé dès le départ : on sait qui on peut croiser ensuite.",
+   "sent": [
+    [
+     0.08,
+     1.39
+    ],
+    [
+     2.19,
+     8.22
+    ],
+    [
+     9.0,
+     12.06
+    ]
+   ]
+  },
+  "season-playoffs/series": {
+   "src": "season-playoffs/series.m4a",
+   "duration": 12.8,
+   "text": "Chaque tour est une série : la première équipe à 4 victoires passe. Dans cet exemple, la mieux classée gagne 4 à 2, en six matchs. Une série peut durer de quatre à sept matchs. Si elle est pliée en quatre, les Américains parlent de souip.",
+   "sent": [
+    [
+     0.04,
+     3.44
+    ],
+    [
+     3.97,
+     7.2
+    ],
+    [
+     7.75,
+     9.58
+    ],
+    [
+     10.12,
+     12.5
+    ]
+   ]
+  },
+  "season-playoffs/home": {
+   "src": "season-playoffs/home.m4a",
+   "duration": 12.9,
+   "text": "La mieux classée reçoit pour les matchs 1, 2, 5 et 7. L'autre reçoit pour les matchs 3, 4 et 6. Si la série va au bout, le match décisif se joue donc chez la mieux classée. C'est la récompense de la saison régulière.",
+   "sent": [
+    [
+     0.02,
+     3.08
+    ],
+    [
+     3.91,
+     6.43
+    ],
+    [
+     7.11,
+     10.6
+    ],
+    [
+     11.08,
+     12.67
+    ]
+   ]
+  },
+  "season-playoffs/rounds": {
+   "src": "season-playoffs/rounds.m4a",
+   "duration": 11.4,
+   "text": "Premier tour, demi-finales de conférence, finale de conférence : chaque moitié du tableau désigne son champion. Puis les deux champions se retrouvent en Finales ènnbié, en juin. Pour être sacré, il faut gagner 16 matchs.",
+   "sent": [
+    [
+     0.08,
+     5.26
+    ],
+    [
+     5.98,
+     8.43
+    ],
+    [
+     9.41,
+     11.19
+    ]
+   ]
+  },
+  "season-playoffs/style": {
+   "src": "season-playoffs/style.m4a",
+   "duration": 12.56,
+   "text": "En plèï-of, le jeu change : les titulaires jouent plus longtemps, les défenses sont plus dures, et chaque équipe cherche sans relâche le point faible de l'autre, souvent un mis-match. C'est le meilleur moment pour appliquer tout ce que vous avez appris.",
+   "sent": [
+    [
+     0.02,
+     9.89
+    ],
+    [
+     10.07,
+     12.34
+    ]
+   ]
   }
  }
 }
